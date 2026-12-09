@@ -1,0 +1,185 @@
+{
+  "name": "TruVision 640-4.9 kit",
+  "summary": "Termocamera per droni TruVision 640-4.9 kit — 320 × 240 o 640 × 480, 12 µm, NETD < 20 mK, 32 GB eMMC, 60 Hz, impermeabile e antiurto. Ottimizzata per piattaforme UAV.",
+  "description_md": "La termocamera per droni TruVision 640-4.9 kit unisce imaging termico avanzato, IA integrata e un design robusto in stile MIL in un formato compatto e leggero, ottimizzato per le piattaforme senza pilota. Dotata di un rivelatore termico da 12 µm con NETD < 20 mK e di sensori ad alte prestazioni 640 × 480 o 320 × 240, offre un’eccellente qualità d’immagine e un rilevamento affidabile dei bersagli.\n\nLa memoria integrata da 32 GB consente fino a 4-6 ore di registrazione continua sul campo. La costruzione resistente la rende ideale per droni e sistemi di sorveglianza intelligenti che richiedono un intervento minimo dell’operatore. Registrazione video integrata, ingresso di alimentazione ad ampia gamma, sovrimpressioni avanzate, tavolozze di colori configurabili e interfacce video USB Type-C e analogiche offrono un’elevata flessibilità di integrazione.",
+  "highlights": [
+    "320 × 240 o 640 × 480 · 12 µm",
+    "NETD < 20 mK",
+    "Obiettivo da 4.9 mm",
+    "32 GB eMMC",
+    "60 Hz",
+    "Impermeabile e antiurto"
+  ],
+  "specs": [
+    {
+      "title": "Informazioni",
+      "rows": [
+        {
+          "label": "Rivelatore",
+          "value": "Rivelatore termico da 12 µm"
+        },
+        {
+          "label": "NETD",
+          "value": "< 20 mK"
+        },
+        {
+          "label": "Frequenza fotogrammi",
+          "value": "60 Hz"
+        },
+        {
+          "label": "Zoom digitale",
+          "value": "1×, 2×, 4×, 8×"
+        },
+        {
+          "label": "Tavolozze di colori",
+          "value": "Regolabili"
+        },
+        {
+          "label": "Sovrimpressione",
+          "value": "Sovrimpressione completa a bordo"
+        },
+        {
+          "label": "Correzione della non uniformità",
+          "value": "Otturatore integrato con FFC"
+        },
+        {
+          "label": "Gamma spettrale",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Immagine nell’immagine (PiP)",
+          "value": "Supportata"
+        },
+        {
+          "label": "Memoria interna",
+          "value": "eMMC integrata (32 GB)"
+        },
+        {
+          "label": "Modalità standby",
+          "value": "Supportata"
+        },
+        {
+          "label": "Uscita video",
+          "value": "Analogica o USB"
+        },
+        {
+          "label": "Acquisizione immagini a bordo",
+          "value": "Supportata"
+        },
+        {
+          "label": "Registrazione video a bordo",
+          "value": "Supportata"
+        },
+        {
+          "label": "Alimentazione esterna",
+          "value": "Compatibile"
+        },
+        {
+          "label": "Impermeabile",
+          "value": "Sì"
+        },
+        {
+          "label": "Antiurto",
+          "value": "Sì"
+        },
+        {
+          "label": "Garanzia",
+          "value": "2 anni"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Specifiche tecniche",
+      "columns": [
+        "",
+        "320 4.9mm",
+        "640 4.9mm"
+      ],
+      "rows": [
+        [
+          "Tipo di rivelatore",
+          "320 × 240 12 µm",
+          "640 × 480 12 µm"
+        ],
+        [
+          "Campo visivo [H × V]",
+          "44.9° × 33.7°",
+          "89.8° × 67.4°"
+        ],
+        [
+          "Obiettivo",
+          "4.9 mm",
+          "4.9 mm"
+        ],
+        [
+          "Memoria",
+          "32 GB eMMC — 4 ore di video",
+          "32 GB eMMC — 4 ore di video"
+        ],
+        [
+          "Contenitore",
+          "Contenitore unico con uscita USB3.2 / analogica",
+          "Contenitore unico con uscita USB3.2 / analogica"
+        ],
+        [
+          "Dimensioni",
+          "21 × 21 × 30 mm (0.8 × 0.8 × 1.18 in)",
+          "21 × 21 × 30 mm (0.8 × 0.8 × 1.18 in)"
+        ],
+        [
+          "Peso",
+          "30 g",
+          "30 g"
+        ],
+        [
+          "NETD",
+          "< 20 mK",
+          "< 20 mK"
+        ]
+      ]
+    },
+    {
+      "title": "Portate di rilevamento",
+      "columns": [
+        "Modello",
+        "Rilevamento persona",
+        "Rilevamento veicolo",
+        "Riconoscimento persona",
+        "Riconoscimento veicolo",
+        "Identificazione persona",
+        "Identificazione veicolo"
+      ],
+      "rows": [
+        [
+          "LWIR 320-4.9",
+          "210 m",
+          "510 m",
+          "50 m",
+          "130 m",
+          "30 m",
+          "60 m"
+        ],
+        [
+          "LWIR 640-4.9",
+          "210 m",
+          "510 m",
+          "50 m",
+          "130 m",
+          "30 m",
+          "60 m"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Kit con core termico TruVision e obiettivo, vista laterale",
+    "Kit con core termico TruVision, vista frontale dell’obiettivo",
+    "Kit con core termico TruVision e obiettivo, vista dall’alto"
+  ],
+  "document_titles": [
+    "Specifiche TruVision 320",
+    "Installazione TruVisionPRO 1.1.2.2"
+  ]
+}

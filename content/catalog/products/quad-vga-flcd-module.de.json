@@ -1,0 +1,27 @@
+{
+  "name": "Quad-VGA FLCD Module FL1401",
+  "summary": "FLCOS-Modul (ferroelektrische Flüssigkristalle auf Silizium) mit hochauflösendem Quad-VGA-Display (1280 × 960), außergewöhnlicher Farbtiefe und Bildschärfe. Ausgelegt auf Präzision und Effizienz.",
+  "description_md": "Das Modul FL1401 eignet sich ideal für moderne Fahrzeugdisplays, hochpräzise Kameras und Wearables der nächsten Generation und bietet:\n\n- **Hohe Auflösung:** Quad-VGA (1280 × 960) für gestochen scharfe Darstellung.\n- **Hervorragende Farbqualität:** 16.78 Millionen Farben bei RGB888-Eingang.\n- **Kompakte Bauweise:** leicht und kompakt (17.6 × 14.9 × 9.7 mm), ideal für Anwendungen mit begrenztem Bauraum.\n- **Energieeffizienz:** geringe Leistungsaufnahme von etwa 360mW.\n- **Robuste Leistung:** zuverlässiger Betrieb in einem weiten Temperaturbereich (-10°C bis 70°C).",
+  "highlights": [
+    "Quad-VGA 1280 × 960",
+    "16.78 Millionen Farben · RGB888-Eingang",
+    "17.6 × 14.9 × 9.7 mm",
+    "Etwa 360mW",
+    "-10°C bis 70°C"
+  ],
+  "image_alts": [
+    "Ferroelektrische LCD-Mikrodisplay-Module mit Flexkabeln und Sucheroptik",
+    "Zeichnung des Moduls FL1401 mit Elektrode, Pin 1, Pin 45 und Steckrichtung des FPC",
+    "FL1401, Zeichnung des FPC-Steckverbinders mit Verriegelungshebel",
+    "FL1401, Zeichnung der Beschriftungsposition",
+    "FL1401, Umrisszeichnung, isometrische Ansicht",
+    "FL1401, Maßzeichnung, Draufsicht",
+    "FL1401, Maßzeichnung, Vorderansicht",
+    "FL1401, Maßzeichnung, Seitenansicht mit Bildposition",
+    "FL1401, Maßzeichnung, Seitenansicht mit Betrachtungswinkel ±10°",
+    "FL1401, Maßzeichnung, Querschnitt mit Betrachtungswinkel und Glasdetails"
+  ],
+  "document_titles": [
+    "Spezifikation FL1401 Quad-VGA"
+  ]
+}

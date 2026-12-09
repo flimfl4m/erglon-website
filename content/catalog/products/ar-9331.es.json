@@ -1,0 +1,18 @@
+{
+  "name": "AR 9331",
+  "summary": "SoC para seguridad profesional de gama media-alta, seguridad en sentido amplio, automoción y electrónica de consumo: A53 de cuatro núcleos, NPU INT8 de 3.2 TOPs, ISP de 8MP @30fps para seguridad, codificación H.264/265.",
+  "description_md": "## Características del producto\n\n- **CPU:** A53 de doble núcleo\n- **ISP de imagen térmica:** admite resoluciones de 640×512, 384×288 y 256×192\n- **ISP de baja luminosidad:** 5MP a 30fps, Gen2\n- **Motor de fusión biespectral:** disponible\n- **Unidad de procesamiento neuronal:** 2.0 Tops NPI (Gen3)\n- **Interfaces:** 2× entrada MIPI + 1× salida MIPI, 1× entrada DVP",
+  "highlights": [
+    "ISP térmico: 640×512, 384×288, 256×192",
+    "Motor de fusión biespectral",
+    "Codificación H.264/265",
+    "2× entrada MIPI + 1× salida MIPI",
+    "1× entrada DVP"
+  ],
+  "image_alts": [
+    "Encapsulado del sistema en chip Artosyn AR9331"
+  ],
+  "document_titles": [
+    "Introducción a la visión nocturna térmica de Artosyn"
+  ]
+}

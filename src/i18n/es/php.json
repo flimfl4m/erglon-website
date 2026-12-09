@@ -1,0 +1,89 @@
+{
+  "all": "Todos",
+  "categoriesLabel": "Categorías de productos",
+  "count": "{count} productos",
+  "countOne": "{count} producto",
+  "learnMore": "Saber más",
+  "readNote": "Leer la nota tecnológica",
+  "moreAbout": "Más sobre esta categoría",
+  "overview": "Descripción",
+  "gallery": "Galería",
+  "specifications": "Especificaciones",
+  "fov": "Campo de visión",
+  "fovH": "Horizontal",
+  "fovV": "Vertical",
+  "fovCaption": "Campo de visión: {h} en horizontal × {v} en vertical",
+  "video": "Vídeo",
+  "videoPlay": "Reproducir vídeo",
+  "videoNote": "Carga el reproductor desde {host}.",
+  "downloads": "Descargas y soporte",
+  "downloadPdf": "Descargar PDF",
+  "onRequest": "Disponible bajo petición",
+  "requestDoc": "Solicitar documentación",
+  "related": "Productos relacionados",
+  "kind": {
+    "datasheet": "Ficha técnica",
+    "manual": "Manual",
+    "software": "Software",
+    "catalog": "Catálogo",
+    "other": "Documento"
+  },
+  "imageOf": "{name}, imagen {n}",
+  "noImage": "Imagen disponible próximamente",
+  "emptyCategory": "Todavía no hay productos en esta categoría.",
+  "newsletterSubject": "Su suscripción al boletín de ERGLON",
+  "newsletterBody": "Gracias por suscribirse a las noticias y novedades de producto de ERGLON.\n\nSi no lo ha solicitado usted, o si desea darse de baja en cualquier momento, utilice este enlace:\n{link}\n\nErglon Group LTD\n7 Rozova Dolina Blvd, Kazanlak 6100, Bulgaria\n+359 (898) 612-354 · info@erglon.com",
+  "sku": "Ref.",
+  "news": {
+    "readMore": "Leer más",
+    "attachments": "Documentos",
+    "empty": "Todavía no hay noticias.",
+    "machine": "Traducción automática",
+    "readOriginal": "Leer el original",
+    "inLanguage": {
+      "en": "En inglés",
+      "fr": "En francés",
+      "de": "En alemán",
+      "uk": "En ucraniano",
+      "it": "En italiano",
+      "es": "En español",
+      "bg": "En búlgaro"
+    },
+    "translatedFrom": {
+      "en": "Traducción del inglés. El original en inglés es la versión de referencia.",
+      "fr": "Traducción del francés. El original en francés es la versión de referencia.",
+      "de": "Traducción del alemán. El original en alemán es la versión de referencia.",
+      "uk": "Traducción del ucraniano. El original en ucraniano es la versión de referencia.",
+      "it": "Traducción del italiano. El original en italiano es la versión de referencia.",
+      "es": "Traducción del español. El original en español es la versión de referencia.",
+      "bg": "Traducción del búlgaro. El original en búlgaro es la versión de referencia."
+    },
+    "officialFrom": {
+      "en": "Traducción no oficial, solo a título informativo. El original en inglés y sus documentos son la única versión auténtica.",
+      "fr": "Traducción no oficial, solo a título informativo. El original en francés y sus documentos son la única versión auténtica.",
+      "de": "Traducción no oficial, solo a título informativo. El original en alemán y sus documentos son la única versión auténtica.",
+      "uk": "Traducción no oficial, solo a título informativo. El original en ucraniano y sus documentos son la única versión auténtica.",
+      "it": "Traducción no oficial, solo a título informativo. El original en italiano y sus documentos son la única versión auténtica.",
+      "es": "Traducción no oficial, solo a título informativo. El original en español y sus documentos son la única versión auténtica.",
+      "bg": "Traducción no oficial, solo a título informativo. El original en búlgaro y sus documentos son la única versión auténtica."
+    },
+    "originalOnly": {
+      "en": "Esta noticia solo está disponible en inglés.",
+      "fr": "Esta noticia solo está disponible en francés.",
+      "de": "Esta noticia solo está disponible en alemán.",
+      "uk": "Esta noticia solo está disponible en ucraniano.",
+      "it": "Esta noticia solo está disponible en italiano.",
+      "es": "Esta noticia solo está disponible en español.",
+      "bg": "Esta noticia solo está disponible en búlgaro."
+    },
+    "attachmentsIn": {
+      "en": "Documentos en inglés",
+      "fr": "Documentos en francés",
+      "de": "Documentos en alemán",
+      "uk": "Documentos en ucraniano",
+      "it": "Documentos en italiano",
+      "es": "Documentos en español",
+      "bg": "Documentos en búlgaro"
+    }
+  }
+}

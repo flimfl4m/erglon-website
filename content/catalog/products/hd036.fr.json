@@ -1,0 +1,107 @@
+{
+  "name": "HD036",
+  "summary": "Micro-écrans OLED sur silicium : 1280×720, 0.36″, pixels de 6.3 µm ; couleur haute luminosité, bicolore rouge et vert ou vert monochrome. Luminosité exceptionnelle, large gamut ; modèle phare pour l’AR haut de gamme.",
+  "description_md": "## Fonctionnalités\n\n- Luminosité élevée de 4000nit, contraste élevé, large gamut de couleurs\n- Haute densité de pixels de 4030PPI, structure de pixels Real-RGB\n- Faible consommation, faible dégagement de chaleur, miniaturisation facilitée\n- Interface LVDS, compatible avec les formats vidéo standard VESA/JEIDA\n- Réglage numérique de la luminosité et du contraste de l’image\n- Capteur de température intégré, lecture de la température de l’écran en temps réel\n- Luminosité adaptative, pour une luminosité stable\n- Miroir horizontal/vertical de l’image et réglage libre de la position d’affichage",
+  "highlights": [
+    "1280×720 · 0.36″",
+    "Pixels de 6.3 µm",
+    "Densité de 4030PPI",
+    "Luminosité élevée de 4000nit",
+    "Interface LVDS",
+    "25Hz~90Hz"
+  ],
+  "tables": [
+    {
+      "title": "Caractéristiques du produit",
+      "columns": [
+        "Série",
+        "GZ036PCC02",
+        "GZ036PCH02"
+      ],
+      "rows": [
+        [
+          "Version",
+          "Couleur très haute luminosité",
+          "Bicolore rouge et vert très haute luminosité"
+        ],
+        [
+          "Résolution maximale",
+          "1280×720",
+          "1280×720"
+        ],
+        [
+          "Taille de pixel",
+          "6.3µm×6.3µm",
+          "6.3µm×6.3µm"
+        ],
+        [
+          "Taille de l’écran",
+          "0.36″ (8.06mm×4.54mm)",
+          "0.36″ (8.06mm×4.54mm)"
+        ],
+        [
+          "Disposition des pixels",
+          "RGB hexagonal",
+          "RGB hexagonal"
+        ],
+        [
+          "Uniformité de luminance",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Contraste",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Niveaux de gris",
+          "256 niveaux",
+          "256 niveaux"
+        ],
+        [
+          "Fréquence de rafraîchissement",
+          "25Hz~90Hz",
+          "25Hz~90Hz"
+        ],
+        [
+          "Format du signal vidéo d’entrée",
+          "LVDS",
+          "LVDS"
+        ],
+        [
+          "Plage de luminance maximale",
+          "3000nit~5000nit",
+          "8000nit~12000nit"
+        ],
+        [
+          "Luminance typique",
+          "4000nit",
+          "10000nit"
+        ],
+        [
+          "Consommation typique",
+          "260mW",
+          "260mW"
+        ],
+        [
+          "Tension d’alimentation",
+          "+1.8V, +6V, -6V",
+          "+1.8V, +6V, -6V"
+        ],
+        [
+          "Température de fonctionnement",
+          "-20°C~+65°C",
+          "-20°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Micro-écran OLED HD036 sur son câble flexible, affichant une image, vue en biais",
+    "Micro-écran OLED HD036 sur son câble flexible, vue arrière",
+    "Micro-écran OLED HD036 sur son câble flexible, vue de face",
+    "Micro-écran OLED HD036 sur son câble flexible, vue de face en biais",
+    "Micro-écran OLED HD036 sur son câble flexible, vue arrière en biais"
+  ]
+}

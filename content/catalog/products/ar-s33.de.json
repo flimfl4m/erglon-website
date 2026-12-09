@@ -1,0 +1,19 @@
+{
+  "name": "AR S33",
+  "summary": "SoC für die Märkte Wärmebild und Restlicht: Quad-Core A53, 3.2 TOPs, Wärmebild-Verarbeitungseinheit, 4K-Restlicht-ISP. Unterstützt Wärmebild- und Restlicht-Designs in Dual- und Single-Spektrum-Ausführung.",
+  "description_md": "## Produktmerkmale\n\n- **CPU:** Quad-Core A53\n- **Wärmebild-ISP:** Unterstützung der Auflösung 256\n- **Restlicht-ISP:** 4K@30 (Gen2)\n- **DSP:** CEVA XM6\n- **Neural Processing Unit:** 3.2 Tops NPU (Gen2)\n- **Schnittstellen:** 4× MIPI-Eingang + 1× MIPI-Ausgang",
+  "highlights": [
+    "Quad-Core-A53-CPU",
+    "NPU mit 3.2 TOPs",
+    "CEVA XM6 DSP",
+    "Restlicht-ISP für 4K@30",
+    "Wärmebild in Dual- und Single-Spektrum-Ausführung",
+    "4× MIPI-Eingang + 1× MIPI-Ausgang"
+  ],
+  "image_alts": [
+    "Chipgehäuse des System-on-Chip Artosyn ARS33"
+  ],
+  "document_titles": [
+    "Artosyn Wärmebild-Nachtsicht – Einführung"
+  ]
+}

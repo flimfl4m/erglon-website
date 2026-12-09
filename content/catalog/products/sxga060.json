@@ -1,0 +1,172 @@
+{
+  "slug": "sxga060",
+  "category": "microdisplays",
+  "sort": 40,
+  "status": "published",
+  "name": "SXGA060",
+  "sku": "SXGA060",
+  "summary": "SXGA060 series: 1280×1024, 0.6″, 9.3 µm pixels; normal color, high-brightness color or high-brightness single green. High-performance displays for high-end viewing, digital sights and more.",
+  "description_md": "## Product Features\n\n- Support 24bit-RGB, 8/16/24bit-YCbCr\n- Ultra-low-power mode for extreme low-power designs\n- With image digital brightness, contrast adjustment function\n- Built-in temperature sensor, can read screen temperature in real time\n- Brightness adaptive adjustment, clear display at high and low temperature\n- Compatible with low-resolution images to display anywhere on the screen",
+  "highlights": [
+    "1280×1024 · 0.6″",
+    "9.3 µm pixel size",
+    "RGB bar",
+    "10000:1 contrast",
+    "25Hz~75Hz",
+    "-45°C~+65°C"
+  ],
+  "specs": [],
+  "tables": [
+    {
+      "title": "Product characteristics",
+      "columns": [
+        "Product Series",
+        "OLP060SXCO1",
+        "OLP060SXCO1",
+        "OLP060SXGO1",
+        "OLP060SXGO2"
+      ],
+      "rows": [
+        [
+          "Features",
+          "Low power full color",
+          "High performance full color",
+          "Ultra brightness single green",
+          "Ultra brightness full color"
+        ],
+        [
+          "Resolution",
+          "1280×1024",
+          "1280×1024",
+          "1280×1024",
+          "1280×1024"
+        ],
+        [
+          "Pixel size",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm"
+        ],
+        [
+          "Display size",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)"
+        ],
+        [
+          "Pixel arrangement",
+          "RGB bar",
+          "RGB bar",
+          "RGB bar",
+          "RGB bar"
+        ],
+        [
+          "Brightness uniformity",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Contrast",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Grayscale",
+          "Level 256",
+          "Level 256",
+          "Level 256",
+          "Level 256"
+        ],
+        [
+          "Refresh rate",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz"
+        ],
+        [
+          "Video interface",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656"
+        ],
+        [
+          "Maximum brightness",
+          "300nit",
+          "300nit",
+          "12000nit",
+          "4000nit"
+        ],
+        [
+          "Typical brightness",
+          "100nit",
+          "150nit",
+          "12000nit",
+          "4000nit"
+        ],
+        [
+          "Typical power consumption",
+          "70mW@25Hz",
+          "120mW",
+          "280mW",
+          "390mW"
+        ],
+        [
+          "Supply voltage (VDN)",
+          "+5V",
+          "+5V",
+          "+5V",
+          "+5V"
+        ],
+        [
+          "Supply voltage (VDD)",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V"
+        ],
+        [
+          "Operating temperature",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/sxga060/e4f498ca549b7b8e425b963ff223b20b.png",
+      "alt": "SXGA060 OLED microdisplay, front view"
+    },
+    {
+      "src": "recovered/products/images/sxga060/84b14ca027954044ccba825bb4f9a345.png",
+      "alt": "SXGA060 OLED microdisplay showing an image, angled view"
+    },
+    {
+      "src": "recovered/products/images/sxga060/a615f50adfdcdc6b1e0e423d739a34e5.png",
+      "alt": "SXGA060 OLED microdisplay, angled view"
+    },
+    {
+      "src": "recovered/products/images/sxga060/b6d0880240a0c408559869428e37d1b9.png",
+      "alt": "SXGA060 OLED microdisplay, angled rear view of the driver board with its connector"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "sxga096",
+    "svga060",
+    "xga039",
+    "hd036"
+  ]
+}

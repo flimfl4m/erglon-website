@@ -1,0 +1,145 @@
+{
+  "name": "SXGA060",
+  "summary": "Serie SXGA060: 1280×1024, 0.6″, Pixelgröße 9.3 µm; Standardfarbe, Farbe mit hoher Helligkeit oder einfarbig Grün mit hoher Helligkeit. Leistungsstarke Displays für hochwertige Sichtgeräte, digitale Zielgeräte und mehr.",
+  "description_md": "## Produktmerkmale\n\n- Unterstützt 24bit-RGB und 8/16/24bit-YCbCr\n- Ultra-Low-Power-Modus für Designs mit extrem geringer Leistungsaufnahme\n- Digitale Einstellung von Bildhelligkeit und Kontrast\n- Integrierter Temperatursensor, Displaytemperatur in Echtzeit auslesbar\n- Adaptive Helligkeitsregelung, klare Darstellung bei hohen und tiefen Temperaturen\n- Kompatibel mit niedrig aufgelösten Bildern, die an beliebiger Stelle des Displays angezeigt werden können",
+  "highlights": [
+    "1280×1024 · 0.6″",
+    "Pixelgröße 9.3 µm",
+    "RGB-Streifen",
+    "Kontrast 10000:1",
+    "25Hz~75Hz",
+    "-45°C~+65°C"
+  ],
+  "tables": [
+    {
+      "title": "Kenndaten",
+      "columns": [
+        "Produktserie",
+        "OLP060SXCO1",
+        "OLP060SXCO1",
+        "OLP060SXGO1",
+        "OLP060SXGO2"
+      ],
+      "rows": [
+        [
+          "Merkmale",
+          "Vollfarbe, stromsparend",
+          "Vollfarbe, Hochleistung",
+          "Einfarbig Grün, ultrahell",
+          "Vollfarbe, ultrahell"
+        ],
+        [
+          "Auflösung",
+          "1280×1024",
+          "1280×1024",
+          "1280×1024",
+          "1280×1024"
+        ],
+        [
+          "Pixelgröße",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm"
+        ],
+        [
+          "Displaygröße",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)"
+        ],
+        [
+          "Pixelanordnung",
+          "RGB-Streifen",
+          "RGB-Streifen",
+          "RGB-Streifen",
+          "RGB-Streifen"
+        ],
+        [
+          "Helligkeitshomogenität",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Kontrast",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Graustufen",
+          "256 Stufen",
+          "256 Stufen",
+          "256 Stufen",
+          "256 Stufen"
+        ],
+        [
+          "Bildwiederholrate",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz"
+        ],
+        [
+          "Videoschnittstelle",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656"
+        ],
+        [
+          "Maximale Helligkeit",
+          "300nit",
+          "300nit",
+          "12000nit",
+          "4000nit"
+        ],
+        [
+          "Typische Helligkeit",
+          "100nit",
+          "150nit",
+          "12000nit",
+          "4000nit"
+        ],
+        [
+          "Typische Leistungsaufnahme",
+          "70mW@25Hz",
+          "120mW",
+          "280mW",
+          "390mW"
+        ],
+        [
+          "Versorgungsspannung (VDN)",
+          "+5V",
+          "+5V",
+          "+5V",
+          "+5V"
+        ],
+        [
+          "Versorgungsspannung (VDD)",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V"
+        ],
+        [
+          "Betriebstemperatur",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "OLED-Mikrodisplay SXGA060, Vorderansicht",
+    "OLED-Mikrodisplay SXGA060 mit angezeigtem Bild, Schrägansicht",
+    "OLED-Mikrodisplay SXGA060, Schrägansicht",
+    "OLED-Mikrodisplay SXGA060, schräge Rückansicht der Treiberplatine mit Steckverbinder"
+  ]
+}

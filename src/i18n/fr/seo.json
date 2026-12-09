@@ -1,0 +1,49 @@
+{
+  "siteName": "ERGLON",
+  "home": {
+    "title": "ERGLON | Imagerie thermique et IA embarquée UE/NATO",
+    "description": "Fabricant européen de composants d’imagerie EO/IR et d’IA embarquée pour UAV, C-UAS, défense et systèmes autonomes. Conforme NDAA, SDK ouvert."
+  },
+  "about": {
+    "title": "À propos | ERGLON",
+    "description": "ERGLON, fabricant européen de composants d’imagerie EO/IR et d’IA embarquée pour UAV, C-UAS, défense, surveillance et systèmes autonomes."
+  },
+  "products": {
+    "title": "Cœurs thermiques, processeurs IA et micro-écrans | ERGLON",
+    "description": "Cœurs et kits thermiques LWIR TruVision, processeur d’IA embarquée ERG1045, processeurs multimédias, micro-écrans OLED et FLCOS. Devis pour votre projet OEM."
+  },
+  "product": {
+    "title": "{name} — {category} | ERGLON"
+  },
+  "oled": {
+    "title": "Écrans oLED | ERGLON",
+    "description": "Micro-écrans oLED et LCD comparés : qualité d’image, temps de réponse, efficacité énergétique, durée de vie, et les micro-écrans fournis par ERGLON."
+  },
+  "processors": {
+    "title": "Processeurs multimédias nouvelle génération | ERGLON",
+    "description": "Processeurs multimédias pour applications d’imagerie et multimédias exigeantes : accélération matérielle, IA, basse consommation, connectivité, sécurité."
+  },
+  "news": {
+    "title": "Actualités, analyses et projets financés | ERGLON",
+    "description": "Actualités et événements d’ERGLON, et information sur ses projets financés par l’UE."
+  },
+  "post": {
+    "title": "{title} | ERGLON"
+  },
+  "contact": {
+    "title": "Contact | ERGLON",
+    "description": "Appelez le +359 (898) 612-354, écrivez à info@erglon.com ou envoyez un message à ERGLON : cœurs thermiques, processeurs d’IA embarquée, projet OEM."
+  },
+  "terms": {
+    "title": "Conditions générales de vente | ERGLON",
+    "description": "Les conditions générales auxquelles ERGLON vend ses produits."
+  },
+  "privacy": {
+    "title": "Politique de confidentialité | ERGLON",
+    "description": "Comment ERGLON collecte, utilise et protège les données personnelles."
+  },
+  "notFound": {
+    "title": "Page introuvable | ERGLON",
+    "description": "La page que vous recherchez n’existe pas ou a été déplacée."
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "name": "TruVision 1280 PRO MAX",
+  "summary": "Wärmebildkern TruVision 1280 PRO MAX – SXGA @ 60Hz, Detektor mit 12 µm, NETD < 20 mK, integrierte KI, 4K-Ausgabe, Streaming mit 60 fps, 3 Jahre Garantie.",
+  "description_md": "Der Wärmebildkern TruVision 1280 PRO MAX vereint zahlreiche Funktionen in einem besonders robusten Design im MIL-Stil und ermöglicht mit integrierter KI und Wärmebild-ISP-Subsystem eine einfache Objektdetektion. Mit einem 12-Mikrometer-Wärmebilddetektor (NETD < 20 mK) und hochwertigen, NDAA-konformen Sensoren mit 1280 × 1024 liefert der TV1280 PRO MAX Wärmebilder in SXGA @ 60Hz mit außergewöhnlicher Klarheit.\n\nDie 32 GB Speicher (Option über SDIO) ermöglichen 4-6 Stunden Daueraufzeichnung im Feld. Das integrierte KI-Subsystem erlaubt eine multifunktionale Signalverarbeitung, darunter Bildverbesserung, Fusion und Objekterkennung. Das offene SDK ermöglicht eine uneingeschränkte Anpassung des Codes und das Hinzufügen neuer, individueller Funktionen.\n\nDer kleine Formfaktor und die stromsparende Auslegung erlauben den Einsatz in Drohnen, Zielfernrohren und intelligenten Überwachungssystemen mit minimalem Bedienereingriff. Integriertes Streaming und integrierte Aufzeichnung, flexible Spannungsversorgung, erweiterte Einblendungen, Videoschnittstellen über USB oder Analogport, verschiedene Farbpaletten und 32 GB interne Speicherkapazität machen den TV1280 PRO MAX zu einem der vielseitigsten und leichtesten Produkte der irARM-Familie.\n\n## Optionen\n\n- Akkuladefunktion\n- USB-Videostream\n- WLAN-Videostream\n- Grafischer Schusszähler\n- Grafischer Kompass\n- Bildschirmsteuerung\n- App für Android und iOS\n- Geführte Absehen",
+  "highlights": [
+    "1280 × 1024 · 12 µm",
+    "NETD < 20 mK",
+    "60 Hz",
+    "Digitalzoom 1× – 16×",
+    "36 × 38.7 × 25.8 mm",
+    "3 Jahre Garantie"
+  ],
+  "specs": [
+    {
+      "title": "Eckdaten",
+      "rows": [
+        {
+          "label": "Abmessungen",
+          "value": "36 × 38.7 × 25.8 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "34 gr."
+        },
+        {
+          "label": "NETD",
+          "value": "< 20 mK"
+        },
+        {
+          "label": "Spektralbereich",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Digitalzoom",
+          "value": "1× – 16× stufenlos"
+        },
+        {
+          "label": "Bildfrequenz",
+          "value": "60 Hz"
+        },
+        {
+          "label": "Auflösung Videoausgang",
+          "value": "1280 × 1024"
+        },
+        {
+          "label": "Bildausrichtung",
+          "value": "Einstellbar"
+        },
+        {
+          "label": "Ungleichförmigkeitskorrektur",
+          "value": "Integrierter Shutter mit FFC"
+        },
+        {
+          "label": "Symboleinblendung",
+          "value": "In jedem Bild neu beschreibbar"
+        },
+        {
+          "label": "Speicher",
+          "value": "Integrierter eMMC-Speicher"
+        },
+        {
+          "label": "Aufzeichnung",
+          "value": "Video und Standbild"
+        },
+        {
+          "label": "WLAN-Streaming",
+          "value": "Videostream über SDIO"
+        },
+        {
+          "label": "USB-Streaming",
+          "value": "30 FPS, Streaming über USB 3.0"
+        },
+        {
+          "label": "Betriebstemperatur",
+          "value": "-40°C bis +85°C"
+        },
+        {
+          "label": "Lagertemperatur",
+          "value": "-50°C bis 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Schnittstellen",
+      "rows": [
+        {
+          "label": "Steuerkanäle",
+          "value": "UART oder USB"
+        },
+        {
+          "label": "Peripheriekanäle",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Videokanäle",
+          "value": "CMOS, LVDS, USB"
+        },
+        {
+          "label": "Eingangsspannung",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "Wärmebildkern TruVision 1280 PRO MAX, Vorderansicht mit Sensorfenster",
+    "Wärmebildkern TruVision 1280 PRO MAX, Rückansicht mit Steckverbinder und Kühlrippen",
+    "Kern TruVision 1280 neben einem kleineren TruVision-Kern und einer 1-Euro-Münze zum Größenvergleich"
+  ],
+  "document_titles": [
+    "Spezifikation TruVision 1280",
+    "Spezifikation TruVision 320",
+    "TruVisionPRO Setup 1.1.2.2"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "brand": "ERGLON",
+  "legalName": "Erglon Group LTD",
+  "skip": "Перейти до вмісту",
+  "nav": {
+    "label": "Головне меню",
+    "home": "Головна",
+    "about": "Про нас",
+    "products": "Продукція",
+    "news": "Новини",
+    "contact": "Контакти",
+    "productsPanel": "Категорії продукції",
+    "allProducts": "Уся продукція",
+    "menu": "Меню",
+    "openMenu": "Відкрити меню",
+    "closeMenu": "Закрити меню",
+    "cta": "Запит інженерної підтримки",
+    "ctaShort": "Інженерна підтримка"
+  },
+  "categories": {
+    "thermal-cores": "Тепловізійні ядра та компоненти",
+    "edge-ai-processors": "Процесори ШІ та обробки зображень",
+    "microdisplays": "Мікродисплеї OLED та FLCOS",
+    "components": "Компоненти на замовлення"
+  },
+  "lang": {
+    "label": "Мова",
+    "current": "Поточна мова: {language}",
+    "choose": "Оберіть мову"
+  },
+  "actions": {
+    "learnMore": "Докладніше",
+    "requestQuote": "Запросити ціну",
+    "call": "Подзвонити",
+    "email": "Написати",
+    "getInTouch": "Зв’язатися з нами",
+    "sendInquiry": "Надіслати запит",
+    "close": "Закрити",
+    "back": "Назад",
+    "viewAll": "Переглянути всі",
+    "download": "Завантажити",
+    "openMap": "Відкрити в Google Картах"
+  },
+  "contact": {
+    "phoneLabel": "Телефон",
+    "emailLabel": "Ел. пошта",
+    "addressLabel": "Адреса",
+    "address": "7 Rozova Dolina Blvd, Kazanlak 6100, Bulgaria",
+    "addressLines": ["7 Rozova Dolina Blvd", "Kazanlak 6100", "Bulgaria"]
+  },
+  "footer": {
+    "tagline": "Європейський виробник інтелектуальних EO/IR-компонентів і технологій периферійного ШІ для UAV, оборонних та автономних систем.",
+    "contactTitle": "Контакти",
+    "quickLinks": "Швидкі посилання",
+    "technologies": "Технології",
+    "tech": {
+      "thermal": "Тепловізійна зйомка",
+      "multispectral": "Мультиспектральна зйомка",
+      "erg1045": "Периферійний ШІ ERG1045",
+      "lock": "Pixel Lock / NPU Lock"
+    },
+    "follow": "Ми в соцмережах",
+    "terms": "Загальні умови продажу",
+    "privacy": "Політика конфіденційності",
+    "rights": "© {year} Усі права захищено",
+    "toTop": "Нагору"
+  },
+  "newsletter": {
+    "title": "Розсилка",
+    "lead": "Новини та оновлення продукції ERGLON.",
+    "email": "Ваша електронна адреса",
+    "consent": "Я погоджуюся отримувати листи від ERGLON і можу відписатися будь-коли.",
+    "submit": "Підписатися",
+    "sending": "Підписка…",
+    "done": "Дякуємо. Перевірте поштову скриньку: ми надіслали лист із підтвердженням.",
+    "unsubscribed": "Вас відписано від розсилки ERGLON."
+  },
+  "social": {
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "instagram": "Instagram",
+    "x": "X",
+    "google": "Google",
+    "label": "ERGLON у {network}"
+  },
+  "breadcrumb": "Навігаційний ланцюжок",
+  "newTab": "(відкривається в новій вкладці)",
+  "labelled": "{label}: {value}",
+  "illustration": "Ілюстрація",
+  "routeAnnounce": "{title} — сторінку завантажено",
+  "loading": "Завантаження…",
+  "noscript": "Для цієї форми потрібен JavaScript. Зателефонуйте за номером +359 (898) 612-354 або напишіть на info@erglon.com.",
+  "catalogUnavailable": "Каталог продукції зараз недоступний. Зателефонуйте за номером +359 (898) 612-354 або напишіть на info@erglon.com, і ми одразу допоможемо.",
+  "retry": "Спробувати ще раз"
+}

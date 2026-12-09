@@ -1,0 +1,114 @@
+{
+  "name": "TruVision 640",
+  "summary": "Präzision auf neuem Niveau: der Wärmebildkern Erglon TruVision 640 – überzeugende Leistung für jede Anwendung.",
+  "description_md": "Der Wärmebildkern Erglon TruVision 640 ist ein Spitzenprodukt der Kategorie KOMPONENTEN UND OEM. Er bietet ein hochauflösendes Matrixformat von 640 × 480 Pixeln und einen stufenlosen Digitalzoom von 1× – 8×, der auch auf Distanz ein klares, präzises Bild liefert.\n\nDank der integrierten Ungleichförmigkeitskorrektur erhalten Sie stets ein möglichst klares Bild. Die Symboleinblendung überlagert jedes Bild vollständig und zeigt Ihnen alle benötigten Informationen auf einen Blick. Aufnahmen lassen sich extern über SDIO speichern, Video und Standbilder mühelos aufzeichnen.\n\nDarüber hinaus bietet der Wärmebildkern TruVision 640 vielseitige Streaming-Optionen, darunter WLAN-Streaming über SDIO und Streaming über USB 3.0 mit 30 FPS, sodass Sie Ihre Aufnahmen bequem in Echtzeit betrachten können. Zu den Schnittstellen gehören Steuerkanäle über UART oder USB, Peripheriekanäle über I2C oder SDIO sowie Videokanäle über CMOS, LVDS oder USB.\n\nMit einem weiten Betriebstemperaturbereich von -40°C bis +85°C und einem Lagertemperaturbereich von -50°C bis 105°C ist das Produkt auch extremen Witterungsbedingungen gewachsen.\n\nNutzen Sie die zusätzlich verfügbaren Optionen, darunter Akkuladefunktion, USB-Videostreaming, WLAN-Videostreaming, grafischer Schusszähler, grafischer Kompass, Bildschirmsteuerung und geführte Absehen. Mit all diesen Funktionen ist der Wärmebildkern Erglon TruVision 640 eine ausgezeichnete Wahl für Ihre Wärmebildanwendungen.\n\n## Kernmerkmale\n\n- **Kompakt:** geringes Gewicht (nur 12.5 Gramm) und kleine Abmessungen (21 × 21 × 19 mm)\n- **8 Farbpaletten für die Anzeige**\n- **Große Detektionsreichweite:** Personendetektion bis zu 3900 m (mit Objektiv 75 mm)\n- **Integrierter PiP-Modus (Bild-in-Bild)**\n- **Energiesparend**\n- **WLAN-Streaming:** Aufnahmen per Livestream teilen\n- **Schneller Start:** unter 3 Sekunden",
+  "highlights": [
+    "640 × 480",
+    "NETD < 25 mK",
+    "Bis zu 60 Hz",
+    "Digitalzoom 1× – 8×",
+    "21 × 21 × 19 mm",
+    "12 g"
+  ],
+  "specs": [
+    {
+      "title": "Eckdaten",
+      "rows": [
+        {
+          "label": "Abmessungen",
+          "value": "21 × 21 × 19 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "12 g"
+        },
+        {
+          "label": "NETD",
+          "value": "< 25 mK"
+        },
+        {
+          "label": "Matrixformat",
+          "value": "640 × 480"
+        },
+        {
+          "label": "Spektralbereich",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Digitalzoom",
+          "value": "1× – 8× stufenlos"
+        },
+        {
+          "label": "Bildfrequenz",
+          "value": "Bis zu 60 Hz"
+        },
+        {
+          "label": "Auflösung Videoausgang",
+          "value": "640 × 480"
+        },
+        {
+          "label": "Bildausrichtung",
+          "value": "Einstellbar"
+        },
+        {
+          "label": "Ungleichförmigkeitskorrektur",
+          "value": "Integrierter Shutter mit FFC"
+        },
+        {
+          "label": "Symboleinblendung",
+          "value": "Vollständige Einblendung in jedem Bild"
+        },
+        {
+          "label": "Speicher",
+          "value": "Externer Speicher über SDIO"
+        },
+        {
+          "label": "Aufzeichnung",
+          "value": "Video und Standbild"
+        },
+        {
+          "label": "WLAN-Streaming",
+          "value": "Videostream über SDIO"
+        },
+        {
+          "label": "USB-Streaming",
+          "value": "30 FPS, Streaming über USB 3.0"
+        },
+        {
+          "label": "Lagertemperatur",
+          "value": "-50°C bis 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Schnittstellen",
+      "rows": [
+        {
+          "label": "Steuerkanäle",
+          "value": "UART oder USB"
+        },
+        {
+          "label": "Peripheriekanäle",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Videokanäle",
+          "value": "CMOS, LVDS, USB"
+        },
+        {
+          "label": "Eingangsspannung",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "Wärmebildkern TruVision 640, Vorderansicht mit Sensorfenster",
+    "Kleiner TruVision-Kern neben einem Kern TruVision 1280 und einer 1-Euro-Münze zum Größenvergleich"
+  ],
+  "document_titles": [
+    "Benutzerhandbuch TruVision 640",
+    "Spezifikation TruVision 320",
+    "TruVisionPRO Setup 1.1.2.2"
+  ]
+}

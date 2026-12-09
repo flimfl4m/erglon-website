@@ -1,0 +1,77 @@
+{
+  "slug": "quad-vga-flcd-module",
+  "category": "microdisplays",
+  "sort": 80,
+  "status": "published",
+  "name": "Quad-VGA FLCD Module FL1401",
+  "sku": "FL1401",
+  "summary": "FLCOS (ferroelectric liquid crystal on silicon) module with a high-resolution Quad-VGA display (1280 × 960), exceptional color depth and clarity. Designed for precision and efficiency.",
+  "description_md": "Ideal for advanced automotive displays, high-precision cameras, and next-generation wearable devices, the FL1401 module offers:\n\n- **High Resolution:** Quad-VGA (1280 × 960) for crystal-clear visuals.\n- **Superior Color Quality:** 16.78 million colors with RGB888 input.\n- **Compact Design:** Lightweight and compact (17.6 × 14.9 × 9.7 mm), perfect for space-constrained applications.\n- **Energy Efficiency:** Low power consumption at approximately 360mW.\n- **Robust Performance:** Operates effectively in a wide temperature range (-10°C to 70°C).",
+  "highlights": [
+    "Quad-VGA 1280 × 960",
+    "16.78 million colors · RGB888 input",
+    "17.6 × 14.9 × 9.7 mm",
+    "Approximately 360mW",
+    "-10°C to 70°C"
+  ],
+  "specs": [],
+  "tables": [],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/quad-vga-flcd-module/4.png",
+      "alt": "Ferroelectric LCD microdisplay modules with flex cables and a viewfinder optic"
+    },
+    {
+      "src": "recovered/products/images/quad-vga-flcd-module/01.jpg",
+      "alt": "FL1401 module drawing showing the electrode, pin 1, pin 45 and the FPC insert direction"
+    },
+    {
+      "src": "recovered/products/images/quad-vga-flcd-module/02.jpg",
+      "alt": "FL1401 drawing of the FPC connector and its lock lever"
+    },
+    {
+      "src": "recovered/products/images/quad-vga-flcd-module/03.jpg",
+      "alt": "FL1401 drawing of the labeling position"
+    },
+    {
+      "src": "recovered/products/images/quad-vga-flcd-module/2.jpg",
+      "alt": "FL1401 outline drawing, isometric view"
+    },
+    {
+      "src": "recovered/products/images/quad-vga-flcd-module/1.jpg",
+      "alt": "FL1401 dimension drawing, top view"
+    },
+    {
+      "src": "recovered/products/images/quad-vga-flcd-module/3.jpg",
+      "alt": "FL1401 dimension drawing, front view"
+    },
+    {
+      "src": "recovered/products/images/quad-vga-flcd-module/4.jpg",
+      "alt": "FL1401 dimension drawing, side view with the image position"
+    },
+    {
+      "src": "recovered/products/images/quad-vga-flcd-module/6.jpg",
+      "alt": "FL1401 dimension drawing, side view with the ±10° view angle"
+    },
+    {
+      "src": "recovered/products/images/quad-vga-flcd-module/5.jpg",
+      "alt": "FL1401 dimension drawing, cross-section with view angle and glass details"
+    }
+  ],
+  "documents": [
+    {
+      "title": "FL1401 Quad-VGA Specification",
+      "kind": "datasheet",
+      "access": "public",
+      "file": "/files/fl1401-quad-vga-specification.pdf"
+    }
+  ],
+  "related": [
+    "fhd120",
+    "hd036",
+    "svga060",
+    "sxga060"
+  ]
+}

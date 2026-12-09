@@ -1,0 +1,146 @@
+{
+  "name": "XGA061",
+  "summary": "Serie XGA061: 1024×768, 0.61″, pixel da 12 µm; disponibile a colori (base o ad alta luminosità) o in verde monocromatico ad alta luminosità. Per l’osservazione di fascia alta; una soluzione conveniente per diversi settori.",
+  "description_md": "## Caratteristiche del prodotto\n\n- Supporto dei formati 24bit-RGB, 8/16/24bit-YCbCr, BT.656\n- Modalità a consumo ultra-ridotto per progetti a bassissimo consumo\n- Regolazione della luminosità in modalità PWM per mantenere costante il bilanciamento del bianco\n- Contrasto elevato, correzione gamma integrata, curva regolabile\n- Funzione di regolazione digitale della luminosità e del contrasto dell’immagine\n- Temperatura dello schermo leggibile, luminosità regolata in modo adattivo e visualizzazione nitida alle alte e alle basse temperature\n- Supporto della specchiatura orizzontale/verticale dell’immagine e della regolazione libera della posizione di visualizzazione\n- Compatibilità con immagini a bassa risoluzione, visualizzabili in qualsiasi punto dello schermo",
+  "highlights": [
+    "1024×768 · 0.61″",
+    "Dimensione pixel 12 µm",
+    "RGB a strisce",
+    "Contrasto 10000:1",
+    "25Hz~75Hz",
+    "-45°C~+65°C"
+  ],
+  "tables": [
+    {
+      "title": "Caratteristiche tecniche",
+      "columns": [
+        "Serie prodotto",
+        "OLP061XGC02",
+        "OLP061XGC02",
+        "OLP061XGG02",
+        "OLP061XGC03"
+      ],
+      "rows": [
+        [
+          "Caratteristiche",
+          "A colori, basso consumo",
+          "A colori, alte prestazioni",
+          "Verde monocromatico, altissima luminosità",
+          "A colori, altissima luminosità"
+        ],
+        [
+          "Risoluzione",
+          "1024×768",
+          "1024×768",
+          "1024×768",
+          "1024×768"
+        ],
+        [
+          "Dimensione pixel",
+          "12µm×12µm",
+          "12µm×12µm",
+          "12µm×12µm",
+          "12µm×12µm"
+        ],
+        [
+          "Dimensioni del display",
+          "0.61″ (12.29mm×9.22mm)",
+          "0.61″ (12.29mm×9.22mm)",
+          "0.61″ (12.29mm×9.22mm)",
+          "0.61″ (12.29mm×9.22mm)"
+        ],
+        [
+          "Disposizione dei pixel",
+          "RGB a strisce",
+          "RGB a strisce",
+          "RGB a strisce",
+          "RGB a strisce"
+        ],
+        [
+          "Uniformità di luminosità",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Contrasto",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Scala di grigi",
+          "256 livelli",
+          "256 livelli",
+          "256 livelli",
+          "256 livelli"
+        ],
+        [
+          "Frequenza di aggiornamento",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz"
+        ],
+        [
+          "Interfaccia video",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656"
+        ],
+        [
+          "Luminosità massima",
+          "300nit",
+          "400nit",
+          "10000nit",
+          "4000nit"
+        ],
+        [
+          "Luminosità tipica",
+          "100nit",
+          "200nit",
+          "5000nit",
+          "4000nit"
+        ],
+        [
+          "Consumo tipico",
+          "60mW@25Hz",
+          "150mW",
+          "170mW",
+          "380mW"
+        ],
+        [
+          "Tensione di alimentazione (analogica)",
+          "+5V",
+          "+5V",
+          "+5V",
+          "+5V"
+        ],
+        [
+          "Tensione di alimentazione (digitale)",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V"
+        ],
+        [
+          "Temperatura di esercizio",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Microdisplay OLED XGA061, vista frontale",
+    "Microdisplay OLED XGA061 con un’immagine visualizzata, vista in prospettiva",
+    "Microdisplay OLED XGA061, vista in prospettiva",
+    "Microdisplay OLED XGA061, vista posteriore della scheda di pilotaggio con il connettore",
+    "Microdisplay OLED XGA061, vista posteriore in prospettiva della scheda di pilotaggio"
+  ]
+}

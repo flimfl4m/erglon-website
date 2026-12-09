@@ -1,0 +1,76 @@
+{
+  "id": 1,
+  "slug": "softuerni-produkti",
+  "title": "Доставка на специализирани софтуерни продукти",
+  "date": "2018-06-24",
+  "publishedAt": "2018-06-24T15:09:00Z",
+  "wpId": 1549,
+  "lang": "bg",
+  "official": true,
+  "image": "/files/news/softuerni-produkti/cover.webp",
+  "imageAlt": "Флагът на Европейския съюз с надпис „Европейски съюз, Европейски фонд за регионално развитие“ и логото на Оперативна програма „Иновации и конкурентоспособност“",
+  "imageW": 1200,
+  "imageH": 628,
+  "cover": 1,
+  "pictures": [
+    {
+      "id": 1,
+      "src": "/files/news/softuerni-produkti/cover.webp",
+      "width": 1200,
+      "height": 628
+    }
+  ],
+  "excerpt": "“Ерглон” ЕООД обявява публична покана с предмет „Доставка на специализирани софтуерни продукти“ във връзка с…",
+  "body": "**“Ерглон” ЕООД обявява публична покана с предмет „Доставка на специализирани софтуерни продукти“ във връзка с изпълнение на проект BG16RFOP002-1.005-0264-C01 „Изследване и развитие на иновативно устройство Thruvision за обработка и интерпретиране на изображения в електромагнитния спектър на светлината от 0.38 um до 12 um“**\n\n## Документи за кандидатстване:\n\n- [**Техническа спецификация**](/files/news/softuerni-produkti/technical-specification.pdf)\n- [**Проект за договор**](/files/news/softuerni-produkti/proektodogovor-corr.pdf)\n- [**Приложение 1. Общи условия към договор**](/files/news/softuerni-produkti/prilojenie-1-3.pdf)\n- [**Приложение 3.2. Публична покана**](/files/news/softuerni-produkti/prilojenie-3-2-publichna-pokana-pms-160-3.pdf)\n- [**Приложение 3.3. Изисквания към офертите**](/files/news/softuerni-produkti/prilojenie-3-3-iziskvania-oferti-pms-160-5.pdf)\n- [**Приложение 3.4. Оферта**](/files/news/softuerni-produkti/prilojenie-3-4-oferta-pms-160-3.doc)\n- [**Приложение 3.6. Методика за оценка**](/files/news/softuerni-produkti/prilojenie-3-6-metodika-za-ocenka-pms-160-2.pdf)\n- [**Приложение 3.7. Декларация**](/files/news/softuerni-produkti/prilojenie-3-7-declaracia-zusesif-pms-160-3.doc)",
+  "bodyHtml": "<p><strong>“Ерглон” ЕООД обявява публична покана с предмет „Доставка на специализирани софтуерни продукти“ във връзка с изпълнение на проект BG16RFOP002-1.005-0264-C01 „Изследване и развитие на иновативно устройство Thruvision за обработка и интерпретиране на изображения в електромагнитния спектър на светлината от 0.38 um до 12 um“</strong></p>\n<h2>Документи за кандидатстване:</h2>\n<ul><li><a href=\"/files/news/softuerni-produkti/technical-specification.pdf\"><strong>Техническа спецификация</strong></a></li><li><a href=\"/files/news/softuerni-produkti/proektodogovor-corr.pdf\"><strong>Проект за договор</strong></a></li><li><a href=\"/files/news/softuerni-produkti/prilojenie-1-3.pdf\"><strong>Приложение 1. Общи условия към договор</strong></a></li><li><a href=\"/files/news/softuerni-produkti/prilojenie-3-2-publichna-pokana-pms-160-3.pdf\"><strong>Приложение 3.2. Публична покана</strong></a></li><li><a href=\"/files/news/softuerni-produkti/prilojenie-3-3-iziskvania-oferti-pms-160-5.pdf\"><strong>Приложение 3.3. Изисквания към офертите</strong></a></li><li><a href=\"/files/news/softuerni-produkti/prilojenie-3-4-oferta-pms-160-3.doc\"><strong>Приложение 3.4. Оферта</strong></a></li><li><a href=\"/files/news/softuerni-produkti/prilojenie-3-6-metodika-za-ocenka-pms-160-2.pdf\"><strong>Приложение 3.6. Методика за оценка</strong></a></li><li><a href=\"/files/news/softuerni-produkti/prilojenie-3-7-declaracia-zusesif-pms-160-3.doc\"><strong>Приложение 3.7. Декларация</strong></a></li></ul>",
+  "attachments": [
+    {
+      "id": 1,
+      "label": "Техническа спецификация",
+      "href": "/files/news/softuerni-produkti/technical-specification.pdf",
+      "bytes": 377843
+    },
+    {
+      "id": 2,
+      "label": "Проект за договор",
+      "href": "/files/news/softuerni-produkti/proektodogovor-corr.pdf",
+      "bytes": 402834
+    },
+    {
+      "id": 3,
+      "label": "Приложение 1. Общи условия към договор",
+      "href": "/files/news/softuerni-produkti/prilojenie-1-3.pdf",
+      "bytes": 368791
+    },
+    {
+      "id": 4,
+      "label": "Приложение 3.2. Публична покана",
+      "href": "/files/news/softuerni-produkti/prilojenie-3-2-publichna-pokana-pms-160-3.pdf",
+      "bytes": 550348
+    },
+    {
+      "id": 5,
+      "label": "Приложение 3.3. Изисквания към офертите",
+      "href": "/files/news/softuerni-produkti/prilojenie-3-3-iziskvania-oferti-pms-160-5.pdf",
+      "bytes": 348624
+    },
+    {
+      "id": 6,
+      "label": "Приложение 3.4. Оферта",
+      "href": "/files/news/softuerni-produkti/prilojenie-3-4-oferta-pms-160-3.doc",
+      "bytes": 123392
+    },
+    {
+      "id": 7,
+      "label": "Приложение 3.6. Методика за оценка",
+      "href": "/files/news/softuerni-produkti/prilojenie-3-6-metodika-za-ocenka-pms-160-2.pdf",
+      "bytes": 404139
+    },
+    {
+      "id": 8,
+      "label": "Приложение 3.7. Декларация",
+      "href": "/files/news/softuerni-produkti/prilojenie-3-7-declaracia-zusesif-pms-160-3.doc",
+      "bytes": 98304
+    }
+  ]
+}

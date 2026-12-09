@@ -1,0 +1,176 @@
+{
+  "slug": "xga061",
+  "category": "microdisplays",
+  "sort": 10,
+  "status": "published",
+  "name": "XGA061",
+  "sku": "XGA061",
+  "summary": "XGA061 series: 1024×768, 0.61″, 12 µm pixels; basic full color, high-brightness full color or high-brightness single green. For high-end observation; a cost-effective solution for various industries.",
+  "description_md": "## Product Features\n\n- Support 24bit-RGB, 8/16/24bit-YCbCr, BT.656 format\n- Ultra-low-power mode for extreme low-power designs\n- PWM dimming mode to keep white balance consistent\n- High contrast, Gamma built-in, adjustable curve\n- With image digital brightness, contrast adjustment function\n- The screen temperature is readable, the brightness is adaptively adjusted, and the display is clear at high and low temperatures\n- Support image horizontal/vertical mirroring, support arbitrary adjustment of display position\n- Compatible with low-resolution images to display anywhere on the screen",
+  "highlights": [
+    "1024×768 · 0.61″",
+    "12 µm pixel size",
+    "RGB bar",
+    "10000:1 contrast",
+    "25Hz~75Hz",
+    "-45°C~+65°C"
+  ],
+  "specs": [],
+  "tables": [
+    {
+      "title": "Product characteristics",
+      "columns": [
+        "Product series",
+        "OLP061XGC02",
+        "OLP061XGC02",
+        "OLP061XGG02",
+        "OLP061XGC03"
+      ],
+      "rows": [
+        [
+          "Features",
+          "Low power full color",
+          "High performance full color",
+          "Ultra brightness single green",
+          "Ultra brightness full color"
+        ],
+        [
+          "Resolution",
+          "1024×768",
+          "1024×768",
+          "1024×768",
+          "1024×768"
+        ],
+        [
+          "Pixel size",
+          "12µm×12µm",
+          "12µm×12µm",
+          "12µm×12µm",
+          "12µm×12µm"
+        ],
+        [
+          "Display size",
+          "0.61″ (12.29mm×9.22mm)",
+          "0.61″ (12.29mm×9.22mm)",
+          "0.61″ (12.29mm×9.22mm)",
+          "0.61″ (12.29mm×9.22mm)"
+        ],
+        [
+          "Pixel arrangement",
+          "RGB bar",
+          "RGB bar",
+          "RGB bar",
+          "RGB bar"
+        ],
+        [
+          "Brightness uniformity",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Contrast",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Grayscale",
+          "Level 256",
+          "Level 256",
+          "Level 256",
+          "Level 256"
+        ],
+        [
+          "Refresh rate",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz"
+        ],
+        [
+          "Video interface",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656"
+        ],
+        [
+          "Maximum brightness",
+          "300nit",
+          "400nit",
+          "10000nit",
+          "4000nit"
+        ],
+        [
+          "Typical brightness",
+          "100nit",
+          "200nit",
+          "5000nit",
+          "4000nit"
+        ],
+        [
+          "Typical power consumption",
+          "60mW@25Hz",
+          "150mW",
+          "170mW",
+          "380mW"
+        ],
+        [
+          "Supply voltage (Analog)",
+          "+5V",
+          "+5V",
+          "+5V",
+          "+5V"
+        ],
+        [
+          "Supply voltage (Digital)",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V"
+        ],
+        [
+          "Operating temperature",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/xga061/348ac08428dff746862031d7cc740bab.png",
+      "alt": "XGA061 OLED microdisplay, front view"
+    },
+    {
+      "src": "recovered/products/images/xga061/4a856b880c147182d0f3f029c6182fa2.png",
+      "alt": "XGA061 OLED microdisplay showing an image, angled view"
+    },
+    {
+      "src": "recovered/products/images/xga061/7ef3620f00496cb9efc84f9fd2dae4a6.png",
+      "alt": "XGA061 OLED microdisplay, angled view"
+    },
+    {
+      "src": "recovered/products/images/xga061/218865ce39ee57b5bda805c67ac12f0a.png",
+      "alt": "XGA061 OLED microdisplay, rear view of the driver board with its connector"
+    },
+    {
+      "src": "recovered/products/images/xga061/9c7177389f1f2895beb929deddbbbac6.png",
+      "alt": "XGA061 OLED microdisplay, angled rear view of the driver board"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "xga039",
+    "sxga096",
+    "sxga060",
+    "svga060"
+  ]
+}

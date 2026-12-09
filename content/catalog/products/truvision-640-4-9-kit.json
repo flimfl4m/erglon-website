@@ -1,0 +1,220 @@
+{
+  "slug": "truvision-640-4-9-kit",
+  "category": "thermal-cores",
+  "sort": 50,
+  "status": "published",
+  "name": "TruVision 640-4.9 kit",
+  "sku": null,
+  "summary": "TruVision 640-4.9 kit Drone Thermal Camera — 320 × 240 or 640 × 480, 12 µm, NETD < 20 mK, 32 GB eMMC, 60 Hz, waterproof and shockproof. Optimized for UAV platforms.",
+  "description_md": "The TruVision 640-4.9 kit Drone Thermal Camera combines advanced thermal imaging, built-in AI, and a rugged MIL-style design in a compact, lightweight package optimized for unmanned platforms. Featuring a 12 µm, NETD < 20 mK thermal detector with high-performance 640 × 480 or 320 × 240 sensors, it delivers exceptional image quality and reliable target detection.\n\nIntegrated 32 GB onboard memory provides up to 4-6 hours of continuous field recording. Its durable construction is ideal for drones and intelligent surveillance systems requiring minimal operator intervention. Built-in video recording, wide power input, advanced overlays, configurable color palettes, and USB Type-C and analog video interfaces provide exceptional integration flexibility.",
+  "highlights": [
+    "320 × 240 or 640 × 480 · 12 µm",
+    "NETD < 20 mK",
+    "4.9 mm lens",
+    "32 GB eMMC",
+    "60 Hz",
+    "Waterproof and shockproof"
+  ],
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        {
+          "label": "Detector",
+          "value": "12 µm thermal detector"
+        },
+        {
+          "label": "NETD",
+          "value": "< 20 mK"
+        },
+        {
+          "label": "Frame Rate",
+          "value": "60 Hz"
+        },
+        {
+          "label": "Digital Zoom",
+          "value": "1×, 2×, 4×, 8×"
+        },
+        {
+          "label": "Color Palettes",
+          "value": "Adjustable"
+        },
+        {
+          "label": "Overlay",
+          "value": "Full on-board overlay"
+        },
+        {
+          "label": "Non-Uniformity Correction",
+          "value": "Built-in shutter with FFC"
+        },
+        {
+          "label": "Spectral Range",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Picture-in-Picture",
+          "value": "Supported"
+        },
+        {
+          "label": "Internal Storage",
+          "value": "Built-in eMMC (32 GB)"
+        },
+        {
+          "label": "Standby Mode",
+          "value": "Supported"
+        },
+        {
+          "label": "Video Output",
+          "value": "Analog or USB"
+        },
+        {
+          "label": "Onboard Image Capture",
+          "value": "Supported"
+        },
+        {
+          "label": "Onboard Video Recording",
+          "value": "Supported"
+        },
+        {
+          "label": "External Power Supply",
+          "value": "Compatible"
+        },
+        {
+          "label": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "label": "Shockproof",
+          "value": "Yes"
+        },
+        {
+          "label": "Warranty",
+          "value": "2 years"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Technical Specifications",
+      "columns": [
+        "",
+        "320 4.9mm",
+        "640 4.9mm"
+      ],
+      "rows": [
+        [
+          "Detector Type",
+          "320 × 240 12 µm",
+          "640 × 480 12 µm"
+        ],
+        [
+          "FoV [H × V]",
+          "44.9° × 33.7°",
+          "89.8° × 67.4°"
+        ],
+        [
+          "Lens",
+          "4.9 mm",
+          "4.9 mm"
+        ],
+        [
+          "Memory",
+          "32 GB eMMC — 4 hours of video",
+          "32 GB eMMC — 4 hours of video"
+        ],
+        [
+          "Package",
+          "Single Package with USB3.2 / Analog out",
+          "Single Package with USB3.2 / Analog out"
+        ],
+        [
+          "Size",
+          "21 × 21 × 30 mm (0.8 × 0.8 × 1.18 in)",
+          "21 × 21 × 30 mm (0.8 × 0.8 × 1.18 in)"
+        ],
+        [
+          "Weight",
+          "30 g",
+          "30 g"
+        ],
+        [
+          "NETD",
+          "< 20 mK",
+          "< 20 mK"
+        ]
+      ]
+    },
+    {
+      "title": "Detection Ranges",
+      "columns": [
+        "Model",
+        "Human Detection",
+        "Vehicle Detection",
+        "Human Recognition",
+        "Vehicle Recognition",
+        "Human ID",
+        "Vehicle ID"
+      ],
+      "rows": [
+        [
+          "LWIR 320-4.9",
+          "210 m",
+          "510 m",
+          "50 m",
+          "130 m",
+          "30 m",
+          "60 m"
+        ],
+        [
+          "LWIR 640-4.9",
+          "210 m",
+          "510 m",
+          "50 m",
+          "130 m",
+          "30 m",
+          "60 m"
+        ]
+      ]
+    }
+  ],
+  "video_url": null,
+  "fov": {
+    "h": 89.8,
+    "v": 67.4
+  },
+  "images": [
+    {
+      "src": "recovered/products/images/truvision-640-4-9-kit/ThruVision-9mm-Kit-side-view-smaller.webp",
+      "alt": "TruVision thermal core kit with lens, side view"
+    },
+    {
+      "src": "recovered/products/images/truvision-640-4-9-kit/ThruVision-9mm-Kit-front-view-smaller.webp",
+      "alt": "TruVision thermal core kit, front view of the lens"
+    },
+    {
+      "src": "recovered/products/images/truvision-640-4-9-kit/ThruVision-9mm-Kit-top-view-smaller.webp",
+      "alt": "TruVision thermal core kit with lens, top view"
+    }
+  ],
+  "documents": [
+    {
+      "title": "TruVision 320 Specification",
+      "kind": "datasheet",
+      "access": "request",
+      "file": null
+    },
+    {
+      "title": "TruVisionPRO Setup 1.1.2.2",
+      "kind": "software",
+      "access": "request",
+      "file": null
+    }
+  ],
+  "related": [
+    "truvision-640-9-kit",
+    "truvision-640-19-kit",
+    "truvision-640-pro",
+    "truvision-1280-pro-max"
+  ]
+}

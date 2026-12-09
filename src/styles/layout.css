@@ -1,0 +1,801 @@
+/* Site chrome: skip link, header, navigation, menus, footer, action bar, sheets, dialogs. */
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 200;
+  padding: 12px 18px;
+  background: var(--color-white);
+  color: var(--color-ink);
+  font-weight: 700;
+  transform: translateY(-160%);
+  transition: transform 0.2s;
+}
+.skip-link:focus {
+  transform: none;
+}
+
+/* --- Header --- */
+.site-header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 60;
+  height: var(--header-h);
+  transition: transform 0.45s var(--ease-out-expo), background-color 0.3s, border-color 0.3s;
+  border-bottom: 1px solid transparent;
+}
+.site-header[data-solid='true'] {
+  background: rgba(10, 16, 24, 0.86);
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  border-bottom-color: rgba(140, 155, 176, 0.14);
+}
+.site-header[data-hidden='true'] {
+  transform: translateY(-100%);
+}
+/* A page that starts on paper (the legal pages) has the solid header from the top: the transparent one would put
+   the white logo and controls on near-white. A rule of its own, so a browser without :has() drops only this. */
+body:has(main > .surface-paper:first-child) .site-header {
+  background: rgba(10, 16, 24, 0.86);
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  border-bottom-color: rgba(140, 155, 176, 0.14);
+}
+.site-header__inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 2vw, 28px);
+}
+.site-header__logo {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px; /* a touch target, though the wordmark is shorter */
+  flex: none;
+  color: var(--color-white);
+}
+.site-header__logo svg {
+  height: 34px;
+  width: auto;
+}
+.site-header__end {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.site-nav {
+  margin-left: clamp(8px, 2vw, 32px);
+}
+.site-nav > ul {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.site-nav__item {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.site-nav__link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 12px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.0625rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--color-mist);
+  transition: color 0.2s;
+}
+.site-nav__link:hover,
+.site-nav__link[aria-current='page'] {
+  color: var(--color-white);
+}
+.site-nav__link[aria-current='page']::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 6px;
+  height: 2px;
+  background: var(--color-heat);
+}
+/* The chevron sits close to its link without overlapping it: two targets that overlap fail WCAG 2.5.8. */
+.site-nav__link:has(+ .site-nav__toggle) {
+  padding-right: 4px;
+}
+.site-nav__link:has(+ .site-nav__toggle)[aria-current='page']::after {
+  right: 4px;
+}
+.site-nav__toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 44px;
+  color: var(--color-fog);
+  background: none;
+  border: 0;
+}
+.site-nav__toggle svg {
+  width: 10px;
+  height: 10px;
+  transition: transform 0.3s var(--ease-out-expo);
+}
+.site-nav__toggle[aria-expanded='true'] svg {
+  transform: rotate(180deg);
+}
+.site-nav__panel {
+  position: absolute;
+  top: calc(100% + 14px);
+  left: -12px;
+  width: 360px;
+  padding: 10px;
+  background: rgba(10, 16, 24, 0.97);
+  border: var(--hairline-strong);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+.site-nav__panel[hidden] {
+  display: none;
+}
+.site-nav__panel a {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  gap: 10px;
+  align-items: center;
+  padding: 12px 12px;
+  color: var(--color-mist);
+  font-size: 1rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+.site-nav__panel a:hover,
+.site-nav__panel a:focus-visible {
+  background: var(--color-steel);
+  color: var(--color-white);
+}
+.site-nav__panel .idx {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-cyan);
+}
+.site-nav__panel .all {
+  border-top: var(--hairline);
+  margin-top: 6px;
+  padding-top: 14px;
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+}
+
+/* Language switch */
+.lang {
+  position: relative;
+}
+/* A flag beside each language's name (components/Flag.tsx). The ring keeps the white bands visible on the dark menu. */
+.flag {
+  display: block;
+  flex: none;
+  width: 21px;
+  height: 14px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+.lang__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 42px;
+  padding: 0 12px;
+  background: none;
+  border: var(--hairline-strong);
+  color: var(--color-white);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.lang__btn:hover {
+  border-color: var(--color-cyan);
+}
+.lang__btn svg {
+  width: 16px;
+  height: 16px;
+  color: var(--color-cyan);
+}
+.lang__list {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  min-width: 220px;
+  padding: 8px;
+  background: rgba(10, 16, 24, 0.98);
+  border: var(--hairline-strong);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+.lang__list[hidden] {
+  display: none;
+}
+.lang__list a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  color: var(--color-mist);
+  font-size: 1rem;
+}
+.lang__list a:hover,
+.lang__list a:focus-visible {
+  background: var(--color-steel);
+  color: var(--color-white);
+}
+.lang__list a[aria-current='true'] {
+  color: var(--color-white);
+}
+.lang__list a[aria-current='true']::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  align-self: center;
+  background: var(--color-heat);
+}
+.lang__list .code {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-fog);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.menu-btn {
+  display: none;
+  align-items: center;
+  gap: 10px;
+  height: 42px;
+  padding: 0 12px;
+  background: none;
+  border: var(--hairline-strong);
+  color: var(--color-white);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.menu-btn__bars {
+  display: grid;
+  gap: 4px;
+  width: 18px;
+}
+.menu-btn__bars i {
+  height: 1.5px;
+  background: currentColor;
+}
+.menu-btn__bars i:nth-child(2) {
+  width: 60%;
+  justify-self: end;
+}
+
+.site-header .header-cta {
+  white-space: nowrap;
+}
+@media (max-width: 1365px) {
+  .site-nav {
+    margin-left: 4px;
+  }
+  .site-nav__link {
+    padding: 0 9px;
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+  }
+  .site-nav__link[aria-current='page']::after {
+    left: 9px;
+    right: 9px;
+  }
+}
+@media (max-width: 1119px) {
+  .site-nav,
+  .site-header .header-cta {
+    display: none;
+  }
+  .menu-btn {
+    display: inline-flex;
+  }
+}
+@media (max-width: 479px) {
+  .site-header__logo svg {
+    height: 28px;
+  }
+  .lang__btn .lang__label {
+    display: none;
+  }
+}
+/* The smallest phones: the menu button keeps its bars and says "Menu" to screen readers only. */
+@media (max-width: 359px) {
+  .menu-btn {
+    width: 44px;
+    padding: 0;
+    justify-content: center;
+  }
+  .menu-btn__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+/* --- Mobile menu --- */
+.mmenu {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-void);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.mmenu[hidden] {
+  display: none;
+}
+.mmenu__top {
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: none;
+}
+.mmenu__nav {
+  padding-block: 24px 32px;
+}
+.mmenu__nav > ul > li {
+  border-bottom: var(--hairline);
+}
+.mmenu__nav a.mmenu__main {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 16px 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2rem, 7vw, 2.75rem);
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+.mmenu__nav a.mmenu__main .idx {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--color-cyan);
+}
+.mmenu__nav a[aria-current='page'] {
+  color: var(--color-heat);
+}
+.mmenu__sub {
+  display: grid;
+  gap: 2px;
+  padding: 0 0 16px 32px;
+}
+.mmenu__sub a {
+  padding: 8px 0;
+  color: var(--color-mist);
+}
+.mmenu__langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 20px;
+}
+.mmenu__langs a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border: var(--hairline-strong);
+  font-size: 0.9375rem;
+  color: var(--color-mist);
+}
+.mmenu__langs a[aria-current='true'] {
+  border-color: var(--color-heat);
+  color: var(--color-white);
+}
+.mmenu__contact {
+  display: grid;
+  gap: 8px;
+  padding-bottom: 40px;
+  color: var(--color-mist);
+}
+.mmenu__contact a {
+  color: var(--color-white);
+}
+
+/* --- Footer --- */
+.site-footer {
+  position: relative;
+  background: var(--color-night);
+  border-top: var(--hairline);
+  padding-top: clamp(64px, 8vw, 112px);
+  padding-bottom: 32px;
+  overflow: hidden;
+}
+.site-footer > .container {
+  position: relative;
+  z-index: 1; /* above the watermark */
+}
+.site-footer__grid {
+  display: grid;
+  gap: 40px;
+}
+@media (min-width: 760px) {
+  .site-footer__grid {
+    grid-template-columns: 1.2fr 1fr 1fr;
+  }
+}
+@media (min-width: 1180px) {
+  .site-footer__grid {
+    grid-template-columns: 1.5fr 1fr 0.8fr 1fr 1.4fr;
+  }
+}
+.site-footer__brand svg {
+  height: 40px;
+  width: auto;
+  color: var(--color-white);
+}
+.site-footer__tagline {
+  margin-top: 20px;
+  max-width: 36ch;
+  color: var(--color-fog);
+  font-size: 0.9375rem;
+}
+.site-footer h2 {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-cyan);
+  margin-bottom: 18px;
+}
+/* Link lists stack; the social links stay a horizontal bar (.social), as on the Contact page. */
+.site-footer__grid ul:not(.social) {
+  display: grid;
+  gap: 10px;
+}
+.site-footer a {
+  color: var(--color-mist);
+  transition: color 0.2s;
+}
+.site-footer a:hover {
+  color: var(--color-white);
+}
+.site-footer address {
+  font-style: normal;
+  display: grid;
+  gap: 10px;
+  color: var(--color-mist);
+}
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.social a {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: var(--hairline-strong);
+  color: var(--color-mist);
+  transition: border-color 0.2s, color 0.2s;
+}
+.social a:hover {
+  border-color: var(--color-cyan);
+  color: var(--color-white);
+}
+.social svg {
+  width: 18px;
+  height: 18px;
+}
+.site-footer__bottom {
+  margin-top: clamp(56px, 7vw, 96px);
+  padding-top: 24px;
+  border-top: var(--hairline);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: var(--color-fog);
+}
+.site-footer__bottom ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+.site-footer__mark {
+  z-index: 0;
+  position: absolute;
+  right: -2vw;
+  bottom: -3vw;
+  width: min(46vw, 620px);
+  color: rgba(140, 155, 176, 0.05);
+  pointer-events: none;
+}
+
+/* Newsletter (footer) */
+.newsletter .form {
+  gap: 12px;
+}
+.newsletter__row {
+  display: flex;
+  flex-wrap: wrap; /* the button goes under the field when the column is too narrow for both */
+  gap: 8px;
+}
+.newsletter__row .field__control {
+  flex: 1 1 220px; /* below that the button goes underneath, so the placeholder is never cut (uk: 22 letters) */
+  min-width: 0;
+}
+.newsletter .check {
+  font-size: 0.8125rem;
+}
+
+/* --- Phone action bar --- */
+.action-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 55;
+  display: none;
+  /* The main action gets the room: "Call" is one short word with an icon. */
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 8px;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  background: rgba(5, 8, 13, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-top: var(--hairline-strong);
+  transition: transform 0.4s var(--ease-out-expo);
+}
+.action-bar[data-hidden='true'] {
+  transform: translateY(110%);
+}
+.action-bar .btn {
+  min-height: 48px;
+  font-size: 0.9375rem;
+  padding: 0 0.75rem;
+  --notch: 9px;
+}
+@media (max-width: 767px) {
+  .action-bar {
+    display: grid;
+  }
+  .action-bar .btn {
+    white-space: nowrap;
+  }
+  body {
+    padding-bottom: calc(70px + env(safe-area-inset-bottom));
+  }
+}
+
+@media (max-width: 359px) {
+  .action-bar .btn {
+    font-size: 0.875rem;
+    padding: 0 0.5rem;
+  }
+}
+
+/* --- Page-change sheet --- */
+.page-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  pointer-events: none;
+  visibility: hidden;
+  overflow: hidden;
+}
+.page-sheet__panel {
+  position: absolute;
+  inset: 0;
+  background: var(--color-void);
+  /* Out of sight until a page change moves it (motion/transitions.ts). */
+  transform: translateY(-100%);
+}
+.page-sheet__panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(140, 155, 176, 0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(140, 155, 176, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.page-sheet__line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--color-cyan);
+  box-shadow: 0 0 18px 2px rgba(6, 217, 250, 0.7), 0 0 60px 8px rgba(6, 217, 250, 0.25);
+}
+
+/* --- Dialog (engineering support, documents, gallery) --- */
+.dialog {
+  margin: auto; /* Tailwind 4's preflight zeroes <dialog> margins, which would pin it to the top-left corner */
+  width: min(640px, calc(100% - 24px));
+  max-height: calc(100svh - 32px);
+  padding: 0;
+  border: var(--hairline-strong);
+  background: var(--color-night);
+  color: var(--color-mist);
+  overflow: auto;
+}
+.dialog::backdrop {
+  background: rgba(5, 8, 13, 0.78);
+  backdrop-filter: blur(6px);
+}
+.dialog__head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 24px 24px 16px;
+  background: var(--color-night);
+  border-bottom: var(--hairline);
+}
+.dialog__body {
+  padding: 24px;
+}
+.dialog__close {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  background: none;
+  border: var(--hairline-strong);
+  color: var(--color-white);
+}
+.dialog__close:hover {
+  border-color: var(--color-cyan);
+}
+.dialog--wide {
+  width: min(1200px, calc(100% - 24px));
+  background: var(--color-void);
+}
+
+/* --- Language suggestion toast --- */
+.suggest {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  z-index: 70;
+  transform: translateX(-50%);
+  width: min(560px, calc(100% - 24px));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  padding: 14px 16px;
+  background: rgba(10, 16, 24, 0.97);
+  border: var(--hairline-strong);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+.suggest p {
+  flex: 1 1 220px;
+  font-size: 0.9375rem;
+  color: var(--color-white);
+}
+.suggest__actions {
+  display: flex;
+  gap: 8px;
+}
+@media (max-width: 767px) {
+  .suggest {
+    bottom: calc(84px + env(safe-area-inset-bottom));
+  }
+}
+
+/* --- Custom cursor (fine pointers only) --- */
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 120;
+  width: 28px;
+  height: 28px;
+  margin: -14px 0 0 -14px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s, width 0.35s var(--ease-servo), height 0.35s var(--ease-servo), margin 0.35s var(--ease-servo);
+}
+.cursor.is-on {
+  opacity: 1;
+}
+.cursor i {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border: 0 solid var(--color-cyan);
+}
+.cursor i:nth-child(1) { top: 0; left: 0; border-top-width: 1.5px; border-left-width: 1.5px; }
+.cursor i:nth-child(2) { top: 0; right: 0; border-top-width: 1.5px; border-right-width: 1.5px; }
+.cursor i:nth-child(3) { bottom: 0; right: 0; border-bottom-width: 1.5px; border-right-width: 1.5px; }
+.cursor i:nth-child(4) { bottom: 0; left: 0; border-bottom-width: 1.5px; border-left-width: 1.5px; }
+.cursor::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 2px;
+  height: 2px;
+  margin: -1px 0 0 -1px;
+  background: var(--color-cyan);
+}
+.cursor.is-hover {
+  width: 52px;
+  height: 52px;
+  margin: -26px 0 0 -26px;
+}
+.cursor.is-hover i {
+  border-color: var(--color-heat);
+}
+
+main:focus {
+  outline: none;
+}
+main h1:focus {
+  outline: none;
+}
+/* Targets of in-page links (App.tsx focusTarget) take focus so the keyboard continues from there; they aren't
+   controls, so they show no ring. */
+section[tabindex='-1']:focus,
+div[tabindex='-1']:focus {
+  outline: none;
+}
+
+/* --- Touch screens: every target at least 44 px ---
+   A mouse keeps the denser layout. Lists of links lose their gaps: each link is now tall enough to space itself. */
+@media (pointer: coarse) {
+  .menu-btn,
+  .lang__btn {
+    height: 44px;
+  }
+  .site-footer__grid ul:not(.social),
+  .site-footer address,
+  .mmenu__sub,
+  .mmenu__contact {
+    gap: 0;
+  }
+  .site-footer__bottom ul {
+    gap: 0 24px;
+  }
+  .site-footer__grid ul:not(.social) a,
+  .site-footer__bottom a,
+  .site-footer address a,
+  .mmenu__contact a,
+  .mmenu__langs a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    min-width: 44px; /* a short word ("News") is still a whole target */
+  }
+  .mmenu__sub a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0;
+  }
+}

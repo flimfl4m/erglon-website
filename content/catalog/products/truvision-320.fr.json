@@ -1,0 +1,109 @@
+{
+  "name": "TruVision 320",
+  "summary": "Découvrez l’avenir de l’imagerie thermique avec le cœur thermique Erglon TruVision 320 : précision et polyvalence dans un format compact.",
+  "description_md": "Vous cherchez un cœur thermique hautes performances à intégrer dans votre propre système d’imagerie ? Le cœur thermique Erglon TruVision 320 répond à ce besoin. Avec un pas de pixel de 12 µm, ce cœur compact offre des performances élevées et des images d’une grande netteté dans la bande spectrale LWIR 8 µm – 14 µm. Son format de matrice de 320 × 240 vous donne un niveau de détail confortable, et l’orientation réglable de l’image vous permet d’adapter la configuration à vos besoins. Ce cœur thermique dispose aussi d’un obturateur intégré avec FFC, d’une correction de non-uniformité et d’une incrustation complète de symboles à chaque image, pour que vous ayez toujours sous les yeux les informations utiles. Et avec des options comme la diffusion vidéo Wi-Fi et USB, la charge de batterie, le compteur de tirs graphique et la boussole graphique, ce cœur est aussi polyvalent que performant.\n\nQue vous conceviez un système d’imagerie sur mesure ou que vous souhaitiez moderniser un système existant, le cœur thermique Erglon TruVision 320 est le choix idéal. Les possibilités sont nombreuses, de l’observation nocturne de la faune aux missions de recherche et de sauvetage : ce cœur thermique est l’outil par excellence pour tous les passionnés d’imagerie thermique. Pourquoi attendre ? Commandez le vôtre dès aujourd’hui et découvrez par vous-même la technologie Erglon.\n\n## Caractéristiques du cœur\n\n- **Compact :** faible poids (seulement 12.5 grammes) et dimensions réduites (21 × 21 × 19 mm)\n- **8 styles de palettes d’affichage**\n- **Longue portée de détection :** détection d’une personne jusqu’à 3900 m avec un objectif de 75 mm\n- **Mode PiP (image dans l’image) intégré**\n- **Économie d’énergie**\n- **Diffusion Wi-Fi :** partagez vos images en direct\n- **Démarrage rapide :** moins de 3 secondes\n\n## Options\n\n- Charge de batterie\n- Flux vidéo USB\n- Flux vidéo Wi-Fi\n- Compteur de tirs graphique\n- Boussole graphique\n- Commandes à l’écran\n- Application Android et iOS\n- Réticules guidés",
+  "highlights": [
+    "320 × 240 · 12 µm",
+    "NETD < 25 mK",
+    "Jusqu’à 60 Hz",
+    "Zoom numérique 1× – 4×",
+    "12 g",
+    "LWIR 8 µm – 14 µm"
+  ],
+  "specs": [
+    {
+      "title": "Caractéristiques générales",
+      "rows": [
+        {
+          "label": "Pas de pixel",
+          "value": "12 µm"
+        },
+        {
+          "label": "Poids",
+          "value": "12 g"
+        },
+        {
+          "label": "NETD",
+          "value": "< 25 mK"
+        },
+        {
+          "label": "Format de matrice",
+          "value": "320 × 240"
+        },
+        {
+          "label": "Bande spectrale",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Zoom numérique",
+          "value": "1× – 4× en continu"
+        },
+        {
+          "label": "Fréquence d’images",
+          "value": "Jusqu’à 60 Hz"
+        },
+        {
+          "label": "Résolution vidéo de sortie",
+          "value": "320 × 240"
+        },
+        {
+          "label": "Orientation de l’image",
+          "value": "Réglable"
+        },
+        {
+          "label": "Correction de non-uniformité",
+          "value": "Obturateur intégré avec FFC"
+        },
+        {
+          "label": "Incrustation de symboles",
+          "value": "Incrustation complète à chaque image"
+        },
+        {
+          "label": "Stockage",
+          "value": "Mémoire externe via SDIO"
+        },
+        {
+          "label": "Enregistrement",
+          "value": "Vidéo et image fixe"
+        },
+        {
+          "label": "Diffusion Wi-Fi",
+          "value": "Flux vidéo via SDIO"
+        },
+        {
+          "label": "Diffusion USB",
+          "value": "Diffusion USB 3.0 à 30 FPS"
+        }
+      ]
+    },
+    {
+      "title": "Interfaces électriques",
+      "rows": [
+        {
+          "label": "Canaux de commande",
+          "value": "UART ou USB"
+        },
+        {
+          "label": "Canaux périphériques",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Canaux vidéo",
+          "value": "CMOS, LVDS, USB"
+        },
+        {
+          "label": "Tension d’entrée",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "Cœur thermique TruVision 320, vue de face avec la fenêtre du capteur",
+    "Petit cœur TruVision à côté d’un cœur TruVision 1280 et d’une pièce de 1 euro, pour l’échelle"
+  ],
+  "document_titles": [
+    "Spécifications TruVision 320",
+    "Programme d’installation TruVisionPRO 1.1.2.2"
+  ]
+}

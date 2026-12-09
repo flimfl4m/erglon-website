@@ -1,0 +1,41 @@
+{
+  "slug": "ar-9341",
+  "category": "edge-ai-processors",
+  "sort": 20,
+  "status": "published",
+  "name": "AR 9341",
+  "sku": "AR9341",
+  "summary": "SoC for high-end professional security, smart transportation, pan-security, robotics and consumer electronics: quad-core A53, XM6 DSP, 4 TOPs INT8 NPU, 9MP @60fps ISP, H.264/265 encoding.",
+  "description_md": null,
+  "highlights": [
+    "Quad-core A53 CPU",
+    "XM6 DSP",
+    "4 TOPs INT8 NPU",
+    "9MP @60fps ISP",
+    "H.264/265 encoding"
+  ],
+  "specs": [],
+  "tables": [],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/ar-9341/f9168aacf5c4bb4a45a59b4c32f13844.png",
+      "alt": "Artosyn AR9341 system-on-chip package"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Artosyn Thermal Night Vision Introduction",
+      "kind": "other",
+      "access": "public",
+      "file": "/files/artosyn-thermal-night-vision-introduction.pdf"
+    }
+  ],
+  "related": [
+    "erg-1045",
+    "ar-9331",
+    "ar-9321",
+    "ar-s33"
+  ]
+}

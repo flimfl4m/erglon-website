@@ -1,0 +1,6 @@
+{
+  "stack": "php-mysql",
+  "php": "8.1",
+  "api": "/api/",
+  "health": "/api/health.php"
+}

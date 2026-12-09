@@ -1,0 +1,139 @@
+{
+  "slug": "truvision-320",
+  "category": "thermal-cores",
+  "sort": 40,
+  "status": "published",
+  "name": "TruVision 320",
+  "sku": null,
+  "summary": "Experience the future of thermal imaging with Erglon TruVision 320 Thermal Core. Precision and versatility in a compact package.",
+  "description_md": "Looking for a high-performance thermal core that can be integrated into your own imaging system? Look no further than the Erglon TruVision 320 Thermal Core. With a pixel pitch of 12 µm, this compact core packs a punch, delivering crystal-clear images with a spectral range of LWIR 8 µm – 14 µm. The array format of 320 × 240 means you’ll have plenty of detail to work with, and the adjustable image orientation allows you to customize your setup to your specific needs. This thermal core also features a built-in shutter with FFC, non-uniformity correction, and full symbol overlay on every frame, ensuring that you always have the information you need at your fingertips. And with options like Wi-Fi and USB video streaming, as well as battery charging, graphic shot counter, and graphic compass, this core is as versatile as it is powerful.\n\nWhether you’re building a custom imaging system or looking to upgrade your existing one, the Erglon TruVision 320 Thermal Core is the perfect choice. Imagine the possibilities – from night-time wildlife observation to search and rescue missions – this thermal core is the ultimate tool for any thermal imaging enthusiast. So why wait? Order yours today and experience the power of Erglon technology for yourself!\n\n## Core features\n\n- **Compact:** low weight (only 12.5 grams) and small dimensions (21 × 21 × 19 mm)\n- **8 display palette styles**\n- **Long detection range:** human detection up to 3900 m when equipped with a 75 mm lens\n- **Built-in PiP (picture in picture) mode**\n- **Energy saving**\n- **Wi-Fi streaming:** share your moments through live streaming\n- **Quick start-up:** below 3 seconds\n\n## Options\n\n- Battery charging\n- USB video stream\n- Wi-Fi video stream\n- Graphic Shot Counter\n- Graphic Compass\n- On screen controls\n- Android and iOS App\n- Guided reticles",
+  "highlights": [
+    "320 × 240 · 12 µm",
+    "NETD < 25 mK",
+    "Up to 60 Hz",
+    "1× – 4× digital zoom",
+    "12 g",
+    "LWIR 8 µm – 14 µm"
+  ],
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        {
+          "label": "Pixel Pitch",
+          "value": "12 µm"
+        },
+        {
+          "label": "Weight",
+          "value": "12 g"
+        },
+        {
+          "label": "NETD",
+          "value": "< 25 mK"
+        },
+        {
+          "label": "Array format",
+          "value": "320 × 240"
+        },
+        {
+          "label": "Spectral Range",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Digital Zoom",
+          "value": "1× – 4× continuous"
+        },
+        {
+          "label": "Frame Rate",
+          "value": "Up to 60 Hz"
+        },
+        {
+          "label": "Output Video Resolution",
+          "value": "320 × 240"
+        },
+        {
+          "label": "Image Orientation",
+          "value": "Adjustable"
+        },
+        {
+          "label": "Non-Uniformity Correction",
+          "value": "Built in shutter with FFC"
+        },
+        {
+          "label": "Symbol overlay",
+          "value": "Full overlay each frame"
+        },
+        {
+          "label": "Storage",
+          "value": "External memory via SDIO"
+        },
+        {
+          "label": "Recording",
+          "value": "Video and still image"
+        },
+        {
+          "label": "Wi-Fi Streaming",
+          "value": "Video stream over SDIO"
+        },
+        {
+          "label": "USB Streaming",
+          "value": "30 FPS USB 3.0 streaming"
+        }
+      ]
+    },
+    {
+      "title": "Interfaces",
+      "rows": [
+        {
+          "label": "Control Channels",
+          "value": "UART or USB"
+        },
+        {
+          "label": "Peripheral Channels",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Video Channels",
+          "value": "CMOS, LVDS, USB"
+        },
+        {
+          "label": "Input Voltage",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/truvision-320/640-320-thermal-core-800x800-contrast1.webp",
+      "alt": "TruVision 320 thermal core, front view with the sensor window"
+    },
+    {
+      "src": "recovered/products/images/truvision-320/truevision-core-1280.webp",
+      "alt": "Small TruVision core beside a TruVision 1280 core and a 1-euro coin, for scale"
+    }
+  ],
+  "documents": [
+    {
+      "title": "TruVision 320 Specification",
+      "kind": "datasheet",
+      "access": "request",
+      "file": null
+    },
+    {
+      "title": "TruVisionPRO Setup 1.1.2.2",
+      "kind": "software",
+      "access": "request",
+      "file": null
+    }
+  ],
+  "related": [
+    "truvision-640-19-kit",
+    "hd3840",
+    "truvision-1280-pro-max",
+    "truvision-640-4-9-kit"
+  ]
+}

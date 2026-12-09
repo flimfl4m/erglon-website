@@ -1,0 +1,41 @@
+{
+ "_comment": "Old addresses. 'stubs' become tiny redirect pages; 'guard' holds non-ASCII addresses the inline guard maps (matched after decodeURIComponent).",
+ "stubs": {
+  "/shop/": "/products/",
+  "/cart/": "/products/",
+  "/checkout/": "/products/",
+  "/my-account/": "/contact-us/",
+  "/my-account-2/": "/contact-us/",
+  "/login/": "/contact-us/",
+  "/registration/": "/contact-us/",
+  "/lost-password/": "/contact-us/",
+  "/product-category/thermal-cores-and-components/": "/products/#thermal-cores",
+  "/product-category/procesors/": "/products/#edge-ai-processors",
+  "/product-category/next-level-media-processors/": "/products/#edge-ai-processors",
+  "/product-category/oled-displays/": "/products/#microdisplays",
+  "/product-category/flcos/": "/products/#microdisplays",
+  "/product-category/software/": "/products/",
+  "/product/truvision-320-specification/": "/product/truvision-320/#downloads",
+  "/product/truvision-640-user-manual/": "/product/truvision-640/#downloads",
+  "/product/truvision-640-pro-user-manual/": "/product/truvision-640-pro/#downloads",
+  "/product/truvision-640-pro-utility-manual/": "/product/truvision-640-pro/#downloads",
+  "/product/truvision-1280-specification/": "/product/truvision-1280-pro-max/#downloads",
+  "/product/truvisionpro_setup_1-1-2-2/": "/product/truvision-640-pro/#downloads",
+  "/interface/control-channels-uart-or-usb/": "/product/truvision-320/",
+  "/interface/input-voltage-3-3-vdc/": "/product/truvision-320/",
+  "/interface/video-channels-cmos-lvds-usb/": "/product/truvision-320/",
+  "/interface/peripheral-channels-i2c-sdio/": "/product/truvision-320/",
+  "/category/blog/": "/news/",
+  "/category/uncategorized/": "/news/",
+  "/global-styles/": "/",
+  "/sample-page/": "/",
+  "/hello-world/": "/",
+  "/post-01/": "/",
+  "/imaging-and-media-processors-from-artosyn-inc/": "/products/#edge-ai-processors"
+ },
+ "guard": {
+  "/spectral-range/lwir-8-µm-14-µm/": "/product/truvision-320/",
+  "/erglon-group-ltd-ще-участва-в-престижния-amcham-ausa-defense-forum/": "/bg/erglon-group-ltd-amcham-ausa-defense-forum/",
+  "/тхруежисион-поситионс/": "/bg/thruvision-positions/"
+ }
+}

@@ -1,0 +1,88 @@
+{
+  "name": "SXGA+096",
+  "summary": "Alto brillo, amplia gama de colores y alta resolución. Una nueva generación de soluciones personalizadas, ideal para dispositivos de AR/VR montados en la cabeza y otras aplicaciones de visualización cercana al ojo.",
+  "description_md": "## Características del producto\n\n- Alto brillo, alto contraste y amplia gama de colores\n- Interfaz LVDS dual, compatible con el formato de vídeo estándar VESA/JEIDA\n- Admite el protocolo serie universal I2C, la configuración en línea del desplazamiento de la imagen, la visualización en espejo y el ajuste de brillo/contraste\n- Sensor de temperatura integrado para la calibración automática temperatura-brillo-gamma, que mantiene constante la visualización con la temperatura\n- Función de atenuación en modo PWM integrada, que garantiza la constancia de la temperatura de color y de la gamma en todo el rango de brillo",
+  "highlights": [
+    "1400×1050",
+    "0.96″ de diagonal",
+    "A todo color o verde monocromo",
+    "LVDS dual",
+    "60Hz",
+    "1.8V, 3.3V, 5V"
+  ],
+  "tables": [
+    {
+      "title": "Características del producto",
+      "columns": [
+        "Tipo",
+        "A todo color",
+        "Verde monocromo"
+      ],
+      "rows": [
+        [
+          "Resolución",
+          "1400×1050",
+          "1400×1050"
+        ],
+        [
+          "Píxeles físicos de reserva",
+          "1440×1060",
+          "1440×1060"
+        ],
+        [
+          "Disposición de píxeles",
+          "RGB en barras",
+          "RGB en barras"
+        ],
+        [
+          "Tamaño de subpíxel",
+          "14µm×4.66µm, 14µm×4.66µm, 14µm×4.68µm",
+          "14µm×14µm"
+        ],
+        [
+          "Área de visualización",
+          "19.6mm×14.7mm (0.96″ en diagonal)",
+          "19.6mm×14.7mm (0.96″ en diagonal)"
+        ],
+        [
+          "Dimensiones de la estructura",
+          "28mm×24.7mm×4.3mm",
+          "28mm×24.7mm×4.3mm"
+        ],
+        [
+          "Frecuencia de refresco típica",
+          "60Hz",
+          "60Hz"
+        ],
+        [
+          "Formato de la señal de vídeo de entrada",
+          "LVDS dual",
+          "LVDS dual"
+        ],
+        [
+          "Brillo máximo",
+          "5000 cd/m²",
+          "16000 cd/m²"
+        ],
+        [
+          "Rango de brillo recomendado",
+          "40 cd/m²~5000 cd/m²",
+          "0 cd/m²~16000 cd/m²"
+        ],
+        [
+          "Tensión",
+          "1.8V, 3.3V, 5V",
+          "1.8V, 3.3V, 5V"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Micropantalla OLED SXGA+096 que muestra una imagen a todo color, vista en ángulo",
+    "Micropantalla OLED SXGA+096 que muestra una imagen en verde monocromo, vista frontal",
+    "Micropantalla OLED SXGA+096 que muestra una imagen a todo color, vista frontal",
+    "Micropantalla OLED SXGA+096 que muestra una imagen en verde monocromo, vista en ángulo",
+    "Micropantalla OLED SXGA+096 que muestra una imagen monocroma, vista en ángulo",
+    "Micropantalla OLED SXGA+096, vista trasera con el conector"
+  ]
+}

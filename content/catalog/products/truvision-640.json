@@ -1,0 +1,149 @@
+{
+  "slug": "truvision-640",
+  "category": "thermal-cores",
+  "sort": 30,
+  "status": "published",
+  "name": "TruVision 640",
+  "sku": null,
+  "summary": "Discover a new level of precision with Erglon TruVision 640 Thermal Core. Unmatched performance for every application.",
+  "description_md": "Introducing the Erglon TruVision 640 Thermal Core, a top-of-the-line product in the COMPONENTS AND OEM category. This core boasts a high-resolution array format of 640 × 480 pixels, and a digital zoom of 1× – 8× continuous, allowing you to get a clear and precise image even from a distance.\n\nWith a non-uniformity correction feature built in, you’ll always get the clearest image possible. The symbol overlay feature provides a full overlay with every frame, giving you all the information you need at a glance. You can store your footage externally via SDIO and record video and still images with ease.\n\nThe TruVision 640 Thermal Core also offers versatile streaming options, including Wi-Fi streaming over SDIO and 30 FPS USB 3.0 streaming, so you can easily view your footage in real-time. The product has various interfaces including control channels of UART or USB, peripheral channels of I2C or SDIO, and video channels of CMOS, LVDS, or USB.\n\nThis product has a wide operating temperature range of -40°C to +85°C and a storage temperature range of -50°C to 105°C, ensuring that it can withstand extreme weather conditions.\n\nTake advantage of the additional options available, including battery charging, USB video streaming, Wi-Fi video streaming, graphic shot counter, graphic compass, on-screen controls, and guided reticles. All these features make the Erglon TruVision 640 Thermal Core an excellent choice for all your thermal imaging needs.\n\n## Core features\n\n- **Compact:** low weight (only 12.5 grams) and small dimensions (21 × 21 × 19 mm)\n- **8 display palette styles**\n- **Long detection range:** human detection up to 3900 m when equipped with a 75 mm lens\n- **Built-in PiP (picture in picture) mode**\n- **Energy saving**\n- **Wi-Fi streaming:** share your moments through live streaming\n- **Quick start-up:** below 3 seconds",
+  "highlights": [
+    "640 × 480",
+    "NETD < 25 mK",
+    "Up to 60 Hz",
+    "1× – 8× digital zoom",
+    "21 × 21 × 19 mm",
+    "12 g"
+  ],
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        {
+          "label": "Dimensions",
+          "value": "21 × 21 × 19 mm"
+        },
+        {
+          "label": "Weight",
+          "value": "12 g"
+        },
+        {
+          "label": "NETD",
+          "value": "< 25 mK"
+        },
+        {
+          "label": "Array format",
+          "value": "640 × 480"
+        },
+        {
+          "label": "Spectral Range",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Digital Zoom",
+          "value": "1× – 8× continuous"
+        },
+        {
+          "label": "Frame Rate",
+          "value": "Up to 60 Hz"
+        },
+        {
+          "label": "Output Video Resolution",
+          "value": "640 × 480"
+        },
+        {
+          "label": "Image Orientation",
+          "value": "Adjustable"
+        },
+        {
+          "label": "Non-Uniformity Correction",
+          "value": "Built in shutter with FFC"
+        },
+        {
+          "label": "Symbol overlay",
+          "value": "Full overlay each frame"
+        },
+        {
+          "label": "Storage",
+          "value": "External memory via SDIO"
+        },
+        {
+          "label": "Recording",
+          "value": "Video and still image"
+        },
+        {
+          "label": "Wi-Fi Streaming",
+          "value": "Video stream over SDIO"
+        },
+        {
+          "label": "USB Streaming",
+          "value": "30 FPS USB 3.0 streaming"
+        },
+        {
+          "label": "Storage Temp. Range",
+          "value": "-50°C to 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Interfaces",
+      "rows": [
+        {
+          "label": "Control Channels",
+          "value": "UART or USB"
+        },
+        {
+          "label": "Peripheral Channels",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Video Channels",
+          "value": "CMOS, LVDS, USB"
+        },
+        {
+          "label": "Input Voltage",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/truvision-640/640-320-thermal-core-800x800-contrast1-1.webp",
+      "alt": "TruVision 640 thermal core, front view with the sensor window"
+    },
+    {
+      "src": "recovered/products/images/truvision-640/truevision-core-1280.webp",
+      "alt": "Small TruVision core beside a TruVision 1280 core and a 1-euro coin, for scale"
+    }
+  ],
+  "documents": [
+    {
+      "title": "TruVision 640 User Manual",
+      "kind": "manual",
+      "access": "request",
+      "file": null
+    },
+    {
+      "title": "TruVision 320 Specification",
+      "kind": "datasheet",
+      "access": "request",
+      "file": null
+    },
+    {
+      "title": "TruVisionPRO Setup 1.1.2.2",
+      "kind": "software",
+      "access": "request",
+      "file": null
+    }
+  ],
+  "related": [
+    "truvision-640-19-kit",
+    "truvision-640-pro",
+    "truvision-1280-pro-max",
+    "truvision-320-9-kit"
+  ]
+}

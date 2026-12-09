@@ -1,0 +1,109 @@
+{
+  "name": "TruVision 320",
+  "summary": "Zukunftsweisende Wärmebildtechnik: der Wärmebildkern Erglon TruVision 320 – Präzision und Vielseitigkeit in kompakter Bauform.",
+  "description_md": "Sie suchen einen leistungsstarken Wärmebildkern für die Integration in Ihr eigenes bildgebendes System? Dann ist der Wärmebildkern Erglon TruVision 320 die richtige Wahl. Mit einem Pixelabstand von 12 µm liefert dieser kompakte Kern gestochen scharfe Bilder im Spektralbereich LWIR 8 µm – 14 µm. Das Matrixformat von 320 × 240 bietet reichlich Details für Ihre Auswertung, und dank der einstellbaren Bildausrichtung passen Sie den Aufbau an Ihre spezifischen Anforderungen an. Zudem verfügt dieser Wärmebildkern über einen integrierten Shutter mit FFC, eine Ungleichförmigkeitskorrektur und eine vollständige Symboleinblendung in jedem Bild – so haben Sie alle benötigten Informationen stets im Blick. Mit Optionen wie WLAN- und USB-Videostreaming, Akkuladefunktion, grafischem Schusszähler und grafischem Kompass ist dieser Kern ebenso vielseitig wie leistungsstark.\n\nOb Sie ein individuelles bildgebendes System aufbauen oder ein bestehendes aufrüsten möchten: Der Wärmebildkern Erglon TruVision 320 ist dafür die passende Wahl. Die Einsatzmöglichkeiten reichen von der nächtlichen Wildtierbeobachtung bis zu Such- und Rettungseinsätzen – ein vielseitiges Werkzeug für alle, die mit Wärmebildtechnik arbeiten. Fordern Sie noch heute ein Angebot an und überzeugen Sie sich selbst von der Leistungsfähigkeit der Erglon-Technologie.\n\n## Kernmerkmale\n\n- **Kompakt:** geringes Gewicht (nur 12.5 Gramm) und kleine Abmessungen (21 × 21 × 19 mm)\n- **8 Farbpaletten für die Anzeige**\n- **Große Detektionsreichweite:** Personendetektion bis zu 3900 m (mit Objektiv 75 mm)\n- **Integrierter PiP-Modus (Bild-in-Bild)**\n- **Energiesparend**\n- **WLAN-Streaming:** Aufnahmen per Livestream teilen\n- **Schneller Start:** unter 3 Sekunden\n\n## Optionen\n\n- Akkuladefunktion\n- USB-Videostream\n- WLAN-Videostream\n- Grafischer Schusszähler\n- Grafischer Kompass\n- Bildschirmsteuerung\n- App für Android und iOS\n- Geführte Absehen",
+  "highlights": [
+    "320 × 240 · 12 µm",
+    "NETD < 25 mK",
+    "Bis zu 60 Hz",
+    "Digitalzoom 1× – 4×",
+    "12 g",
+    "LWIR 8 µm – 14 µm"
+  ],
+  "specs": [
+    {
+      "title": "Eckdaten",
+      "rows": [
+        {
+          "label": "Pixelabstand",
+          "value": "12 µm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "12 g"
+        },
+        {
+          "label": "NETD",
+          "value": "< 25 mK"
+        },
+        {
+          "label": "Matrixformat",
+          "value": "320 × 240"
+        },
+        {
+          "label": "Spektralbereich",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Digitalzoom",
+          "value": "1× – 4× stufenlos"
+        },
+        {
+          "label": "Bildfrequenz",
+          "value": "Bis zu 60 Hz"
+        },
+        {
+          "label": "Auflösung Videoausgang",
+          "value": "320 × 240"
+        },
+        {
+          "label": "Bildausrichtung",
+          "value": "Einstellbar"
+        },
+        {
+          "label": "Ungleichförmigkeitskorrektur",
+          "value": "Integrierter Shutter mit FFC"
+        },
+        {
+          "label": "Symboleinblendung",
+          "value": "Vollständige Einblendung in jedem Bild"
+        },
+        {
+          "label": "Speicher",
+          "value": "Externer Speicher über SDIO"
+        },
+        {
+          "label": "Aufzeichnung",
+          "value": "Video und Standbild"
+        },
+        {
+          "label": "WLAN-Streaming",
+          "value": "Videostream über SDIO"
+        },
+        {
+          "label": "USB-Streaming",
+          "value": "30 FPS, Streaming über USB 3.0"
+        }
+      ]
+    },
+    {
+      "title": "Schnittstellen",
+      "rows": [
+        {
+          "label": "Steuerkanäle",
+          "value": "UART oder USB"
+        },
+        {
+          "label": "Peripheriekanäle",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Videokanäle",
+          "value": "CMOS, LVDS, USB"
+        },
+        {
+          "label": "Eingangsspannung",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "Wärmebildkern TruVision 320, Vorderansicht mit Sensorfenster",
+    "Kleiner TruVision-Kern neben einem Kern TruVision 1280 und einer 1-Euro-Münze zum Größenvergleich"
+  ],
+  "document_titles": [
+    "Spezifikation TruVision 320",
+    "TruVisionPRO Setup 1.1.2.2"
+  ]
+}

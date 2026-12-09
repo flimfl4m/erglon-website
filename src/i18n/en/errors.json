@@ -1,0 +1,9 @@
+{
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "Signal lost",
+    "text": "The page you're looking for doesn't exist or has moved.",
+    "home": "Back to the home page",
+    "products": "Browse products"
+  }
+}

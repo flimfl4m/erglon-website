@@ -1,0 +1,17 @@
+{
+  "name": "AR 9341",
+  "summary": "SoC per sicurezza professionale di fascia alta, trasporti intelligenti, sicurezza allargata, robotica ed elettronica di consumo: quad-core A53, DSP XM6, NPU INT8 da 4 TOPs, ISP 9MP @60fps, codifica H.264/265.",
+  "highlights": [
+    "CPU quad-core A53",
+    "DSP XM6",
+    "NPU INT8 da 4 TOPs",
+    "ISP 9MP @60fps",
+    "Codifica H.264/265"
+  ],
+  "image_alts": [
+    "Package del system-on-chip Artosyn AR9341"
+  ],
+  "document_titles": [
+    "Artosyn: introduzione alla visione notturna termica"
+  ]
+}

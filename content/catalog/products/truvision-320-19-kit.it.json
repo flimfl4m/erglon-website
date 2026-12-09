@@ -1,0 +1,110 @@
+{
+  "name": "TruVision 320-19 Kit",
+  "summary": "Erglon TruVision 320-19 Kit: le potenzialità dell’imaging termico in un formato compatto e versatile, per ogni esigenza di imaging.",
+  "description_md": "L’Erglon TruVision 320-19 Kit è una soluzione di imaging termico compatta, progettata per superare le vostre aspettative in termini di precisione e prestazioni. Pensato all’insegna della versatilità e dell’innovazione, questo core termico è adatto a diverse applicazioni di imaging.\n\nCon dimensioni di appena 21 × 21 × 43 mm e un peso di soli 47 grammi, il TruVision 320-19 Kit è estremamente compatto e leggero, facile da integrare e da trasportare: la scelta ideale per i professionisti in movimento.\n\nCon un formato matrice ad alta risoluzione da 320 × 240 pixel e un passo pixel di 12 µm, questo core termico offre immagini di eccezionale nitidezza e accuratezza. La gamma spettrale LWIR (8 µm – 14 µm) assicura prestazioni di imaging termico affidabili su un ampio intervallo di temperature.\n\nDotato di obiettivo da 19mm, il kit offre un campo visivo (FoV) ristretto di 11.58° (H) × 8.69° (V), che consente di puntare con precisione dettagli specifici. L’orientamento regolabile dell’immagine e lo zoom digitale da 1× a 4× offrono flessibilità nell’acquisizione dei dati termici critici.\n\nTra le caratteristiche principali del kit figurano l’otturatore integrato con FFC (Flat Field Correction) e la correzione della non uniformità, che assicurano immagini costantemente nitide e precise in ogni condizione ambientale. Ogni fotogramma include inoltre una sovrimpressione completa con le informazioni essenziali per una migliore consapevolezza situazionale.\n\nPer il controllo e la connettività, il TruVision 320-19 Kit offre diversi canali: UART e USB per il controllo, I2C e SDIO per le periferiche, analogico o CMOS per l’uscita video. Che debba essere integrato in un sistema esistente o utilizzato come dispositivo autonomo, il kit offre adattabilità e praticità.\n\nCon una tensione di ingresso di 3.3 VDC e una frequenza fotogrammi fino a 60 Hz, questo core termico offre la potenza e la velocità richieste dalle applicazioni di imaging termico più impegnative. Il funzionamento affidabile tra -40°C e +85°C e lo stoccaggio da -50°C a 105°C lo rendono adatto a condizioni ambientali estreme.\n\nL’Erglon TruVision 320-19 Kit amplia le vostre capacità di imaging termico: precisione, adattabilità e design compatto si uniscono in un core termico pensato per i professionisti che cercano una tecnologia di imaging termico di alto livello.",
+  "highlights": [
+    "320 × 240 · 12 µm",
+    "Obiettivo da 19 mm · FoV 11.58° × 8.69°",
+    "Zoom digitale 1× – 4×",
+    "Fino a 60 Hz",
+    "21 × 21 × 43 mm",
+    "47 g"
+  ],
+  "specs": [
+    {
+      "title": "Informazioni",
+      "rows": [
+        {
+          "label": "Passo pixel",
+          "value": "12 µm"
+        },
+        {
+          "label": "Dimensioni",
+          "value": "21 × 21 × 43 mm"
+        },
+        {
+          "label": "Peso",
+          "value": "47 gr."
+        },
+        {
+          "label": "Obiettivo",
+          "value": "19mm"
+        },
+        {
+          "label": "Campo visivo [H × V]",
+          "value": "11.58° (H) × 8.69° (V)"
+        },
+        {
+          "label": "Formato matrice",
+          "value": "320 × 240"
+        },
+        {
+          "label": "Gamma spettrale",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Zoom digitale",
+          "value": "1× – 4×"
+        },
+        {
+          "label": "Frequenza fotogrammi",
+          "value": "Fino a 60 Hz"
+        },
+        {
+          "label": "Risoluzione video in uscita",
+          "value": "NTSC/PAL"
+        },
+        {
+          "label": "Orientamento immagine",
+          "value": "Regolabile"
+        },
+        {
+          "label": "Correzione della non uniformità",
+          "value": "Otturatore integrato con FFC"
+        },
+        {
+          "label": "Sovrimpressione simboli",
+          "value": "Sovrimpressione completa a ogni fotogramma"
+        },
+        {
+          "label": "Temperatura di esercizio",
+          "value": "Da -40°C a +85°C"
+        },
+        {
+          "label": "Temperatura di stoccaggio",
+          "value": "Da -50°C a 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Interfacce",
+      "rows": [
+        {
+          "label": "Canali di controllo",
+          "value": "UART o USB"
+        },
+        {
+          "label": "Canali per periferiche",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Canali video",
+          "value": "Analogico o CMOS"
+        },
+        {
+          "label": "Tensione di ingresso",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "TruVision 320-19 Kit, core termico con obiettivo da 19 mm, vista laterale",
+    "TruVision 320-19 Kit, vista frontale dell’obiettivo da 19 mm",
+    "TruVision 320-19 Kit, core termico con obiettivo da 19 mm, vista dall’alto"
+  ],
+  "document_titles": [
+    "Specifiche TruVision 320",
+    "Installazione TruVisionPRO 1.1.2.2"
+  ]
+}

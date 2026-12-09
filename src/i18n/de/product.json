@@ -1,0 +1,15 @@
+{
+  "home": "Startseite",
+  "products": "Produkte",
+  "specsLink": "Technische Daten",
+  "quoteTitle": "Angebot anfordern",
+  "quoteLead": "Beschreiben Sie uns Ihre Anwendung, die Stückzahlen und Ihren Zeitplan. Unsere Ingenieure antworten Ihnen per E-Mail.",
+  "docsTitle": "Unterlagen anfordern",
+  "docsLead": "Technische Unterlagen stellen wir auf Anfrage zur Verfügung. Teilen Sie uns mit, wer Sie sind – wir melden uns bei Ihnen.",
+  "notFoundTitle": "Produkt nicht gefunden",
+  "galleryOpen": "Bild {n} von {total} öffnen",
+  "galleryPrev": "Vorheriges Bild",
+  "galleryNext": "Nächstes Bild",
+  "galleryLabel": "Bildbetrachter",
+  "videoPlay": "Video abspielen"
+}

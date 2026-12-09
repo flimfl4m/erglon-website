@@ -1,0 +1,9 @@
+{
+  "notFound": {
+    "eyebrow": "Errore 404",
+    "title": "Segnale perso",
+    "text": "La pagina che cercate non esiste o è stata spostata.",
+    "home": "Torna alla home page",
+    "products": "Sfoglia i prodotti"
+  }
+}

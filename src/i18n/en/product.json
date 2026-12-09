@@ -1,0 +1,15 @@
+{
+  "home": "Home",
+  "products": "Products",
+  "specsLink": "Specifications",
+  "quoteTitle": "Request a Quote",
+  "quoteLead": "Tell us about your application, quantities and timeline. Our engineers will reply by email.",
+  "docsTitle": "Request documentation",
+  "docsLead": "Technical documents are shared on request. Tell us who you are and we'll be in touch.",
+  "notFoundTitle": "Product not found",
+  "galleryOpen": "Open image {n} of {total}",
+  "galleryPrev": "Previous image",
+  "galleryNext": "Next image",
+  "galleryLabel": "Image viewer",
+  "videoPlay": "Play video"
+}

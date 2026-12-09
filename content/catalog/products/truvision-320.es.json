@@ -1,0 +1,109 @@
+{
+  "name": "TruVision 320",
+  "summary": "Descubra el futuro de la imagen térmica con el núcleo térmico Erglon TruVision 320. Precisión y versatilidad en un formato compacto.",
+  "description_md": "¿Busca un núcleo térmico de alto rendimiento para integrarlo en su propio sistema de imagen? El núcleo térmico Erglon TruVision 320 es la respuesta. Con un paso de píxel de 12 µm, este núcleo compacto ofrece imágenes de gran nitidez en el rango espectral LWIR 8 µm – 14 µm. Su formato de matriz de 320 × 240 aporta abundante detalle, y la orientación de imagen ajustable le permite adaptar la configuración a sus necesidades concretas. Este núcleo térmico incorpora además un obturador integrado con FFC, corrección de no uniformidad y superposición completa de símbolos en cada fotograma, para que siempre tenga a mano la información que necesita. Y con opciones como la transmisión de vídeo por Wi-Fi y USB, la carga de batería, el contador gráfico de disparos y la brújula gráfica, este núcleo es tan versátil como potente.\n\nTanto si está desarrollando un sistema de imagen a medida como si quiere mejorar el que ya tiene, el núcleo térmico Erglon TruVision 320 es la elección ideal. Imagine las posibilidades, desde la observación nocturna de fauna hasta las misiones de búsqueda y salvamento: este núcleo térmico es la herramienta definitiva para cualquier entusiasta de la imagen térmica. ¿Por qué esperar? ¡Pida el suyo hoy y compruebe por sí mismo la potencia de la tecnología Erglon!\n\n## Características principales\n\n- **Compacto:** poco peso (solo 12.5 gramos) y dimensiones reducidas (21 × 21 × 19 mm)\n- **8 estilos de paleta de visualización**\n- **Gran alcance de detección:** detección de personas hasta 3900 m con una óptica de 75 mm\n- **Modo PiP (imagen en imagen) integrado**\n- **Ahorro de energía**\n- **Transmisión por Wi-Fi:** comparta sus momentos mediante transmisión en directo\n- **Arranque rápido:** menos de 3 segundos\n\n## Opciones\n\n- Carga de batería\n- Transmisión de vídeo por USB\n- Transmisión de vídeo por Wi-Fi\n- Contador gráfico de disparos\n- Brújula gráfica\n- Controles en pantalla\n- Aplicación para Android e iOS\n- Retículas guiadas",
+  "highlights": [
+    "320 × 240 · 12 µm",
+    "NETD < 25 mK",
+    "Hasta 60 Hz",
+    "Zoom digital 1× – 4×",
+    "12 g",
+    "LWIR 8 µm – 14 µm"
+  ],
+  "specs": [
+    {
+      "title": "Información",
+      "rows": [
+        {
+          "label": "Paso de píxel",
+          "value": "12 µm"
+        },
+        {
+          "label": "Peso",
+          "value": "12 g"
+        },
+        {
+          "label": "NETD",
+          "value": "< 25 mK"
+        },
+        {
+          "label": "Formato de matriz",
+          "value": "320 × 240"
+        },
+        {
+          "label": "Rango espectral",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Zoom digital",
+          "value": "1× – 4× continuo"
+        },
+        {
+          "label": "Frecuencia de imagen",
+          "value": "Hasta 60 Hz"
+        },
+        {
+          "label": "Resolución de vídeo de salida",
+          "value": "320 × 240"
+        },
+        {
+          "label": "Orientación de la imagen",
+          "value": "Ajustable"
+        },
+        {
+          "label": "Corrección de no uniformidad",
+          "value": "Obturador integrado con FFC"
+        },
+        {
+          "label": "Superposición de símbolos",
+          "value": "Superposición completa en cada fotograma"
+        },
+        {
+          "label": "Almacenamiento",
+          "value": "Memoria externa por SDIO"
+        },
+        {
+          "label": "Grabación",
+          "value": "Vídeo e imagen fija"
+        },
+        {
+          "label": "Transmisión por Wi-Fi",
+          "value": "Transmisión de vídeo por SDIO"
+        },
+        {
+          "label": "Transmisión por USB",
+          "value": "Transmisión USB 3.0 a 30 FPS"
+        }
+      ]
+    },
+    {
+      "title": "Interfaces y alimentación",
+      "rows": [
+        {
+          "label": "Canales de control",
+          "value": "UART o USB"
+        },
+        {
+          "label": "Canales de periféricos",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Canales de vídeo",
+          "value": "CMOS, LVDS, USB"
+        },
+        {
+          "label": "Tensión de entrada",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "Núcleo térmico TruVision 320, vista frontal con la ventana del sensor",
+    "Núcleo TruVision pequeño junto a un núcleo TruVision 1280 y una moneda de 1 euro, como referencia de tamaño"
+  ],
+  "document_titles": [
+    "Especificaciones de TruVision 320",
+    "Instalador de TruVisionPRO 1.1.2.2"
+  ]
+}

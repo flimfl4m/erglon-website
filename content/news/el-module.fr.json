@@ -1,0 +1,36 @@
+{
+  "title": "Réalisation de recherches sur un module électronique (carte) et sa création dans le cadre du développement d’une innovation de produit",
+  "excerpt": "Erglon EOOD lance une invitation publique ayant pour objet « Réalisation de recherches sur un module électronique (carte) et sa création dans le cadre du développement de l’innovation de produit “Dispositif innovant…",
+  "description": "Invitation publique du 19.03.2019 d’Erglon EOOD : recherches et création d’un module électronique (carte) pour le dispositif d’imagerie Thruvision de 0,38 à 12 µm.",
+  "coverAlt": "Le drapeau de l’Union européenne avec l’inscription « Union européenne, Fonds européen de développement régional » et le logo du programme opérationnel « Innovations et compétitivité »",
+  "body": "**Erglon EOOD lance une invitation publique ayant pour objet « Réalisation de recherches sur un module électronique (carte) et sa création dans le cadre du développement de l’innovation de produit “Dispositif innovant Thruvision de traitement et d’interprétation d’images dans le spectre électromagnétique de la lumière de 0.38 um à 12 um” ». La procédure de sélection d’un prestataire s’inscrit dans la mise en œuvre du projet BG16RFOP002-1.005-0264-C01 « Recherche et développement d’un dispositif innovant Thruvision de traitement et d’interprétation d’images dans le spectre électromagnétique de la lumière de 0.38 um à 12 um »**\n\n## Documents de candidature :\n\n- [**Spécification technique**](/files/news/el-module/tehnichesko-zadanie-1.pdf)\n- [**Projet de contrat**](/files/news/el-module/proektodogovor-1.pdf)\n- [**Annexe 1. Conditions générales du contrat**](/files/news/el-module/prilojenie-1-1.pdf)\n- [**Annexe 3.2. Invitation publique**](/files/news/el-module/prilojenie-3-2-publichna-pokana-pms-160-1.pdf)\n- [**Annexe 3.3. Exigences relatives aux offres**](/files/news/el-module/prilojenie-3-3-iziskvania-oferti-pms-160-3.pdf)\n- [**Annexe 3.4. Offre**](/files/news/el-module/prilojenie-3-4-oferta-pms-160-1.doc)\n- [**Annexe 3.6. Méthodologie d’évaluation**](/files/news/el-module/prilojenie-3-6-metodika-za-ocenka-pms-160-1.pdf)\n- [**Annexe 3.7. Déclaration**](/files/news/el-module/prilojenie-3-7-declaracia-zusesif-pms-160-1.doc)",
+  "attachments": {
+    "18": "Spécification technique",
+    "19": "Projet de contrat",
+    "20": "Annexe 1. Conditions générales du contrat",
+    "21": "Annexe 3.2. Invitation publique",
+    "22": "Annexe 3.3. Exigences relatives aux offres",
+    "23": "Annexe 3.4. Offre",
+    "24": "Annexe 3.6. Méthodologie d’évaluation",
+    "25": "Annexe 3.7. Déclaration"
+  },
+  "origin": "seed",
+  "sourceHash": {
+    "title": "49fdc9bfad7cfcea5b6dec3aa8e225d84424c543",
+    "excerpt": "93e82aa548be9f295bd654af70581b69b04c3a39",
+    "description": "8a8159dbc4aa22d8d1e2eb0a896cda30c65dceeb",
+    "coverAlt": "41d0d3d7713ceefa1bf41d5c4bd0c920a9c369b8",
+    "body": "aa824b0f744c50b1eb74f45c18c00bd2abd2cebf",
+    "attachments": {
+      "18": "2b9c4caa0b2846c46e5aa93643b2deecfbcdde9a",
+      "19": "149d87e82de3d29990653bbd40149337c939cb72",
+      "20": "db4171e2fb9c0b5b011f6e5bc723332d399a66e3",
+      "21": "dc2c8f6e395025771794b1f279c16e872fc4e63b",
+      "22": "6764727f00a050844d6b0af90a0a69d91ff500a9",
+      "23": "5cc7e565c117e10a484aebf879cfa2d8eacdd43d",
+      "24": "20c029b24ee69d71678dd74193faddb324758e1a",
+      "25": "67f173d48ca0590a62f85aabb05ab13216ab61a9"
+    }
+  },
+  "translatedAt": "2026-12-03"
+}

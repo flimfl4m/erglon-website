@@ -1,0 +1,25 @@
+# Local development only: MariaDB 10.6 on 127.0.0.1:3307, loaded from database/ on first start.
+name: erglon
+services:
+  db:
+    image: mariadb:10.6
+    container_name: erglon-db
+    environment:
+      MARIADB_DATABASE: erglon
+      MARIADB_USER: erglon
+      MARIADB_PASSWORD: erglon-local-dev
+      MARIADB_ROOT_PASSWORD: erglon-local-root
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci", "--sql-mode=STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"]
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./database/seed.sql:/docker-entrypoint-initdb.d/02-seed.sql:ro
+      - erglon-db-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+volumes:
+  erglon-db-data:

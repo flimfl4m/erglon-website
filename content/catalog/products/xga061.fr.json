@@ -1,0 +1,146 @@
+{
+  "name": "XGA061",
+  "summary": "Série XGA061 : 1024×768, 0.61″, pixels de 12 µm ; couleur standard, couleur haute luminosité ou vert monochrome haute luminosité. Pour l’observation haut de gamme ; une solution économique pour de nombreux secteurs.",
+  "description_md": "## Fonctionnalités\n\n- Prise en charge des formats 24bit-RGB, 8/16/24bit-YCbCr et BT.656\n- Mode ultra-basse consommation pour les conceptions à très faible consommation\n- Gradation PWM pour une balance des blancs constante\n- Contraste élevé, gamma intégré, courbe réglable\n- Réglage numérique de la luminosité et du contraste de l’image\n- Température de l’écran lisible, luminosité adaptative et affichage net à haute comme à basse température\n- Miroir horizontal/vertical de l’image et réglage libre de la position d’affichage\n- Compatible avec les images basse résolution, affichables n’importe où sur l’écran",
+  "highlights": [
+    "1024×768 · 0.61″",
+    "Pixels de 12 µm",
+    "RGB en bandes",
+    "Contraste 10000:1",
+    "25Hz~75Hz",
+    "-45°C~+65°C"
+  ],
+  "tables": [
+    {
+      "title": "Caractéristiques du produit",
+      "columns": [
+        "Série",
+        "OLP061XGC02",
+        "OLP061XGC02",
+        "OLP061XGG02",
+        "OLP061XGC03"
+      ],
+      "rows": [
+        [
+          "Version",
+          "Couleur basse consommation",
+          "Couleur haute performance",
+          "Vert monochrome très haute luminosité",
+          "Couleur très haute luminosité"
+        ],
+        [
+          "Résolution",
+          "1024×768",
+          "1024×768",
+          "1024×768",
+          "1024×768"
+        ],
+        [
+          "Taille de pixel",
+          "12µm×12µm",
+          "12µm×12µm",
+          "12µm×12µm",
+          "12µm×12µm"
+        ],
+        [
+          "Taille de l’écran",
+          "0.61″ (12.29mm×9.22mm)",
+          "0.61″ (12.29mm×9.22mm)",
+          "0.61″ (12.29mm×9.22mm)",
+          "0.61″ (12.29mm×9.22mm)"
+        ],
+        [
+          "Disposition des pixels",
+          "RGB en bandes",
+          "RGB en bandes",
+          "RGB en bandes",
+          "RGB en bandes"
+        ],
+        [
+          "Uniformité de luminance",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Contraste",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Niveaux de gris",
+          "256 niveaux",
+          "256 niveaux",
+          "256 niveaux",
+          "256 niveaux"
+        ],
+        [
+          "Fréquence de rafraîchissement",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz"
+        ],
+        [
+          "Interface vidéo",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656"
+        ],
+        [
+          "Luminance maximale",
+          "300nit",
+          "400nit",
+          "10000nit",
+          "4000nit"
+        ],
+        [
+          "Luminance typique",
+          "100nit",
+          "200nit",
+          "5000nit",
+          "4000nit"
+        ],
+        [
+          "Consommation typique",
+          "60mW@25Hz",
+          "150mW",
+          "170mW",
+          "380mW"
+        ],
+        [
+          "Tension d’alimentation (analogique)",
+          "+5V",
+          "+5V",
+          "+5V",
+          "+5V"
+        ],
+        [
+          "Tension d’alimentation (numérique)",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V"
+        ],
+        [
+          "Température de fonctionnement",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Micro-écran OLED XGA061, vue de face",
+    "Micro-écran OLED XGA061 affichant une image, vue en biais",
+    "Micro-écran OLED XGA061, vue en biais",
+    "Micro-écran OLED XGA061, vue arrière de la carte de pilotage et de son connecteur",
+    "Micro-écran OLED XGA061, vue arrière en biais de la carte de pilotage"
+  ]
+}

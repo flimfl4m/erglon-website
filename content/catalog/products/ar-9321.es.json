@@ -1,0 +1,16 @@
+{
+  "name": "AR 9321",
+  "summary": "SoC para seguridad profesional de gama de entrada, seguridad general y electrónica de consumo: A53 de cuatro núcleos, NPU INT8 de 2.5 TOPs, ISP de 5MP @30fps para seguridad, codificación H.264/265.",
+  "highlights": [
+    "CPU A53 de cuatro núcleos",
+    "NPU INT8 de 2.5 TOPs",
+    "ISP de 5MP @30fps",
+    "Codificación H.264/265"
+  ],
+  "image_alts": [
+    "Encapsulado del sistema en chip Artosyn AR9321"
+  ],
+  "document_titles": [
+    "Introducción a la visión nocturna térmica de Artosyn"
+  ]
+}

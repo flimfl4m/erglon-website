@@ -1,0 +1,78 @@
+{
+  "name": "FHD120",
+  "summary": "Elevata luminosità, ampia gamma cromatica e alta risoluzione: una soluzione di nuova generazione sviluppata da GZOT per il mercato AR/VR, ideale per visori indossabili e altri display near-eye.",
+  "description_md": "## Caratteristiche del prodotto\n\n- Elevata luminosità, contrasto elevato, ampia gamma cromatica\n- Interfaccia Dual LVDS, compatibile con il formato video standard VESA/JEIDA\n- Supporto del protocollo seriale universale I2C, con configurazione online di spostamento dell’immagine, visualizzazione speculare e regolazione di luminosità/contrasto\n- Sensore di temperatura integrato, in grado di eseguire la calibrazione automatica temperatura-luminosità-gamma per mantenere costante la resa del display sull’intero intervallo di temperatura\n- Funzione integrata di regolazione della luminosità in modalità PWM, che garantisce la costanza della temperatura di colore e della gamma su tutto l’intervallo di luminosità",
+  "highlights": [
+    "Verde: 3840×2160",
+    "A colori: 1920×1080",
+    "Diagonale 1.2″",
+    "Dual LVDS",
+    "60Hz",
+    "1.8V, 3.3V, 5V"
+  ],
+  "tables": [
+    {
+      "title": "Caratteristiche tecniche",
+      "columns": [
+        "Tipo",
+        "Verde",
+        "A colori"
+      ],
+      "rows": [
+        [
+          "Risoluzione",
+          "3840×2160",
+          "1920×1080"
+        ],
+        [
+          "Pixel di riserva",
+          "3880×2200",
+          "1940×1100"
+        ],
+        [
+          "Dimensione subpixel",
+          "6.9µm×6.9µm",
+          "13.8µm×13.8µm"
+        ],
+        [
+          "Disposizione dei pixel",
+          "RGB quadrata",
+          "RGBW"
+        ],
+        [
+          "Area di visualizzazione",
+          "26.77mm×15.18mm (diagonale 1.2″)",
+          "26.77mm×15.18mm (diagonale 1.2″)"
+        ],
+        [
+          "Dimensioni d’ingombro",
+          "31.6mm×25.8mm×4.3mm",
+          "31.6mm×25.8mm×4.3mm"
+        ],
+        [
+          "Frequenza di aggiornamento tipica",
+          "60Hz",
+          "60Hz"
+        ],
+        [
+          "Luminosità massima",
+          "16000 cd/m²",
+          "5000 cd/m²"
+        ],
+        [
+          "Tensione",
+          "1.8V, 3.3V, 5V",
+          "1.8V, 3.3V, 5V"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Microdisplay OLED FHD120 con un’immagine a colori, vista in prospettiva",
+    "Microdisplay OLED FHD120, vista posteriore della scheda con due connettori",
+    "Microdisplay OLED FHD120 con un’immagine a colori, vista frontale",
+    "Microdisplay OLED FHD120 con un’immagine verde, vista in prospettiva",
+    "Microdisplay OLED FHD120 con un’immagine verde, vista frontale",
+    "Microdisplay OLED FHD120, vista posteriore in prospettiva della scheda"
+  ]
+}

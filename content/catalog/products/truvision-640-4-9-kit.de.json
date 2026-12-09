@@ -1,0 +1,185 @@
+{
+  "name": "TruVision 640-4.9 kit",
+  "summary": "Drohnen-Wärmebildkamera TruVision 640-4.9 kit – 320 × 240 oder 640 × 480, 12 µm, NETD < 20 mK, 32 GB eMMC, 60 Hz, wasserdicht und stoßfest. Optimiert für UAV-Plattformen.",
+  "description_md": "Die Drohnen-Wärmebildkamera TruVision 640-4.9 kit vereint moderne Wärmebildtechnik, integrierte KI und ein robustes Design im MIL-Stil in einer kompakten, leichten Bauform, die für unbemannte Plattformen optimiert ist. Mit einem Wärmebilddetektor mit 12 µm und NETD < 20 mK sowie leistungsstarken Sensoren mit 640 × 480 oder 320 × 240 liefert sie eine hervorragende Bildqualität und eine zuverlässige Zieldetektion.\n\nDer integrierte Speicher mit 32 GB ermöglicht bis zu 4-6 Stunden Daueraufzeichnung im Feld. Die robuste Konstruktion eignet sich ideal für Drohnen und intelligente Überwachungssysteme, die nur minimale Bedienereingriffe erfordern. Integrierte Videoaufzeichnung, ein weiter Eingangsspannungsbereich, erweiterte Einblendungen, konfigurierbare Farbpaletten sowie Videoschnittstellen über USB Type-C und analog bieten eine außergewöhnliche Flexibilität bei der Integration.",
+  "highlights": [
+    "320 × 240 oder 640 × 480 · 12 µm",
+    "NETD < 20 mK",
+    "Objektiv 4.9 mm",
+    "32 GB eMMC",
+    "60 Hz",
+    "Wasserdicht und stoßfest"
+  ],
+  "specs": [
+    {
+      "title": "Eckdaten",
+      "rows": [
+        {
+          "label": "Detektor",
+          "value": "Wärmebilddetektor, 12 µm"
+        },
+        {
+          "label": "NETD",
+          "value": "< 20 mK"
+        },
+        {
+          "label": "Bildfrequenz",
+          "value": "60 Hz"
+        },
+        {
+          "label": "Digitalzoom",
+          "value": "1×, 2×, 4×, 8×"
+        },
+        {
+          "label": "Farbpaletten",
+          "value": "Einstellbar"
+        },
+        {
+          "label": "Einblendung",
+          "value": "Vollständige integrierte Einblendung"
+        },
+        {
+          "label": "Ungleichförmigkeitskorrektur",
+          "value": "Integrierter Shutter mit FFC"
+        },
+        {
+          "label": "Spektralbereich",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Bild-in-Bild",
+          "value": "Unterstützt"
+        },
+        {
+          "label": "Interner Speicher",
+          "value": "Integrierter eMMC-Speicher (32 GB)"
+        },
+        {
+          "label": "Standby-Modus",
+          "value": "Unterstützt"
+        },
+        {
+          "label": "Videoausgang",
+          "value": "Analog oder USB"
+        },
+        {
+          "label": "Interne Bildaufnahme",
+          "value": "Unterstützt"
+        },
+        {
+          "label": "Interne Videoaufzeichnung",
+          "value": "Unterstützt"
+        },
+        {
+          "label": "Externe Stromversorgung",
+          "value": "Kompatibel"
+        },
+        {
+          "label": "Wasserdicht",
+          "value": "Ja"
+        },
+        {
+          "label": "Stoßfest",
+          "value": "Ja"
+        },
+        {
+          "label": "Garantie",
+          "value": "2 Jahre"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Technische Daten",
+      "columns": [
+        "",
+        "320 4.9mm",
+        "640 4.9mm"
+      ],
+      "rows": [
+        [
+          "Detektortyp",
+          "320 × 240 12 µm",
+          "640 × 480 12 µm"
+        ],
+        [
+          "Sichtfeld [H × V]",
+          "44.9° × 33.7°",
+          "89.8° × 67.4°"
+        ],
+        [
+          "Objektiv",
+          "4.9 mm",
+          "4.9 mm"
+        ],
+        [
+          "Speicher",
+          "32 GB eMMC — 4 Stunden Video",
+          "32 GB eMMC — 4 Stunden Video"
+        ],
+        [
+          "Gehäuse",
+          "Einzelgehäuse mit USB3.2 / Analogausgang",
+          "Einzelgehäuse mit USB3.2 / Analogausgang"
+        ],
+        [
+          "Größe",
+          "21 × 21 × 30 mm (0.8 × 0.8 × 1.18 in)",
+          "21 × 21 × 30 mm (0.8 × 0.8 × 1.18 in)"
+        ],
+        [
+          "Gewicht",
+          "30 g",
+          "30 g"
+        ],
+        [
+          "NETD",
+          "< 20 mK",
+          "< 20 mK"
+        ]
+      ]
+    },
+    {
+      "title": "Detektionsreichweiten",
+      "columns": [
+        "Modell",
+        "Personendetektion",
+        "Fahrzeugdetektion",
+        "Personenerkennung",
+        "Fahrzeugerkennung",
+        "Personenidentifizierung",
+        "Fahrzeugidentifizierung"
+      ],
+      "rows": [
+        [
+          "LWIR 320-4.9",
+          "210 m",
+          "510 m",
+          "50 m",
+          "130 m",
+          "30 m",
+          "60 m"
+        ],
+        [
+          "LWIR 640-4.9",
+          "210 m",
+          "510 m",
+          "50 m",
+          "130 m",
+          "30 m",
+          "60 m"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "TruVision-Wärmebildkern-Kit mit Objektiv, Seitenansicht",
+    "TruVision-Wärmebildkern-Kit, Vorderansicht des Objektivs",
+    "TruVision-Wärmebildkern-Kit mit Objektiv, Draufsicht"
+  ],
+  "document_titles": [
+    "Spezifikation TruVision 320",
+    "TruVisionPRO Setup 1.1.2.2"
+  ]
+}

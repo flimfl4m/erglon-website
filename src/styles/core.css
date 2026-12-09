@@ -1,0 +1,231 @@
+/* The exploded core, full tier. src/motion/coreStage.ts adds .is-armed to the wrapper when the 3D sequence can run,
+   and .is-live once WebGL has drawn. Without those classes (reduced motion, Save-Data, no WebGL, no JavaScript)
+   the page keeps the still tier in pages.css: an exploded still, the parts as a numbered list, three sections. */
+
+.core-track {
+  display: none;
+}
+.is-armed .core-track {
+  display: block;
+  position: absolute;
+  /* --track-end: on phones the track stops where the sequence ends, so the stage leaves before the stages' text. */
+  inset: var(--stage-top, 0px) 0 var(--track-end, 0px) 0;
+  z-index: 0;
+  pointer-events: none;
+}
+.is-armed .core-stage {
+  position: sticky;
+  top: 0;
+  height: var(--stage-h, 100svh);
+  overflow: hidden;
+}
+.core-stage__bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(60% 70% at 68% 48%, rgba(70, 127, 247, 0.15), transparent 70%),
+    radial-gradient(40% 50% at 82% 72%, rgba(236, 139, 52, 0.08), transparent 70%),
+    var(--color-void);
+}
+.core-stage__bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(140, 155, 176, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(140, 155, 176, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+  mask-image: radial-gradient(75% 70% at 65% 50%, black, transparent);
+}
+.core-stage__canvas {
+  position: absolute;
+  inset: 0;
+}
+.core-stage__canvas canvas {
+  display: block;
+}
+.core-stage__leaders {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.core-leader {
+  stroke: var(--color-cyan);
+  stroke-width: 1;
+  opacity: 0;
+}
+.core-leader__dot {
+  fill: var(--color-cyan);
+  opacity: 0;
+}
+.core-leader__num {
+  fill: var(--color-white);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 0;
+}
+.core-stage__cap {
+  position: absolute;
+  right: var(--gutter);
+  bottom: 28px;
+  margin: 0;
+  color: var(--color-fog);
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0;
+}
+.core-stage__feed {
+  position: absolute;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+/* The hero and the strip scroll over the stage; the still in the hero gives way to the live core. */
+.is-armed .hero,
+.is-armed .spec-strip {
+  position: relative;
+  z-index: 1;
+}
+.is-live .hero__core picture {
+  opacity: 0;
+  transition: opacity 0.25s linear;
+}
+
+/* "Inside the core": the captions scroll past at the moments the timeline reaches their stage. */
+.is-armed .core-story {
+  padding: 0;
+}
+.is-armed .core-story > .container {
+  position: relative;
+  height: 100%;
+}
+.is-armed .core-story__head,
+.is-armed .core-stage-panel,
+.is-armed .core-story__cta {
+  position: absolute;
+  left: 0;
+  width: var(--col-w, 380px);
+  margin: 0;
+  z-index: 1;
+}
+.is-armed .core-story__exploded,
+.is-armed .core-stages {
+  display: block;
+  margin: 0;
+}
+.is-armed .core-still,
+.is-armed .core-stage-panel__feed,
+.is-armed .core-stage-panel .sensor-feed {
+  display: none;
+}
+.is-armed .core-stage-panel {
+  padding: 22px 24px;
+  border: 0;
+  border-left: 2px solid var(--color-cyan);
+  background: linear-gradient(90deg, rgba(5, 8, 13, 0.9), rgba(5, 8, 13, 0.55));
+}
+
+/* The labels: real list items, placed over the stage by projecting each part's anchor point. */
+.is-armed .core-parts {
+  position: fixed;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  visibility: hidden;
+}
+.is-live .core-parts {
+  visibility: visible;
+}
+.is-armed .core-part {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 214px;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 8px;
+  padding: 10px 12px 11px;
+  border: var(--hairline-strong);
+  background: rgba(5, 8, 13, 0.84);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+.is-armed .core-part:last-child {
+  border-bottom: var(--hairline-strong);
+}
+.is-armed .core-part__idx {
+  padding-top: 1px;
+  font-size: 0.75rem;
+}
+.is-armed .core-part__title {
+  font-size: 0.9375rem;
+}
+.is-armed .core-part__text {
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+/* Short screens: labels other than the current part show their title; the text stays for screen readers. */
+.is-armed .core-part.is-compact .core-part__text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+/* The brackets belong to the armed labels only. In the still list they would never show, but their offset corners
+   reach past a phone's edge, and Chrome widens the page to fit them. */
+.core-part > .brk {
+  display: none;
+  --brk-inset: -5px;
+  --brk-size: 9px;
+}
+.is-armed .core-part > .brk {
+  display: block;
+}
+.is-armed .core-part.is-locked > .brk i {
+  opacity: 1;
+  transform: none;
+}
+
+@media (min-width: 1024px) {
+  /* The stage carries the hero's backdrop, so the hero itself is clear. */
+  .is-armed .hero {
+    background: none;
+  }
+  .is-armed .hero::before {
+    display: none;
+  }
+}
+
+/* Phones and tablets: the stage is the top 55% of the screen once the core reaches the top, and the latest part's
+   label is a card just under it. Only the heading scrolls by (under the stage, before the core opens); the three
+   stages' text follows once the sequence has ended, so it never runs into the core or its labels. */
+@media (max-width: 1023px) {
+  .is-armed .core-track {
+    z-index: 2;
+  }
+  .core-stage__bg {
+    opacity: 0;
+    mask-image: linear-gradient(black calc(100% - 28px), transparent);
+  }
+  .core-stage__cap {
+    top: 14px;
+    right: auto;
+    left: var(--gutter);
+    bottom: auto;
+  }
+  .is-armed .core-part {
+    top: calc(var(--stage-h, 55svh) + 12px);
+    left: var(--gutter);
+    right: var(--gutter);
+    width: auto;
+    transition: opacity 0.25s linear;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .is-armed .core-track {
+    display: none;
+  }
+}

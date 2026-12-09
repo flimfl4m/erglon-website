@@ -1,0 +1,110 @@
+{
+  "name": "TruVision 320-9 Kit",
+  "summary": "Erglon TruVision 320-9 Kit: più capacità per il vostro imaging termico, con precisione e portabilità in un unico prodotto.",
+  "description_md": "L’Erglon TruVision 320-9 Kit è una soluzione di imaging termico compatta che offre prestazioni eccezionali in dimensioni ridotte. Grazie a una tecnologia all’avanguardia e a un set di funzioni completo, questo core termico è progettato per soddisfare le esigenze di imaging più impegnative.\n\nCon dimensioni di appena 21 × 21 × 29 mm e un peso di soli 23 grammi, questo core termico è particolarmente compatto e leggero, ideale per le applicazioni in cui dimensioni e peso sono fattori critici.\n\nDotato di un formato matrice ad alta risoluzione da 320 × 240 pixel e di un passo pixel di 12 µm, il TruVision 320-9 Kit offre immagini di eccellente nitidezza e dettaglio. La gamma spettrale LWIR (8 µm – 14 µm) assicura un imaging termico accurato su un ampio intervallo di temperature.\n\nCon obiettivo da 9mm, questo core termico offre un ampio campo visivo (FoV) di 24.45° (H) × 18.34° (V), per inquadrare una porzione maggiore della scena. L’orientamento regolabile dell’immagine e lo zoom digitale da 1× a 4× ampliano ulteriormente le capacità di imaging e consentono di concentrarsi con precisione sui dettagli più importanti.\n\nTra le caratteristiche principali del kit figurano l’otturatore integrato con FFC (Flat Field Correction) e la correzione della non uniformità, che garantiscono immagini costantemente nitide e accurate in ogni condizione. La sovrimpressione completa a ogni fotogramma fornisce inoltre a colpo d’occhio le informazioni essenziali, migliorando la consapevolezza situazionale.\n\nPer il controllo e la connettività, il TruVision 320-9 Kit offre diversi canali: UART e USB per il controllo, I2C e SDIO per le periferiche, analogico o CMOS per l’uscita video. Che debba essere integrato in un sistema esistente o utilizzato come dispositivo autonomo, il kit offre flessibilità e praticità.\n\nGrazie al funzionamento affidabile tra -40°C e +85°C e allo stoccaggio da -50°C a 105°C, questo core termico resiste a condizioni ambientali estreme ed è adatto a un’ampia gamma di applicazioni.\n\nCon una tensione di ingresso di 3.3 VDC e una frequenza fotogrammi fino a 60 Hz, il TruVision 320-9 Kit offre la potenza e la velocità necessarie per le vostre applicazioni di imaging termico. Nella sorveglianza, nella sicurezza o nella ricerca, è uno strumento affidabile per acquisire immagini termiche nitide e precise.\n\nL’Erglon TruVision 320-9 Kit potenzia le vostre capacità di imaging, unendo prestazioni e portabilità.",
+  "highlights": [
+    "320 × 240 · 12 µm",
+    "Obiettivo da 9 mm · FoV 24.45° × 18.34°",
+    "Zoom digitale 1× – 4×",
+    "Fino a 60 Hz",
+    "21 × 21 × 29 mm",
+    "23 g"
+  ],
+  "specs": [
+    {
+      "title": "Informazioni",
+      "rows": [
+        {
+          "label": "Passo pixel",
+          "value": "12 µm"
+        },
+        {
+          "label": "Dimensioni",
+          "value": "21 × 21 × 29 mm"
+        },
+        {
+          "label": "Peso",
+          "value": "23 gr."
+        },
+        {
+          "label": "Obiettivo",
+          "value": "9mm"
+        },
+        {
+          "label": "Campo visivo [H × V]",
+          "value": "24.45° (H) × 18.34° (V)"
+        },
+        {
+          "label": "Formato matrice",
+          "value": "320 × 240"
+        },
+        {
+          "label": "Gamma spettrale",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Zoom digitale",
+          "value": "1× – 4×"
+        },
+        {
+          "label": "Frequenza fotogrammi",
+          "value": "Fino a 60 Hz"
+        },
+        {
+          "label": "Risoluzione video in uscita",
+          "value": "NTSC/PAL"
+        },
+        {
+          "label": "Orientamento immagine",
+          "value": "Regolabile"
+        },
+        {
+          "label": "Correzione della non uniformità",
+          "value": "Otturatore integrato con FFC"
+        },
+        {
+          "label": "Sovrimpressione simboli",
+          "value": "Sovrimpressione completa a ogni fotogramma"
+        },
+        {
+          "label": "Temperatura di esercizio",
+          "value": "Da -40°C a +85°C"
+        },
+        {
+          "label": "Temperatura di stoccaggio",
+          "value": "Da -50°C a 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Interfacce",
+      "rows": [
+        {
+          "label": "Canali di controllo",
+          "value": "UART o USB"
+        },
+        {
+          "label": "Canali per periferiche",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Canali video",
+          "value": "Analogico o CMOS"
+        },
+        {
+          "label": "Tensione di ingresso",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "TruVision 320-9 Kit, core termico con obiettivo da 9 mm, vista laterale",
+    "TruVision 320-9 Kit, vista frontale dell’obiettivo da 9 mm",
+    "TruVision 320-9 Kit, core termico con obiettivo da 9 mm, vista dall’alto"
+  ],
+  "document_titles": [
+    "Specifiche TruVision 320",
+    "Installazione TruVisionPRO 1.1.2.2"
+  ]
+}

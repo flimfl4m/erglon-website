@@ -1,0 +1,110 @@
+{
+  "name": "TruVision 640-50 Kit",
+  "summary": "Bildgebung auf höchstem Niveau mit dem Erglon TruVision 640-50 Kit: außergewöhnliche Bildklarheit und Vielseitigkeit für jede Anwendung.",
+  "description_md": "Das Erglon TruVision 640-50 Kit ist ein leistungsstarkes Wärmebildsystem, das neue Maßstäbe bei Präzision und Anpassungsfähigkeit setzt. Entwickelt für Profis mit höchsten Ansprüchen an die Bildgebung, verbindet dieser Wärmebildkern außergewöhnliche Leistungsmerkmale mit einer schlanken, kompakten Bauform.\n\nTrotz seiner hohen Leistung setzt das TruVision 640-50 Kit auf ein minimalistisches Design mit Abmessungen von lediglich 21 × 21 × 19 mm. Bei einem Gewicht von nur 202.5 Gramm macht es keine Kompromisse bei der Mobilität – ein verlässlicher Begleiter für Profis im mobilen Einsatz.\n\nMit einem Matrixformat von 640 × 480 Pixeln und einem Pixelabstand von 12 µm liefert dieser Wärmebildkern eine herausragende Bildschärfe und Präzision. Der LWIR-Spektralbereich (8 µm – 14 µm) sorgt für eine konstant zuverlässige Wärmebildleistung über einen weiten Temperaturbereich.\n\nAusgestattet mit einem Objektiv mit 50mm Brennweite bietet dieses Kit ein fokussiertes Sichtfeld (FoV) von 8.80° (H) × 6.60° (V), mit dem Sie bestimmte thermische Details mit hoher Genauigkeit ins Visier nehmen. Die einstellbare Bildausrichtung und der Digitalzoom von 1× bis 8× ermöglichen die Erfassung kritischer Wärmebilddaten mit größter Präzision.\n\nEin herausragendes Merkmal dieses Kits ist der integrierte Shutter mit FFC (Flat-Field-Korrektur) und Ungleichförmigkeitskorrektur, der unabhängig von den Umgebungsbedingungen in jedem Bild durchgehend scharfe und präzise Aufnahmen sicherstellt. Zudem enthält jedes Bild eine vollständige Einblendung mit allen wesentlichen Informationen für ein verbessertes Lagebewusstsein.\n\nFür eine nahtlose Steuerung und Anbindung bietet das TruVision 640-50 Kit mehrere Kanäle: UART und USB zur Steuerung, I2C und SDIO für Peripheriegeräte sowie Analog oder CMOS für den Videoausgang. Ob Integration in ein bestehendes System oder autonomer Betrieb – dieses Kit überzeugt durch Anpassungsfähigkeit und Bedienfreundlichkeit.\n\nMit einer Eingangsspannung von 3.3 VDC und einer schnellen Bildfrequenz von bis zu 60 Hz liefert dieser Wärmebildkern die Leistung und Geschwindigkeit für anspruchsvolle Wärmebildaufgaben. Der zuverlässige Betrieb im Temperaturbereich von -40°C bis +85°C und die Lagerfähigkeit von -50°C bis 105°C machen ihn zur ersten Wahl unter extremen Umgebungsbedingungen.\n\nErweitern Sie Ihre Wärmebildfähigkeiten mit dem Erglon TruVision 640-50 Kit. Präzision, Vielseitigkeit und Leistungsstärke vereinen sich in diesem außergewöhnlichen Wärmebildkern – die richtige Wahl für Profis, die bei der Wärmebildtechnik keine Kompromisse eingehen.",
+  "highlights": [
+    "640 × 480 · 12 µm",
+    "Objektiv 50 mm · Sichtfeld 8.80° × 6.60°",
+    "Digitalzoom 1× – 8×",
+    "Bis zu 60 Hz",
+    "LWIR 8 µm – 14 µm",
+    "Eingangsspannung 3.3 VDC"
+  ],
+  "specs": [
+    {
+      "title": "Eckdaten",
+      "rows": [
+        {
+          "label": "Pixelabstand",
+          "value": "12 µm"
+        },
+        {
+          "label": "Abmessungen",
+          "value": "21 × 21 × 19 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "202,5 gr."
+        },
+        {
+          "label": "Objektiv",
+          "value": "50mm"
+        },
+        {
+          "label": "Sichtfeld [H × V]",
+          "value": "8.80° (H) × 6.60° (V)"
+        },
+        {
+          "label": "Matrixformat",
+          "value": "640 × 480"
+        },
+        {
+          "label": "Spektralbereich",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Digitalzoom",
+          "value": "1× – 8×"
+        },
+        {
+          "label": "Bildfrequenz",
+          "value": "Bis zu 60 Hz"
+        },
+        {
+          "label": "Auflösung Videoausgang",
+          "value": "NTSC/PAL"
+        },
+        {
+          "label": "Bildausrichtung",
+          "value": "Einstellbar"
+        },
+        {
+          "label": "Ungleichförmigkeitskorrektur",
+          "value": "Integrierter Shutter mit FFC"
+        },
+        {
+          "label": "Symboleinblendung",
+          "value": "Vollständige Einblendung in jedem Bild"
+        },
+        {
+          "label": "Betriebstemperatur",
+          "value": "-40°C bis +85°C"
+        },
+        {
+          "label": "Lagertemperatur",
+          "value": "-50°C bis 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Schnittstellen",
+      "rows": [
+        {
+          "label": "Steuerkanäle",
+          "value": "UART oder USB"
+        },
+        {
+          "label": "Peripheriekanäle",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Videokanäle",
+          "value": "Analog oder CMOS"
+        },
+        {
+          "label": "Eingangsspannung",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "TruVision 640-50 Kit, Wärmebildkern mit Objektiv 50 mm, Seitenansicht",
+    "TruVision 640-50 Kit, Wärmebildkern mit Objektiv 50 mm, Draufsicht",
+    "TruVision 640-50 Kit, Vorderansicht des Objektivs 50 mm"
+  ],
+  "document_titles": [
+    "Spezifikation TruVision 320",
+    "TruVisionPRO Setup 1.1.2.2"
+  ]
+}

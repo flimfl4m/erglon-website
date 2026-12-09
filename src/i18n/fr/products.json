@@ -1,0 +1,13 @@
+{
+  "eyebrow": "Notre catalogue",
+  "title": "Produits",
+  "lead": "Cœurs thermiques, processeurs d’IA embarquée et micro-écrans pour systèmes d’imagerie OEM. Chaque produit fait l’objet d’un devis adapté à vos exigences.",
+  "catalogPdf": "Catalogue des composants Erglon",
+  "catalogPdfMeta": "PDF, 3.6 MB",
+  "filterLabel": "Filtrer par catégorie",
+  "all": "Tous",
+  "empty": "Aucun produit dans cette catégorie pour le moment.",
+  "ctaTitle": "Un besoin spécifique ?",
+  "ctaText": "Parlez-nous de vos besoins en imagerie ou de votre projet d’intégration OEM : nos ingénieurs vous aideront à trouver la solution adaptée.",
+  "railTitle": "Produits de cette catégorie"
+}

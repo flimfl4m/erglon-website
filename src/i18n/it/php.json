@@ -1,0 +1,89 @@
+{
+  "all": "Tutti",
+  "categoriesLabel": "Categorie di prodotti",
+  "count": "{count} prodotti",
+  "countOne": "{count} prodotto",
+  "learnMore": "Scopri di più",
+  "readNote": "Leggi la nota tecnologica",
+  "moreAbout": "Altro su questa categoria",
+  "overview": "Panoramica",
+  "gallery": "Galleria",
+  "specifications": "Specifiche",
+  "fov": "Campo visivo",
+  "fovH": "Orizzontale",
+  "fovV": "Verticale",
+  "fovCaption": "Campo visivo: {h} in orizzontale × {v} in verticale",
+  "video": "Video",
+  "videoPlay": "Riproduci video",
+  "videoNote": "Carica il lettore da {host}.",
+  "downloads": "Download e supporto",
+  "downloadPdf": "Scarica il PDF",
+  "onRequest": "Disponibile su richiesta",
+  "requestDoc": "Richiedi documentazione",
+  "related": "Prodotti correlati",
+  "kind": {
+    "datasheet": "Scheda tecnica",
+    "manual": "Manuale",
+    "software": "Software",
+    "catalog": "Catalogo",
+    "other": "Documento"
+  },
+  "imageOf": "{name}, immagine {n}",
+  "noImage": "Immagine in arrivo",
+  "emptyCategory": "Non ci sono ancora prodotti in questa categoria.",
+  "newsletterSubject": "La vostra iscrizione alla newsletter ERGLON",
+  "newsletterBody": "Grazie per esservi iscritti alle notizie e agli aggiornamenti sui prodotti ERGLON.\n\nSe non avete richiesto l’iscrizione, o se desiderate annullarla in qualsiasi momento, utilizzate questo link:\n{link}\n\nErglon Group LTD\n7 Rozova Dolina Blvd, Kazanlak 6100, Bulgaria\n+359 (898) 612-354 · info@erglon.com",
+  "sku": "SKU",
+  "news": {
+    "readMore": "Leggi tutto",
+    "attachments": "Documenti",
+    "empty": "Ancora nessuna notizia.",
+    "machine": "Traduzione automatica",
+    "readOriginal": "Leggi l’originale",
+    "inLanguage": {
+      "en": "In inglese",
+      "fr": "In francese",
+      "de": "In tedesco",
+      "uk": "In ucraino",
+      "it": "In italiano",
+      "es": "In spagnolo",
+      "bg": "In bulgaro"
+    },
+    "translatedFrom": {
+      "en": "Traduzione dall’inglese. L’originale in inglese è la versione di riferimento.",
+      "fr": "Traduzione dal francese. L’originale in francese è la versione di riferimento.",
+      "de": "Traduzione dal tedesco. L’originale in tedesco è la versione di riferimento.",
+      "uk": "Traduzione dall’ucraino. L’originale in ucraino è la versione di riferimento.",
+      "it": "Traduzione dall’italiano. L’originale in italiano è la versione di riferimento.",
+      "es": "Traduzione dallo spagnolo. L’originale in spagnolo è la versione di riferimento.",
+      "bg": "Traduzione dal bulgaro. L’originale in bulgaro è la versione di riferimento."
+    },
+    "officialFrom": {
+      "en": "Traduzione non ufficiale, a solo scopo informativo. Fanno fede esclusivamente l’originale in inglese e i relativi documenti.",
+      "fr": "Traduzione non ufficiale, a solo scopo informativo. Fanno fede esclusivamente l’originale in francese e i relativi documenti.",
+      "de": "Traduzione non ufficiale, a solo scopo informativo. Fanno fede esclusivamente l’originale in tedesco e i relativi documenti.",
+      "uk": "Traduzione non ufficiale, a solo scopo informativo. Fanno fede esclusivamente l’originale in ucraino e i relativi documenti.",
+      "it": "Traduzione non ufficiale, a solo scopo informativo. Fanno fede esclusivamente l’originale in italiano e i relativi documenti.",
+      "es": "Traduzione non ufficiale, a solo scopo informativo. Fanno fede esclusivamente l’originale in spagnolo e i relativi documenti.",
+      "bg": "Traduzione non ufficiale, a solo scopo informativo. Fanno fede esclusivamente l’originale in bulgaro e i relativi documenti."
+    },
+    "originalOnly": {
+      "en": "Questa notizia è disponibile solo in inglese.",
+      "fr": "Questa notizia è disponibile solo in francese.",
+      "de": "Questa notizia è disponibile solo in tedesco.",
+      "uk": "Questa notizia è disponibile solo in ucraino.",
+      "it": "Questa notizia è disponibile solo in italiano.",
+      "es": "Questa notizia è disponibile solo in spagnolo.",
+      "bg": "Questa notizia è disponibile solo in bulgaro."
+    },
+    "attachmentsIn": {
+      "en": "Documenti in inglese",
+      "fr": "Documenti in francese",
+      "de": "Documenti in tedesco",
+      "uk": "Documenti in ucraino",
+      "it": "Documenti in italiano",
+      "es": "Documenti in spagnolo",
+      "bg": "Documenti in bulgaro"
+    }
+  }
+}

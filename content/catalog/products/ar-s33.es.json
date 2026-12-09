@@ -1,0 +1,19 @@
+{
+  "name": "AR S33",
+  "summary": "SoC para los mercados de imagen térmica y de baja luminosidad: A53 de cuatro núcleos, 3.2 TOPs, unidad de procesamiento de imagen térmica, ISP 4K de baja luminosidad. Admite diseños térmicos y de baja luminosidad, biespectrales y monoespectrales.",
+  "description_md": "## Características del producto\n\n- **CPU:** A53 de cuatro núcleos\n- **ISP de imagen térmica:** admite resolución 256\n- **ISP de visión en baja luminosidad:** 4K@30 (Gen2)\n- **DSP:** CEVA XM6\n- **Unidad de procesamiento neuronal:** 3.2 Tops NPU (Gen2)\n- **Interfaces:** 4× entrada MIPI + 1× salida MIPI",
+  "highlights": [
+    "CPU A53 de cuatro núcleos",
+    "NPU de 3.2 TOPs",
+    "DSP CEVA XM6",
+    "ISP de visión en baja luminosidad 4K@30",
+    "Imagen térmica biespectral y monoespectral",
+    "4× entrada MIPI + 1× salida MIPI"
+  ],
+  "image_alts": [
+    "Encapsulado del sistema en chip Artosyn ARS33"
+  ],
+  "document_titles": [
+    "Introducción a la visión nocturna térmica de Artosyn"
+  ]
+}

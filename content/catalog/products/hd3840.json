@@ -1,0 +1,196 @@
+{
+  "slug": "hd3840",
+  "category": "thermal-cores",
+  "sort": 110,
+  "status": "published",
+  "name": "CMOS 3840×2160 HD",
+  "sku": null,
+  "summary": "Drone NIR Imaging Camera — Sony Starvis 3840 × 2160, 1.45 µm CMOS, NIR 0.4–0.98 µm, 32 GB eMMC, 60 Hz, waterproof and shockproof. 3.2 mm (99.7° FoV) or 6.5 mm (49.1° FoV). Optimized for UAV platforms.",
+  "description_md": "The Drone CMOS Camera offers many features in a heavy-duty MIL-style design, making detection easy with built-in AI. The CMOS Camera features a 1.45-micron high-sensitivity CMOS detector with built-in HDR. Internal 32Gb memory provides users 4-6 hours of continuous recording in the field. The Drone CMOS Camera’s heavy-duty design enables its use in drones and surveillance systems with minimal human intervention. Pairing all these physical aspects with built-in recording, external power options, extended overlay, and video interfaces through the USB Type-C port or analog, various imaging palettes, and 32GB of internal storage capacity makes the Drone CMOS Camera one of the most functionally diverse and lightweight components in the irARM drone family of products.",
+  "highlights": [
+    "Sony Starvis 3840 × 2160 · 1.45 µm",
+    "NIR 0.4 µm – 0.98 µm",
+    "32 GB eMMC",
+    "60 Hz",
+    "3.2 mm or 6.5 mm lens",
+    "Waterproof and shockproof"
+  ],
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        {
+          "label": "Detector",
+          "value": "Sony Starvis CMOS, 1.45 µm"
+        },
+        {
+          "label": "Array Format",
+          "value": "3840 × 2160"
+        },
+        {
+          "label": "HDR",
+          "value": "Built-in"
+        },
+        {
+          "label": "Internal Storage",
+          "value": "32 GB EMMC"
+        },
+        {
+          "label": "Recording Time",
+          "value": "4–6 hours"
+        },
+        {
+          "label": "Frame Rate",
+          "value": "60 Hz"
+        },
+        {
+          "label": "Digital Zoom",
+          "value": "1×, 2×, 4×, 8×, 10×"
+        },
+        {
+          "label": "Color Palettes",
+          "value": "Adjustable"
+        },
+        {
+          "label": "Overlay",
+          "value": "Full on-board overlay"
+        },
+        {
+          "label": "White Balance",
+          "value": "Supported"
+        },
+        {
+          "label": "Spectral Range",
+          "value": "NIR 0.4 µm – 0.98 µm"
+        },
+        {
+          "label": "Picture-in-Picture",
+          "value": "Supported"
+        },
+        {
+          "label": "Standby Mode",
+          "value": "Supported"
+        },
+        {
+          "label": "Video Output",
+          "value": "Analog or USB Type-C"
+        },
+        {
+          "label": "Onboard Video Recording",
+          "value": "Supported"
+        },
+        {
+          "label": "Onboard Image Capture",
+          "value": "Supported"
+        },
+        {
+          "label": "External Power Supply",
+          "value": "Compatible"
+        },
+        {
+          "label": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "label": "Shockproof",
+          "value": "Yes"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Technical Specifications",
+      "columns": [
+        "Feature",
+        "HD 3840 6.5mm",
+        "HD 3840 3.2mm"
+      ],
+      "rows": [
+        [
+          "Lens",
+          "6.5 mm",
+          "3.2 mm"
+        ],
+        [
+          "FoV (H × V)",
+          "49.08° × 27.61°",
+          "99.70° × 56.08°"
+        ],
+        [
+          "Detector",
+          "Sony Starvis 3840 × 2160, 1.45 µm",
+          "Sony Starvis 3840 × 2160, 1.45 µm"
+        ],
+        [
+          "Memory",
+          "32 GB: up to 4 hours of video",
+          "32 GB: up to 4 hours of video"
+        ],
+        [
+          "Package",
+          "Single Package with USB 3.2 / Analog Out",
+          "Single Package with USB 3.2 / Analog Out"
+        ],
+        [
+          "Size",
+          "21 × 21 × 30 mm (0.9 × 0.9 × 1.18 in)",
+          "21 × 21 × 30 mm (0.9 × 0.9 × 1.18 in)"
+        ],
+        [
+          "Weight",
+          "30 g",
+          "30 g"
+        ]
+      ]
+    },
+    {
+      "title": "Lens Variants",
+      "columns": [
+        "Model",
+        "Lens",
+        "FoV (H × V)",
+        "Vehicle Detect",
+        "Human Detect",
+        "Face Detect"
+      ],
+      "rows": [
+        [
+          "HD3840-3",
+          "3.2 mm",
+          "99.70 × 56.08",
+          "1900 m / 4600 ft",
+          "470 m / 1150 ft",
+          "240 m / 570 ft"
+        ],
+        [
+          "HD3840-6.5",
+          "6.5 mm",
+          "49.08 × 27.61",
+          "3800 m / 9200 ft",
+          "950 m / 2300 ft",
+          "470 m / 1150 ft"
+        ]
+      ]
+    }
+  ],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/hd3840/CMOS.webp",
+      "alt": "CMOS 3840×2160 HD camera module with lens"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "truvision-640",
+    "truvision-640-50-kit",
+    "truvision-640-19-kit",
+    "truvision-640-pro"
+  ]
+}

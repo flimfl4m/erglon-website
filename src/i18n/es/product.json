@@ -1,0 +1,15 @@
+{
+  "home": "Inicio",
+  "products": "Productos",
+  "specsLink": "Especificaciones",
+  "quoteTitle": "Solicitar presupuesto",
+  "quoteLead": "Indíquenos su aplicación, las cantidades y los plazos. Nuestros ingenieros le responderán por correo electrónico.",
+  "docsTitle": "Solicitar documentación",
+  "docsLead": "Los documentos técnicos se facilitan bajo petición. Díganos quién es y nos pondremos en contacto con usted.",
+  "notFoundTitle": "Producto no encontrado",
+  "galleryOpen": "Abrir imagen {n} de {total}",
+  "galleryPrev": "Imagen anterior",
+  "galleryNext": "Imagen siguiente",
+  "galleryLabel": "Visor de imágenes",
+  "videoPlay": "Reproducir vídeo"
+}

@@ -1,0 +1,381 @@
+/* Base: document, type scale, layout primitives. */
+
+html {
+  background: var(--color-void);
+  color: var(--color-mist);
+  font-family: var(--font-text);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scrollbar-color: var(--color-gunmetal) var(--color-void);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100svh;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  overflow-x: clip;
+  font-variant-numeric: tabular-nums;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+::selection {
+  background: var(--color-blue-deep);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-cyan);
+  outline-offset: 3px;
+}
+
+[id] {
+  scroll-margin-top: calc(var(--header-h) + 24px);
+}
+
+img,
+svg,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+img {
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a[href^='tel:'] {
+  white-space: nowrap; /* a phone number never breaks across lines */
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  color: var(--color-white);
+  font-weight: 700;
+  line-height: 0.95;
+  text-wrap: balance;
+  /* A long word never widens the heading's column; fitHyphens hyphenates it where it doesn't fit. */
+  overflow-wrap: anywhere;
+  hyphens: manual;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* --- type scale --- */
+.display-1 {
+  font-size: clamp(3rem, 1.1rem + 7vw, 8.25rem);
+  line-height: 0.86;
+  letter-spacing: -0.012em;
+  text-transform: uppercase;
+}
+.display-2 {
+  font-size: clamp(2.375rem, 1.2rem + 4vw, 5rem);
+  line-height: 0.9;
+  letter-spacing: -0.006em;
+  text-transform: uppercase;
+}
+.display-3 {
+  font-size: clamp(1.75rem, 1.15rem + 2vw, 2.75rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+.h3 {
+  font-size: clamp(1.375rem, 1.05rem + 1vw, 1.875rem);
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+.h4 {
+  font-size: 1.25rem;
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+:lang(de) .display-1,
+:lang(uk) .display-1,
+:lang(bg) .display-1 {
+  font-size: clamp(2.6rem, 1rem + 6vw, 7.25rem);
+}
+/* Hyphenation only where a word is wider than its heading or cell (src/lib/fitHyphens.ts sets data-hyphens). */
+:is(h1, h2, h3, h4, th, td)[data-hyphens] {
+  hyphens: auto;
+}
+
+.lead {
+  font-size: clamp(1.125rem, 1.02rem + 0.42vw, 1.375rem);
+  line-height: 1.5;
+  color: var(--color-mist);
+  max-width: 62ch;
+}
+
+.muted {
+  color: var(--color-fog);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75em;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-cyan);
+}
+.eyebrow::before {
+  content: '';
+  width: 28px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.8;
+}
+.eyebrow--plain::before {
+  display: none;
+}
+.eyebrow--heat {
+  color: var(--color-heat);
+}
+
+/* --- layout --- */
+.container {
+  width: min(100% - 2 * var(--gutter), var(--max));
+  margin-inline: auto;
+}
+.container--narrow {
+  width: min(100% - 2 * var(--gutter), 880px);
+  margin-inline: auto;
+}
+.section {
+  position: relative;
+  padding-block: clamp(88px, 11vw, 168px);
+}
+.section--tight {
+  padding-block: clamp(56px, 7vw, 104px);
+}
+.section-head {
+  display: grid;
+  gap: 20px;
+  margin-bottom: clamp(40px, 5vw, 72px);
+  max-width: 900px;
+}
+.section-head--split {
+  max-width: none;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: end;
+}
+@media (min-width: 960px) {
+  .section-head--split {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 48px;
+  }
+}
+
+/* Texture: a fine pixel grid (12 µm pitch, as a motif) */
+.grid-bg {
+  background-image: linear-gradient(rgba(140, 155, 176, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(140, 155, 176, 0.055) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: -1px -1px;
+}
+
+.surface-night {
+  background-color: var(--color-night);
+}
+.surface-paper {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+.surface-paper h1,
+.surface-paper h2,
+.surface-paper h3 {
+  color: var(--color-ink);
+}
+
+.hairline-top {
+  border-top: var(--hairline);
+}
+
+/* Visually hidden but readable */
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* Things that need JavaScript are hidden without it */
+html:not(.js) .needs-js {
+  display: none !important;
+}
+.no-js-only {
+  display: none;
+}
+html:not(.js) .no-js-only {
+  display: block;
+}
+
+/* Prose (rich text) */
+.prose {
+  color: var(--color-mist);
+  max-width: 72ch;
+}
+.prose > * + * {
+  margin-top: 1em;
+}
+.prose h2,
+.prose h3 {
+  margin-top: 1.6em;
+  font-size: 1.5rem;
+  text-transform: none;
+  line-height: 1.15;
+}
+.prose ul,
+.prose ol {
+  padding-left: 1.25em;
+}
+.prose ul {
+  list-style: square;
+}
+.prose ol {
+  list-style: decimal;
+}
+.prose li + li {
+  margin-top: 0.35em;
+}
+.prose li::marker {
+  color: var(--color-blue);
+}
+.prose a {
+  color: #8fb3ff;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.prose a:hover {
+  color: var(--color-white);
+}
+.prose strong {
+  color: var(--color-white);
+  font-weight: 700;
+}
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+.prose th,
+.prose td {
+  border: var(--hairline-strong);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+.prose img {
+  max-width: 100%;
+  height: auto;
+}
+/* Preformatted text (the English post's text diagrams): monospace, every line as written. Too wide for a phone, it
+   scrolls sideways, with a light shadow at each edge that has more beyond it: the covers in the block's own colour
+   move with the text (attachment local) and hide a shadow once its edge is reached, as in .pub-table__scroll. */
+.prose pre {
+  padding: 16px 18px;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  white-space: pre;
+  overflow-wrap: normal;
+  overflow-x: auto;
+  color: var(--color-mist);
+  border: var(--hairline);
+  background:
+    linear-gradient(to right, var(--color-armor) 40%, rgba(17, 26, 38, 0)) left / 32px 100% no-repeat local,
+    linear-gradient(to left, var(--color-armor) 40%, rgba(17, 26, 38, 0)) right / 32px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgba(140, 155, 176, 0.34), rgba(140, 155, 176, 0)) left / 12px 100% no-repeat,
+    radial-gradient(farthest-side at 100% 50%, rgba(140, 155, 176, 0.34), rgba(140, 155, 176, 0)) right / 12px 100% no-repeat,
+    var(--color-armor);
+}
+
+.link {
+  color: #8fb3ff;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.link:hover {
+  color: var(--color-white);
+}
+
+/* Grain: one fixed, animated noise layer over everything (pointer-events none). */
+.grain {
+  position: fixed;
+  inset: -50%;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.06;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: grain 1.2s steps(6) infinite;
+}
+@keyframes grain {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-4%, 3%); }
+  40% { transform: translate(3%, -5%); }
+  60% { transform: translate(-6%, -2%); }
+  80% { transform: translate(5%, 4%); }
+  100% { transform: translate(0, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grain {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}
+
+/* SplitText line masks (motion/reveal.ts) clip with overflow: clip. Extend the clip box so accents on capitals
+   (É, Й) and descenders are never cut, without changing the layout. */
+.split-line-inner-mask {
+  padding-top: 0.15em;
+  margin-top: -0.15em;
+  padding-bottom: 0.1em;
+  margin-bottom: -0.1em;
+}

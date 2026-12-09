@@ -1,0 +1,147 @@
+{
+  "name": "TruVision 640 PRO",
+  "summary": "Wärmebildkern TruVision 640 PRO – VGA @ 60Hz, 640 × 480, 12 µm, NETD < 20 mK, integrierte KI, 64 GB Speicher, 12.5 g, wasserdicht und stoßfest. 3 Jahre Garantie.",
+  "description_md": "Der Wärmebildkern TruVision 640 PRO vereint moderne Wärmebildtechnik, integrierte KI-Verarbeitung und ein robustes Design im MIL-Stil in einer kompakten, stromsparenden Bauform für batteriebetriebene und Embedded-Anwendungen. Auf Basis eines NDAA-konformen Wärmebildsensors mit 640 × 480, 12 µm und NETD < 20 mK liefert er eine hervorragende Bildqualität, eine hohe thermische Empfindlichkeit und eine zuverlässige Zieldetektion unter allen Einsatzbedingungen.\n\nEin integrierter KI-Beschleuniger und ein leistungsfähiger Wärmebild-ISP ermöglichen Bildverbesserung in Echtzeit, Sensorfusion, Objektdetektion, Zielerkennung und intelligente Videoanalyse direkt am Edge. Das offene SDK erlaubt eine schnelle Anpassung der Software und die Integration einsatzspezifischer Algorithmen und Funktionen.\n\nDer TruVision 640 PRO ist für UAV, Zielgeräte, Handgeräte, Roboterplattformen und intelligente Überwachung ausgelegt und verfügt über 64 GB internen Speicher (über SDIO erweiterbar) für bis zu 4–6 Stunden Daueraufzeichnung. Integriertes Streaming und integrierte Aufzeichnung, konfigurierbare Farbpaletten, ein erweitertes OSD, ein Weitbereichs-Spannungseingang sowie USB- und Analog-Videoschnittstellen vereinfachen die Integration in unterschiedlichste Plattformen.",
+  "highlights": [
+    "640 × 480 · 12 µm",
+    "NETD < 20 mK",
+    "60 Hz",
+    "64 GB interner Speicher",
+    "12.5 g",
+    "3 Jahre Garantie"
+  ],
+  "specs": [
+    {
+      "title": "Eckdaten",
+      "rows": [
+        {
+          "label": "Detektor",
+          "value": "Wärmebilddetektor, 12 µm"
+        },
+        {
+          "label": "Bildfrequenz",
+          "value": "60 Hz"
+        },
+        {
+          "label": "Startzeit",
+          "value": "Unter 3 s"
+        },
+        {
+          "label": "Digitalzoom",
+          "value": "1×, 2×, 4×, 8×"
+        },
+        {
+          "label": "Farbpaletten",
+          "value": "8, einstellbar"
+        },
+        {
+          "label": "Einblendung",
+          "value": "Vollständige integrierte Einblendung"
+        },
+        {
+          "label": "Spektralbereich",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Bild-in-Bild",
+          "value": "Unterstützt"
+        },
+        {
+          "label": "Digitaler HD-Stream",
+          "value": "60 fps"
+        },
+        {
+          "label": "Bildfusion",
+          "value": "3-Wege-Bildfusion"
+        },
+        {
+          "label": "Standby-Modus",
+          "value": "Unterstützt"
+        },
+        {
+          "label": "Videoausgang",
+          "value": "Analog oder USB (Steckmodul)"
+        },
+        {
+          "label": "Interne Aufzeichnung",
+          "value": "Videoaufzeichnung und Standbildaufnahme"
+        },
+        {
+          "label": "Externe Stromversorgung",
+          "value": "Kompatibel"
+        },
+        {
+          "label": "Wasserdicht",
+          "value": "Ja"
+        },
+        {
+          "label": "Stoßfest",
+          "value": "Ja"
+        },
+        {
+          "label": "Garantie",
+          "value": "3 Jahre"
+        }
+      ]
+    },
+    {
+      "title": "Technische Daten",
+      "rows": [
+        {
+          "label": "Detektortyp",
+          "value": "640 × 480 12 µm — VGA @ 60Hz"
+        },
+        {
+          "label": "Spektralbereich",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Ungleichförmigkeitskorrektur",
+          "value": "Integrierter Shutter mit FFC"
+        },
+        {
+          "label": "Digitalzoom",
+          "value": "1× – 8× stufenlos"
+        },
+        {
+          "label": "Gehäuse",
+          "value": "Einzelgehäuse"
+        },
+        {
+          "label": "Größe",
+          "value": "21 × 21 × 20 mm (0.8 × 0.8 × 0.7 in)"
+        },
+        {
+          "label": "Steuerkanäle",
+          "value": "UART, USB, I2C, SDIO"
+        },
+        {
+          "label": "Videokanäle",
+          "value": "MIPI DSI, Parallel 24-bit, USB3.2, MIPI CSI"
+        },
+        {
+          "label": "Gewicht",
+          "value": "12.5 g"
+        },
+        {
+          "label": "Spannung",
+          "value": "3.3 VDC"
+        },
+        {
+          "label": "NETD",
+          "value": "< 20 mK"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "Wärmebildkern TruVision 640 PRO, Vorderansicht mit Sensorfenster",
+    "Wärmebildkern TruVision 640 PRO, Rückansicht mit Steckverbindern"
+  ],
+  "document_titles": [
+    "Benutzerhandbuch TruVision 640 PRO",
+    "Utility-Handbuch TruVision 640 PRO",
+    "TruVisionPRO Setup 1.1.2.2",
+    "Spezifikation TruVision 320"
+  ]
+}

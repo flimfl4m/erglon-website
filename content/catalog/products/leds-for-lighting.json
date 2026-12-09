@@ -1,0 +1,27 @@
+{
+  "slug": "leds-for-lighting",
+  "category": "components",
+  "sort": 20,
+  "status": "published",
+  "name": "LEDs for lighting",
+  "sku": null,
+  "summary": "",
+  "description_md": null,
+  "highlights": [],
+  "specs": [],
+  "tables": [],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/leds-for-lighting/1.png",
+      "alt": "COB LED module for lighting"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "automotive-components",
+    "ferroelectric-lcds",
+    "crystal-units-crystal-oscillators"
+  ]
+}

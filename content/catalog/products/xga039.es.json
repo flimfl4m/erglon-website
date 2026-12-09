@@ -1,0 +1,162 @@
+{
+  "name": "XGA039",
+  "summary": "Serie XGA039: 1024×768, 0.39″, píxeles de 7.8 µm; a todo color básico, a todo color de alto brillo o verde monocromo de alto brillo. Se utiliza en visión nocturna, imagen térmica, HMD, miras digitales, EVF y FPV.",
+  "description_md": "## Características del producto\n\n- Admite 24bit-RGB y 8/16/24bit-YCbCr\n- Bajo consumo, regulación del brillo por PWM y balance de blancos constante\n- Alto contraste, gamma integrada y curva ajustable\n- Función de ajuste digital del brillo y del contraste de la imagen\n- Sensor de temperatura integrado que permite leer la temperatura de la pantalla en tiempo real\n- Ajuste adaptativo del brillo e imagen nítida a temperaturas altas y bajas\n- Admite el volteo horizontal/vertical de la imagen y el ajuste libre de la posición de visualización\n- Compatible con imágenes de baja resolución, que pueden mostrarse en cualquier zona de la pantalla",
+  "highlights": [
+    "1024×768 · 0.39″",
+    "Tamaño de píxel de 7.8 µm",
+    "RGB hexagonal",
+    "Contraste 10000:1",
+    "25Hz – 75Hz",
+    "-20°C~+65°C"
+  ],
+  "tables": [
+    {
+      "title": "Características del producto",
+      "columns": [
+        "Serie de producto",
+        "GZ039PBC01",
+        "GZ039PBC06",
+        "GZ039PBG01",
+        "GZ039PBG03",
+        "GZ039PBC07"
+      ],
+      "rows": [
+        [
+          "Características",
+          "Color, baja tensión",
+          "Color, alto rendimiento",
+          "Verde monocromo, alto brillo",
+          "Verde monocromo, brillo ultraalto",
+          "A todo color, brillo ultraalto"
+        ],
+        [
+          "Resolución",
+          "1024×768",
+          "1024×768",
+          "1024×768",
+          "1024×768",
+          "1024×768"
+        ],
+        [
+          "Tamaño de píxel",
+          "7.8µm×7.8µm",
+          "7.8µm×7.8µm",
+          "7.8µm×7.8µm",
+          "7.8µm×7.8µm",
+          "7.8µm×7.8µm"
+        ],
+        [
+          "Tamaño de pantalla",
+          "0.39″ (8.14mm×6.15mm)",
+          "0.39″ (8.14mm×6.15mm)",
+          "0.39″ (8.14mm×6.15mm)",
+          "0.39″ (8.14mm×6.15mm)",
+          "0.39″ (8.14mm×6.15mm)"
+        ],
+        [
+          "Disposición de píxeles",
+          "RGB hexagonal",
+          "RGB hexagonal",
+          "RGB hexagonal",
+          "RGB hexagonal",
+          "RGB hexagonal"
+        ],
+        [
+          "Uniformidad de brillo",
+          "≥90%",
+          "≥90%",
+          "≥90%",
+          "≥90%",
+          "≥90%"
+        ],
+        [
+          "Contraste",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Escala de grises",
+          "256 niveles",
+          "256 niveles",
+          "256 niveles",
+          "256 niveles",
+          "256 niveles"
+        ],
+        [
+          "Frecuencia de refresco",
+          "25Hz – 75Hz",
+          "25Hz – 75Hz",
+          "25Hz – 75Hz",
+          "25Hz – 75Hz",
+          "25Hz – 75Hz"
+        ],
+        [
+          "Interfaz de vídeo",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656"
+        ],
+        [
+          "Brillo máximo",
+          "200nit",
+          "400nit",
+          "1000nit",
+          "8000nit",
+          "4000nit"
+        ],
+        [
+          "Brillo típico",
+          "150nit",
+          "200nit",
+          "500nit",
+          "4000nit",
+          "4000nit"
+        ],
+        [
+          "Consumo típico",
+          "150mW",
+          "120mW",
+          "90mW",
+          "130mW",
+          "270mW"
+        ],
+        [
+          "Tensión de alimentación (analógica)",
+          "+3.3V",
+          "+5V",
+          "+5V",
+          "+5V",
+          "+5V"
+        ],
+        [
+          "Tensión de alimentación (digital)",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V"
+        ],
+        [
+          "Temperatura de funcionamiento",
+          "-20°C~+65°C",
+          "-20°C~+65°C",
+          "-20°C~+65°C",
+          "-20°C~+65°C",
+          "-20°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Micropantalla OLED XGA039, vista en ángulo",
+    "Micropantalla OLED XGA039, vista trasera en ángulo con el conector flexible",
+    "Micropantalla OLED XGA039 que muestra una imagen, vista en ángulo",
+    "Micropantalla OLED XGA039, vista trasera"
+  ]
+}

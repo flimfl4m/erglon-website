@@ -1,0 +1,18 @@
+{
+  "name": "AR D33",
+  "summary": "SoC für Drohnen, Saugroboter, Spielzeugroboter, Tiefenkameras und weitere Robotikanwendungen: Quad-Core A53, 3.2 TOPs, XM6 DSP, binokulare Tiefenerfassung, 8MP@30fps ISP, H.264/265-Kodierung und -Dekodierung.",
+  "highlights": [
+    "Quad-Core-A53-CPU",
+    "3.2 TOPs",
+    "XM6 DSP",
+    "Binokulare Tiefenerfassung",
+    "ISP 8MP@30fps",
+    "H.264/265-Kodierung und -Dekodierung"
+  ],
+  "image_alts": [
+    "Chipgehäuse des System-on-Chip Artosyn ARD33"
+  ],
+  "document_titles": [
+    "Artosyn Wärmebild-Nachtsicht – Einführung"
+  ]
+}

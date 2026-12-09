@@ -1,0 +1,114 @@
+{
+  "name": "TruVision 640",
+  "summary": "Core termico Erglon TruVision 640: un nuovo livello di precisione, con prestazioni elevate in ogni applicazione.",
+  "description_md": "Il core termico Erglon TruVision 640 è un prodotto di fascia alta della categoria Componenti e OEM. Dispone di una matrice ad alta risoluzione da 640 × 480 pixel e di uno zoom digitale continuo 1× – 8×, che consente di ottenere immagini nitide e precise anche a distanza.\n\nLa correzione della non uniformità integrata garantisce sempre la massima nitidezza dell’immagine. La sovrimpressione dei simboli è completa a ogni fotogramma e mostra a colpo d’occhio tutte le informazioni necessarie. Le riprese possono essere archiviate su memoria esterna tramite SDIO e la registrazione di video e immagini fisse è semplice.\n\nIl core termico TruVision 640 offre inoltre opzioni di streaming versatili, tra cui lo streaming Wi-Fi tramite SDIO e lo streaming USB 3.0 a 30 FPS, per visualizzare facilmente le riprese in tempo reale. Il prodotto dispone di diverse interfacce: canali di controllo UART o USB, canali per periferiche I2C o SDIO e canali video CMOS, LVDS o USB.\n\nIl prodotto offre un ampio intervallo di temperatura di esercizio, da -40°C a +85°C, e un intervallo di temperatura di stoccaggio da -50°C a 105°C, che gli consentono di resistere a condizioni climatiche estreme.\n\nSono disponibili anche opzioni aggiuntive, tra cui ricarica della batteria, streaming video USB, streaming video Wi-Fi, contacolpi grafico, bussola grafica, comandi a schermo e reticoli guidati. L’insieme di queste funzioni fa del core termico Erglon TruVision 640 una scelta eccellente per le vostre esigenze di imaging termico.\n\n## Caratteristiche principali\n\n- **Compatto:** peso ridotto (solo 12.5 grammi) e dimensioni contenute (21 × 21 × 19 mm)\n- **8 stili di tavolozza di visualizzazione**\n- **Elevata portata di rilevamento:** rilevamento di una persona fino a 3900 m con obiettivo da 75 mm\n- **Modalità PiP (immagine nell’immagine) integrata**\n- **Risparmio energetico**\n- **Streaming Wi-Fi:** condivisione delle riprese in diretta streaming\n- **Avvio rapido:** meno di 3 secondi",
+  "highlights": [
+    "640 × 480",
+    "NETD < 25 mK",
+    "Fino a 60 Hz",
+    "Zoom digitale 1× – 8×",
+    "21 × 21 × 19 mm",
+    "12 g"
+  ],
+  "specs": [
+    {
+      "title": "Informazioni",
+      "rows": [
+        {
+          "label": "Dimensioni",
+          "value": "21 × 21 × 19 mm"
+        },
+        {
+          "label": "Peso",
+          "value": "12 g"
+        },
+        {
+          "label": "NETD",
+          "value": "< 25 mK"
+        },
+        {
+          "label": "Formato matrice",
+          "value": "640 × 480"
+        },
+        {
+          "label": "Gamma spettrale",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Zoom digitale",
+          "value": "1× – 8× continuo"
+        },
+        {
+          "label": "Frequenza fotogrammi",
+          "value": "Fino a 60 Hz"
+        },
+        {
+          "label": "Risoluzione video in uscita",
+          "value": "640 × 480"
+        },
+        {
+          "label": "Orientamento immagine",
+          "value": "Regolabile"
+        },
+        {
+          "label": "Correzione della non uniformità",
+          "value": "Otturatore integrato con FFC"
+        },
+        {
+          "label": "Sovrimpressione simboli",
+          "value": "Sovrimpressione completa a ogni fotogramma"
+        },
+        {
+          "label": "Memoria",
+          "value": "Memoria esterna tramite SDIO"
+        },
+        {
+          "label": "Registrazione",
+          "value": "Video e immagini fisse"
+        },
+        {
+          "label": "Streaming Wi-Fi",
+          "value": "Flusso video tramite SDIO"
+        },
+        {
+          "label": "Streaming USB",
+          "value": "Streaming USB 3.0 a 30 FPS"
+        },
+        {
+          "label": "Temperatura di stoccaggio",
+          "value": "Da -50°C a 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Interfacce",
+      "rows": [
+        {
+          "label": "Canali di controllo",
+          "value": "UART o USB"
+        },
+        {
+          "label": "Canali per periferiche",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Canali video",
+          "value": "CMOS, LVDS, USB"
+        },
+        {
+          "label": "Tensione di ingresso",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "Core termico TruVision 640, vista frontale con la finestra del sensore",
+    "Core TruVision piccolo accanto a un core TruVision 1280 e a una moneta da 1 euro, per confronto"
+  ],
+  "document_titles": [
+    "Manuale d’uso TruVision 640",
+    "Specifiche TruVision 320",
+    "Installazione TruVisionPRO 1.1.2.2"
+  ]
+}

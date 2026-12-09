@@ -1,0 +1,29 @@
+{
+  "eyebrow": "Inside the core",
+  "title": "Sense. Process. Understand.",
+  "lead": "Scroll to take a TruVision 640 PRO thermal core apart, layer by layer, from the lens to the interfaces.",
+  "caption": "Illustrative exploded view",
+  "listLabel": "Parts of the core, front to back",
+  "stillAlt": "Illustrative exploded view of a TruVision 640 PRO thermal core with its parts separated along the optical axis",
+  "assembledAlt": "TruVision 640 PRO thermal core, assembled",
+  "stages": [
+    { "key": "sense", "index": "01", "title": "Sense", "caption": "LWIR / SWIR / NIR / CMOS imaging", "text": "High-sensitivity LWIR detectors with a 12 µm pixel pitch and NETD below 20 mK, alongside SWIR, NIR and CMOS imaging." },
+    { "key": "process", "index": "02", "title": "Process", "caption": "ERG1045 Edge AI / imaging processor", "text": "Advanced ISP processing and onboard AI turn raw sensor data into enhanced, real-time video at 60 Hz, in a compact low-SWaP architecture." },
+    { "key": "understand", "index": "03", "title": "Understand", "caption": "Pixel Lock / NPU Lock / tracking / recognition / fusion", "text": "Pixel Lock keeps a precise, continuous lock on a target. NPU Lock adds onboard AI recognition and classification." }
+  ],
+  "parts": [
+    { "key": "optics", "title": "LWIR optics", "text": "Kits with 4.9 mm, 9 mm, 19 mm and 50 mm lenses" },
+    { "key": "shutter", "title": "Built-in shutter with FFC", "text": "Non-uniformity correction on board" },
+    { "key": "detector", "title": "LWIR detector", "text": "640 × 480, 12 µm pixel pitch, NETD < 20 mK, 8 µm – 14 µm" },
+    { "key": "isp", "title": "Thermal ISP and AI accelerator", "text": "Real-time image enhancement, sensor fusion, object detection and target recognition at the edge" },
+    { "key": "storage", "title": "64 GB onboard storage", "text": "Expandable via SDIO: up to 4–6 hours of continuous recording" },
+    { "key": "interfaces", "title": "Interfaces", "text": "USB and analog video, wide-range power input, Open SDK" },
+    { "key": "body", "title": "Rugged MIL-style design", "text": "Compact, low-power, waterproof and shockproof, 12.5 g" }
+  ],
+  "feed": {
+    "label": "Sensor feed",
+    "status": "Lock",
+    "caption": "Pixel Lock / NPU Lock / tracking / recognition / fusion"
+  },
+  "cta": "See the TruVision 640 PRO"
+}

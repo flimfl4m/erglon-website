@@ -1,0 +1,89 @@
+{
+  "fields": {
+    "name": "Full name",
+    "email": "Business email",
+    "emailPlain": "Email",
+    "phone": "Phone",
+    "company": "Organization / Company",
+    "country": "Country",
+    "topic": "How can we help you?",
+    "questionType": "Question type",
+    "message": "Project requirements / message",
+    "messagePlain": "Message",
+    "requirements": "Any specific requirements?",
+    "product": "Product",
+    "document": "Document",
+    "interests": "I'm interested in",
+    "note": "Note",
+    "consent": "I agree that ERGLON may use these details to answer my enquiry.",
+    "optional": "optional",
+    "required": "required",
+    "website": "Leave this field empty"
+  },
+  "placeholders": {
+    "name": "Your name",
+    "email": "name@company.com",
+    "phone": "+359 …",
+    "company": "Company name",
+    "message": "Platform, quantities, timeline…",
+    "select": "Please choose…"
+  },
+  "topics": {
+    "engineering-support": "Engineering Support",
+    "evaluation-unit": "Request an Evaluation Unit",
+    "product-info": "Product Information",
+    "datasheet": "Datasheet",
+    "oem-integration": "OEM Integration",
+    "customization": "Customization",
+    "software": "Software Development",
+    "other": "Other Inquiry"
+  },
+  "interests": {
+    "thermal-imaging": "Thermal Imaging Solutions",
+    "connected-devices": "Connected Device Engineering",
+    "thermal-management": "Thermal Management Technology",
+    "custom-engineering": "Custom Engineering Solutions"
+  },
+  "submit": {
+    "inquiry": "Send Inquiry",
+    "support": "Send request",
+    "contact": "Send message",
+    "quote": "Request a Quote",
+    "docs": "Request documentation",
+    "ceo": "Send"
+  },
+  "titles": {
+    "support": "Request Engineering Support",
+    "supportLead": "Tell us briefly what you're working on. An engineer will reply by email."
+  },
+  "sending": "Sending…",
+  "privacy": "We use these details only to answer your enquiry. See our {link}.",
+  "privacyLink": "Privacy Policy",
+  "success": {
+    "title": "Thank you, {name}.",
+    "text": "Your message has reached our team. We'll reply to {email} as soon as we can.",
+    "again": "Send another message"
+  },
+  "failure": "Sorry, your message couldn't be sent. Nothing you typed has been lost. Please try again, or call +359 (898) 612-354 or email info@erglon.com.",
+  "errorSummary": "Please check the highlighted fields.",
+  "errors": {
+    "required": "This field is required.",
+    "invalid_email": "Enter a valid email address, like name@company.com.",
+    "too_short": "This is a little short. Please add a few more details.",
+    "too_long": "This is too long.",
+    "invalid_option": "Please choose one of the options.",
+    "invalid_phone": "Enter a valid phone number.",
+    "too_fast": "That was quick! Please wait a moment and send again.",
+    "rate_limited": "Too many messages from this connection. Please try again later, or email info@erglon.com.",
+    "not_found": "This product is no longer available.",
+    "consent": "Please tick the box so we can answer you."
+  },
+  "questionTypes": {
+    "engineering": "Engineering",
+    "automotive": "Automotive",
+    "odm-oem": "ODM and OEM products",
+    "technology": "Technology advancement",
+    "products": "Products",
+    "other": "Other"
+  }
+}

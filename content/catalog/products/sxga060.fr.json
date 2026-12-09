@@ -1,0 +1,145 @@
+{
+  "name": "SXGA060",
+  "summary": "Série SXGA060 : 1280×1024, 0.6″, pixels de 9.3 µm ; couleur normale, couleur haute luminosité ou vert monochrome haute luminosité. Des écrans hautes performances pour l’observation haut de gamme, les viseurs numériques et plus encore.",
+  "description_md": "## Fonctionnalités\n\n- Prise en charge des formats 24bit-RGB et 8/16/24bit-YCbCr\n- Mode ultra-basse consommation pour les conceptions à très faible consommation\n- Réglage numérique de la luminosité et du contraste de l’image\n- Capteur de température intégré, lecture de la température de l’écran en temps réel\n- Luminosité adaptative, affichage net à haute comme à basse température\n- Compatible avec les images basse résolution, affichables n’importe où sur l’écran",
+  "highlights": [
+    "1280×1024 · 0.6″",
+    "Pixels de 9.3 µm",
+    "RGB en bandes",
+    "Contraste 10000:1",
+    "25Hz~75Hz",
+    "-45°C~+65°C"
+  ],
+  "tables": [
+    {
+      "title": "Caractéristiques du produit",
+      "columns": [
+        "Série",
+        "OLP060SXCO1",
+        "OLP060SXCO1",
+        "OLP060SXGO1",
+        "OLP060SXGO2"
+      ],
+      "rows": [
+        [
+          "Version",
+          "Couleur basse consommation",
+          "Couleur haute performance",
+          "Vert monochrome très haute luminosité",
+          "Couleur très haute luminosité"
+        ],
+        [
+          "Résolution",
+          "1280×1024",
+          "1280×1024",
+          "1280×1024",
+          "1280×1024"
+        ],
+        [
+          "Taille de pixel",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm"
+        ],
+        [
+          "Taille de l’écran",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)"
+        ],
+        [
+          "Disposition des pixels",
+          "RGB en bandes",
+          "RGB en bandes",
+          "RGB en bandes",
+          "RGB en bandes"
+        ],
+        [
+          "Uniformité de luminance",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Contraste",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Niveaux de gris",
+          "256 niveaux",
+          "256 niveaux",
+          "256 niveaux",
+          "256 niveaux"
+        ],
+        [
+          "Fréquence de rafraîchissement",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz"
+        ],
+        [
+          "Interface vidéo",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656"
+        ],
+        [
+          "Luminance maximale",
+          "300nit",
+          "300nit",
+          "12000nit",
+          "4000nit"
+        ],
+        [
+          "Luminance typique",
+          "100nit",
+          "150nit",
+          "12000nit",
+          "4000nit"
+        ],
+        [
+          "Consommation typique",
+          "70mW@25Hz",
+          "120mW",
+          "280mW",
+          "390mW"
+        ],
+        [
+          "Tension d’alimentation (VDN)",
+          "+5V",
+          "+5V",
+          "+5V",
+          "+5V"
+        ],
+        [
+          "Tension d’alimentation (VDD)",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V"
+        ],
+        [
+          "Température de fonctionnement",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Micro-écran OLED SXGA060, vue de face",
+    "Micro-écran OLED SXGA060 affichant une image, vue en biais",
+    "Micro-écran OLED SXGA060, vue en biais",
+    "Micro-écran OLED SXGA060, vue arrière en biais de la carte de pilotage et de son connecteur"
+  ]
+}

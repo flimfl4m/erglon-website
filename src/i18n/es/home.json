@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "eyebrow": "ERGLON",
+    "title": "Imagen inteligente en el borde",
+    "line": "Visión térmica • Imagen multiespectral • IA en el borde • Seguimiento de blancos",
+    "sub": "Componentes de imagen de fabricación UE/NATO para UAV, C-UAS, defensa y sistemas autónomos",
+    "badges1": ["Fabricación UE/NATO", "Conforme a la NDAA", "SDK abierto"],
+    "badges2": ["Núcleos LWIR", "NIR/SWIR", "Procesadores de IA en el borde", "Módulos OEM"],
+    "ctaImaging": "Explorar sensores",
+    "ctaErg": "Explorar ERG1045",
+    "scrollHint": "Desplácese para ver el interior del núcleo"
+  },
+  "strip": {
+    "label": "Especificaciones clave",
+    "items": ["12 µm", "<20 mK NETD", "60 Hz", "IA a bordo", "SDK abierto", "Conforme a la NDAA", "Fabricación en la UE", "Producción rápida"]
+  },
+  "builtFor": {
+    "eyebrow": "Diseñado para",
+    "title": "Sistemas de imagen para misiones críticas",
+    "feed": "Canal",
+    "items": {
+      "uav": "UAV",
+      "cuas": "C-UAS",
+      "defense": "Defensa",
+      "robotics": "Robótica",
+      "oem": "Imagen OEM"
+    }
+  },
+  "featured": {
+    "eyebrow": "Tecnología destacada",
+    "title": "Imagen, procesamiento e IA en el borde",
+    "cards": {
+      "p640": {
+        "name": "TruVision 640 PRO",
+        "lead": "Núcleo de cámara térmica LWIR de alto rendimiento",
+        "points": ["640 × 480", "Paso de píxel de 12 µm", "<20 mK NETD", "Salida en tiempo real a 60 Hz", "IA integrada", "Conforme a la NDAA"],
+        "alt": "Núcleo térmico TruVision 640 PRO"
+      },
+      "p1280": {
+        "name": "TruVision 1280 PRO MAX",
+        "lead": "Núcleo térmico LWIR de alta resolución con IA integrada para aplicaciones de imagen exigentes.",
+        "points": ["Resolución de 1280 × 1024", "Paso de píxel de 12 µm", "<20 mK NETD", "Frecuencia de imagen de 60 Hz", "IA integrada", "Conforme a la NDAA"],
+        "alt": "Núcleo térmico TruVision 1280 PRO MAX"
+      },
+      "erg": {
+        "name": "ERG1045",
+        "lead": "Procesador de imagen con IA en el borde para visión de alto rendimiento, analítica y sistemas inteligentes.",
+        "points": ["Procesamiento de IA en el borde", "NPU de 4 TOPS", "IA a bordo", "Procesamiento de imagen en tiempo real", "SDK abierto", "Arquitectura de bajo SWaP"],
+        "alt": "Chip procesador de imagen con IA en el borde ERG1045"
+      },
+      "pixel": {
+        "name": "Pixel Lock",
+        "lead": "Seguimiento de blancos en tiempo real para una fijación precisa y continua del blanco.",
+        "points": ["Seguimiento de blancos en tiempo real", "Fijación del blanco", "Seguimiento a nivel de píxel", "Seguimiento continuo", "Procesamiento de baja latencia", "Seguimiento de precisión"],
+        "alt": "Imagen térmica de una aeronave dentro de un recuadro de fijación del blanco"
+      },
+      "npu": {
+        "name": "NPU Lock",
+        "lead": "Reconocimiento por IA a bordo y comprensión inteligente del blanco gracias al procesamiento en la NPU.",
+        "points": ["Reconocimiento por IA a bordo", "Reconocimiento de blancos", "Clasificación por IA", "Seguimiento semántico", "Procesamiento en la NPU", "IA en tiempo real"],
+        "alt": "Imagen térmica aérea de un vehículo reconocido y etiquetado por la IA a bordo"
+      }
+    }
+  },
+  "software": {
+    "eyebrow": "Integración de software",
+    "title": "Software diseñado en torno a su sistema de imagen",
+    "body": "Desarrollamos soluciones de software a medida para cámaras térmicas y módulos de imagen, con detección basada en IA, procesamiento de vídeo e interfaces personalizadas para aplicaciones exigentes.",
+    "cta": "Hablemos de su proyecto de software",
+    "items": [
+      { "title": "Control de cámara", "text": "Configuración y control" },
+      { "title": "Procesamiento de imagen", "text": "Mejora en tiempo real" },
+      { "title": "Integración de IA", "text": "Detección y seguimiento" },
+      { "title": "Transmisión de vídeo", "text": "Vídeo en tiempo real" },
+      { "title": "Interfaces a medida", "text": "Interfaz específica de cada aplicación" }
+    ]
+  },
+  "why": {
+    "eyebrow": "Por qué ERGLON",
+    "title": "Cadena de suministro europea. Escalado rápido.",
+    "body": "Componentes europeos de imagen inteligente diseñados para una integración rápida, una producción escalable y aplicaciones OEM.",
+    "items": ["Suministro UE/NATO", "Conforme a la NDAA", "SDK abierto", "Bajo SWaP-C", "Producción rápida", "Plazos de entrega cortos", "Personalización OEM"]
+  },
+  "build": {
+    "eyebrow": "Desarrolle con ERGLON",
+    "title": "Desarrollemos su solución de imagen",
+    "body": "Háblenos de sus requisitos de imagen, de sus necesidades de integración OEM o de su proyecto de software a medida. Nuestro equipo le ayudará a identificar la solución adecuada."
+  }
+}

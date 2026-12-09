@@ -1,0 +1,224 @@
+{
+ "operator-wide": {
+  "w": 1920,
+  "h": 640,
+  "widths": [
+   800,
+   1280,
+   1800
+  ],
+  "source": "A2574",
+  "from": "recovered"
+ },
+ "stage-sense": {
+  "w": 500,
+  "h": 273,
+  "widths": [
+   500
+  ],
+  "source": "A2575",
+  "from": "pack"
+ },
+ "stage-process": {
+  "w": 500,
+  "h": 278,
+  "widths": [
+   500
+  ],
+  "source": "A2576",
+  "from": "pack"
+ },
+ "stage-understand": {
+  "w": 500,
+  "h": 273,
+  "widths": [
+   500
+  ],
+  "source": "A2577",
+  "from": "pack"
+ },
+ "market-uav": {
+  "w": 200,
+  "h": 133,
+  "widths": [
+   200
+  ],
+  "source": "A2578",
+  "from": "pack"
+ },
+ "market-cuas": {
+  "w": 200,
+  "h": 133,
+  "widths": [
+   200
+  ],
+  "source": "A2579",
+  "from": "pack"
+ },
+ "market-defense": {
+  "w": 200,
+  "h": 133,
+  "widths": [
+   200
+  ],
+  "source": "A2580",
+  "from": "pack"
+ },
+ "market-robotics": {
+  "w": 200,
+  "h": 133,
+  "widths": [
+   200
+  ],
+  "source": "A2581",
+  "from": "pack"
+ },
+ "market-oem": {
+  "w": 200,
+  "h": 133,
+  "widths": [
+   200
+  ],
+  "source": "A2582",
+  "from": "pack"
+ },
+ "pixel-lock": {
+  "w": 800,
+  "h": 800,
+  "widths": [
+   400,
+   800
+  ],
+  "source": "A2583",
+  "from": "pack"
+ },
+ "npu-lock": {
+  "w": 800,
+  "h": 800,
+  "widths": [
+   400,
+   800
+  ],
+  "source": "A2584",
+  "from": "pack"
+ },
+ "p640-front": {
+  "w": 800,
+  "h": 800,
+  "widths": [
+   400,
+   800
+  ],
+  "source": "A2546",
+  "from": "pack"
+ },
+ "p640-rear": {
+  "w": 800,
+  "h": 800,
+  "widths": [
+   400,
+   800
+  ],
+  "source": "A2547",
+  "from": "pack"
+ },
+ "p1280": {
+  "w": 800,
+  "h": 800,
+  "widths": [
+   400,
+   800
+  ],
+  "source": "A2540",
+  "from": "pack"
+ },
+ "erg1045": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   400,
+   800
+  ],
+  "source": "A2537",
+  "from": "pack"
+ },
+ "about-products": {
+  "w": 1200,
+  "h": 630,
+  "widths": [
+   600,
+   1200
+  ],
+  "source": "A2585",
+  "from": "pack"
+ },
+ "about-engineering": {
+  "w": 1000,
+  "h": 821,
+  "widths": [
+   500,
+   1000
+  ],
+  "source": "A2586",
+  "from": "pack"
+ },
+ "ceo-portrait": {
+  "w": 1024,
+  "h": 683,
+  "widths": [
+   480,
+   960
+  ],
+  "source": "recovered/ceo/images/dr-stantchev-bs.jpg",
+  "from": "recovered"
+ },
+ "partner-irarm": {
+  "w": 250,
+  "h": 150,
+  "widths": [
+   250
+  ],
+  "source": "recovered/ceo/images/irarm-250-150-banner-1.webp",
+  "from": "recovered"
+ },
+ "partner-xtaz": {
+  "w": 250,
+  "h": 150,
+  "widths": [
+   250
+  ],
+  "source": "recovered/ceo/images/xtaz-250-150-1.webp",
+  "from": "recovered"
+ },
+ "partner-comerg": {
+  "w": 250,
+  "h": 150,
+  "widths": [
+   250
+  ],
+  "source": "recovered/ceo/images/comerg-banner-logo-250-150-1.webp",
+  "from": "recovered"
+ },
+ "core-assembled": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1120
+  ],
+  "source": "npm run render:core",
+  "from": "render"
+ },
+ "core-exploded": {
+  "w": 1600,
+  "h": 1000,
+  "widths": [
+   800,
+   1200,
+   1600
+  ],
+  "source": "npm run render:core",
+  "from": "render"
+ }
+}

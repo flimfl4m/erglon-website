@@ -1,0 +1,3 @@
+# database/migrations.lock freezes each migration by the sha1 of its bytes: git must never convert their line ends.
+database/migrations/*.sql -text
+database/migrations.lock -text

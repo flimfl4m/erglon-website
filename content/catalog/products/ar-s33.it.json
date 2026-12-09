@@ -1,0 +1,19 @@
+{
+  "name": "AR S33",
+  "summary": "SoC per imaging termico e visione in scarsa luminosità: quad-core A53, 3.2 TOPs, unità di elaborazione delle immagini termiche, ISP 4K per scarsa luminosità. Supporta progetti termici e per scarsa luminosità, sia bispettrali sia monospettrali.",
+  "description_md": "## Caratteristiche del prodotto\n\n- **CPU:** Quad-core A53\n- **ISP per imaging termico:** supporto della risoluzione 256\n- **ISP per visione in scarsa luminosità:** 4K@30 (Gen2)\n- **DSP:** CEVA XM6\n- **Unità di elaborazione neurale:** 3.2 Tops NPU (Gen2)\n- **Interfacce:** 4× ingresso MIPI + 1× uscita MIPI",
+  "highlights": [
+    "CPU quad-core A53",
+    "NPU da 3.2 TOPs",
+    "DSP CEVA XM6",
+    "ISP 4K@30 per scarsa luminosità",
+    "Imaging termico bispettrale e monospettrale",
+    "4× MIPI in ingresso + 1× MIPI in uscita"
+  ],
+  "image_alts": [
+    "Package del system-on-chip Artosyn ARS33"
+  ],
+  "document_titles": [
+    "Artosyn: introduzione alla visione notturna termica"
+  ]
+}

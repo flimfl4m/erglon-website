@@ -1,0 +1,111 @@
+{
+  "slug": "fhd120",
+  "category": "microdisplays",
+  "sort": 70,
+  "status": "published",
+  "name": "FHD120",
+  "sku": "FHD120",
+  "summary": "High brightness, a wide color gamut and high resolution: a next-generation solution developed by GZOT for the AR/VR market, ideal for head-mounted devices and other near-eye displays.",
+  "description_md": "## Product Features\n\n- High brightness, high contrast, high color gamut\n- Dual LVDS interface, compatible with VESA/JEIDA standard video format\n- Support I2C universal serial protocol, online configuration image movement, mirror display, brightness/contrast adjustment\n- Built-in temperature sensor, which can perform automatic temperature-brightness-Gamma calibration to maintain the consistency of full temperature display\n- Built-in PWM mode dimming function, which can ensure the color temperature and Gamma consistency under the full brightness range",
+  "highlights": [
+    "Green: 3840×2160",
+    "Color: 1920×1080",
+    "1.2″ diagonal",
+    "Dual LVDS",
+    "60Hz",
+    "1.8V, 3.3V, 5V"
+  ],
+  "specs": [],
+  "tables": [
+    {
+      "title": "Product characteristics",
+      "columns": [
+        "Type",
+        "Green",
+        "Color"
+      ],
+      "rows": [
+        [
+          "Resolution",
+          "3840×2160",
+          "1920×1080"
+        ],
+        [
+          "Reserved pixels",
+          "3880×2200",
+          "1940×1100"
+        ],
+        [
+          "Subpixel size",
+          "6.9µm×6.9µm",
+          "13.8µm×13.8µm"
+        ],
+        [
+          "Pixel arrangement",
+          "RGB square",
+          "RGBW"
+        ],
+        [
+          "Display area",
+          "26.77mm×15.18mm (diagonal 1.2″)",
+          "26.77mm×15.18mm (diagonal 1.2″)"
+        ],
+        [
+          "Structure size",
+          "31.6mm×25.8mm×4.3mm",
+          "31.6mm×25.8mm×4.3mm"
+        ],
+        [
+          "Typical Refresh Rate",
+          "60Hz",
+          "60Hz"
+        ],
+        [
+          "Maximum brightness",
+          "16000 cd/m²",
+          "5000 cd/m²"
+        ],
+        [
+          "Voltage",
+          "1.8V, 3.3V, 5V",
+          "1.8V, 3.3V, 5V"
+        ]
+      ]
+    }
+  ],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/fhd120/1f5b18bf50841df6f6a7027a7346d420.png",
+      "alt": "FHD120 OLED microdisplay showing a color image, angled view"
+    },
+    {
+      "src": "recovered/products/images/fhd120/71935d80aaf1e2fc2e72380cc5ebdfba.png",
+      "alt": "FHD120 OLED microdisplay, rear view of the board with two connectors"
+    },
+    {
+      "src": "recovered/products/images/fhd120/42bf721536696dcef1197deef1e893f4.png",
+      "alt": "FHD120 OLED microdisplay showing a color image, front view"
+    },
+    {
+      "src": "recovered/products/images/fhd120/cf1923e1d244fc8ebb9827e08bba5fae.png",
+      "alt": "FHD120 OLED microdisplay showing a green image, angled view"
+    },
+    {
+      "src": "recovered/products/images/fhd120/84b5d5aa6ffe9a3f2b711b1130dfd86f.png",
+      "alt": "FHD120 OLED microdisplay showing a green image, front view"
+    },
+    {
+      "src": "recovered/products/images/fhd120/62afc6d393279e0a06d6c80305cb655d.png",
+      "alt": "FHD120 OLED microdisplay, angled rear view of the board"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "hd036",
+    "quad-vga-flcd-module",
+    "svga060",
+    "sxga060"
+  ]
+}

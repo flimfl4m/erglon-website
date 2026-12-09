@@ -1,0 +1,110 @@
+{
+  "name": "TruVision 640-19 Kit",
+  "summary": "Découvrez une nouvelle dimension de la précision avec le TruVision 640-19 Kit d’Erglon. Polyvalence et performances, désormais entre vos mains.",
+  "description_md": "Voici le TruVision 640-19 Kit d’Erglon, une solution d’imagerie thermique polyvalente et puissante qui redéfinit la précision et la performance. Compact mais robuste, ce cœur thermique est conçu pour exceller dans un large éventail d’applications d’imagerie, avec une adaptabilité et un niveau d’innovation sans équivalent.\n\nAvec seulement 21 × 21 × 43 mm et 47 grammes, le TruVision 640-19 Kit allie conception compacte et construction légère, pour une intégration aisée et une portabilité accrue au service des professionnels en déplacement.\n\nAvec un format de matrice de 640 × 480 pixels et un pas de pixel de 12 µm, ce cœur thermique offre une netteté et une précision d’image exceptionnelles. La bande spectrale LWIR (8 µm – 14 µm) garantit des performances d’imagerie thermique fiables sur une large plage de températures.\n\nÉquipé d’un objectif de 19mm, ce kit offre un champ de vision (FoV) resserré de 23.16° (H) × 17.37° (V), qui permet de cibler précisément des détails thermiques particuliers. L’orientation réglable de l’image et un zoom numérique de 1× à 8× offrent de la souplesse pour saisir les données thermiques critiques.\n\nParmi ses points forts figure l’obturateur intégré avec FFC (Flat Field Correction) et correction de non-uniformité, qui garantit des images toujours nettes et précises, quelles que soient les conditions environnementales. De plus, chaque image comporte une incrustation complète, qui fournit les informations essentielles pour une meilleure conscience de la situation.\n\nPour la commande et la connectivité, le TruVision 640-19 Kit offre plusieurs canaux : UART et USB pour la commande, I2C et SDIO pour les périphériques, analogique ou CMOS pour la sortie vidéo. Qu’il s’agisse d’une intégration dans un système existant ou d’un fonctionnement autonome, ce kit offre adaptabilité et commodité.\n\nAvec une tension d’entrée de 3.3 VDC et une fréquence d’images rapide pouvant atteindre 60 Hz, ce cœur thermique offre la puissance et la rapidité nécessaires aux tâches d’imagerie thermique exigeantes. Ses performances fiables dans une plage de température de -40°C à +85°C et sa plage de stockage de -50°C à 105°C le rendent adapté aux conditions environnementales extrêmes.\n\nFaites progresser vos capacités d’imagerie thermique avec le TruVision 640-19 Kit d’Erglon. Précision, polyvalence et innovation se conjuguent dans ce cœur thermique d’exception, le choix idéal pour les professionnels qui recherchent une technologie d’imagerie thermique de tout premier plan.",
+  "highlights": [
+    "640 × 480 · 12 µm",
+    "Objectif 19 mm · FoV 23.16° × 17.37°",
+    "Zoom numérique 1× – 8×",
+    "Jusqu’à 60 Hz",
+    "21 × 21 × 43 mm",
+    "47 g"
+  ],
+  "specs": [
+    {
+      "title": "Caractéristiques générales",
+      "rows": [
+        {
+          "label": "Pas de pixel",
+          "value": "12 µm"
+        },
+        {
+          "label": "Encombrement",
+          "value": "21 × 21 × 43 mm"
+        },
+        {
+          "label": "Poids",
+          "value": "47 gr."
+        },
+        {
+          "label": "Objectif",
+          "value": "19mm"
+        },
+        {
+          "label": "Champ de vision [H × V]",
+          "value": "23.16° (H) × 17.37° (V)"
+        },
+        {
+          "label": "Format de matrice",
+          "value": "640 × 480"
+        },
+        {
+          "label": "Bande spectrale",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Zoom numérique",
+          "value": "1× – 8×"
+        },
+        {
+          "label": "Fréquence d’images",
+          "value": "Jusqu’à 60 Hz"
+        },
+        {
+          "label": "Résolution vidéo de sortie",
+          "value": "NTSC/PAL"
+        },
+        {
+          "label": "Orientation de l’image",
+          "value": "Réglable"
+        },
+        {
+          "label": "Correction de non-uniformité",
+          "value": "Obturateur intégré avec FFC"
+        },
+        {
+          "label": "Incrustation de symboles",
+          "value": "Incrustation complète à chaque image"
+        },
+        {
+          "label": "Plage de temp. de fonctionnement",
+          "value": "-40°C à +85°C"
+        },
+        {
+          "label": "Plage de temp. de stockage",
+          "value": "-50°C à 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Interfaces électriques",
+      "rows": [
+        {
+          "label": "Canaux de commande",
+          "value": "UART ou USB"
+        },
+        {
+          "label": "Canaux périphériques",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Canaux vidéo",
+          "value": "Analogique ou CMOS"
+        },
+        {
+          "label": "Tension d’entrée",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "TruVision 640-19 Kit, cœur thermique avec objectif de 19 mm, vue de côté",
+    "TruVision 640-19 Kit, vue de face de l’objectif de 19 mm",
+    "TruVision 640-19 Kit, cœur thermique avec objectif de 19 mm, vue de dessus"
+  ],
+  "document_titles": [
+    "Spécifications TruVision 320",
+    "Programme d’installation TruVisionPRO 1.1.2.2"
+  ]
+}

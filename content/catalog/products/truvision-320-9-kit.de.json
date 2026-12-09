@@ -1,0 +1,110 @@
+{
+  "name": "TruVision 320-9 Kit",
+  "summary": "Mehr Leistung für Ihre Wärmebildanwendung mit dem Erglon TruVision 320-9 Kit: Präzision und Mobilität in einem.",
+  "description_md": "Das Erglon TruVision 320-9 Kit ist ein kompaktes, leistungsstarkes Wärmebildsystem, das auf kleinstem Raum außergewöhnliche Leistung bietet. Mit modernster Technik und umfangreicher Ausstattung ist dieser Wärmebildkern für höchste Anforderungen an die Bildgebung ausgelegt.\n\nMit Abmessungen von nur 21 × 21 × 29 mm und einem Gewicht von lediglich 23 Gramm ist dieser Wärmebildkern bemerkenswert kompakt und leicht – ideal für Anwendungen, bei denen Größe und Gewicht entscheidend sind.\n\nMit einem hochauflösenden Matrixformat von 320 × 240 Pixeln und einem Pixelabstand von 12 µm bietet das TruVision 320-9 Kit eine hervorragende Bildschärfe und Detailtreue. Der LWIR-Spektralbereich (8 µm – 14 µm) gewährleistet eine genaue Wärmebildgebung über ein breites Temperaturspektrum.\n\nMit einem Objektiv mit 9mm Brennweite bietet dieser Wärmebildkern ein weites Sichtfeld (FoV) von 24.45° (H) × 18.34° (V), sodass Sie mehr im Bild erfassen. Die einstellbare Bildausrichtung und der Digitalzoom von 1× bis 4× erweitern Ihre Möglichkeiten und erlauben eine präzise Fokussierung auf die entscheidenden Details.\n\nEin herausragendes Merkmal dieses Kits ist der integrierte Shutter mit FFC (Flat-Field-Korrektur) und Ungleichförmigkeitskorrektur, der unter allen Bedingungen durchgehend klare und genaue Bilder sicherstellt. Zudem liefert die vollständige Einblendung in jedem Bild alle wesentlichen Informationen auf einen Blick und verbessert so Ihr Lagebewusstsein.\n\nFür eine nahtlose Steuerung und Anbindung bietet das TruVision 320-9 Kit mehrere Kanäle: UART und USB zur Steuerung, I2C und SDIO für Peripheriegeräte sowie Analog oder CMOS für den Videoausgang. Ob Integration in ein bestehendes System oder Einsatz als eigenständiges Gerät – dieses Kit bietet Flexibilität und Komfort.\n\nMit zuverlässigem Betrieb im Temperaturbereich von -40°C bis +85°C und einer Lagerfähigkeit von -50°C bis 105°C hält dieser Wärmebildkern extremen Umgebungsbedingungen stand und eignet sich für ein breites Anwendungsspektrum.\n\nMit einer Eingangsspannung von 3.3 VDC und einer Bildfrequenz von bis zu 60 Hz bietet das TruVision 320-9 Kit die Leistung und Geschwindigkeit, die Sie für Ihre Wärmebildaufgaben benötigen. Ob Überwachung, Sicherheit oder Forschung – dieses Kit ist ein zuverlässiger Partner für klare und präzise Wärmebilder.\n\nErweitern Sie Ihre Bildgebungsfähigkeiten mit dem Erglon TruVision 320-9 Kit – Leistung trifft Mobilität.",
+  "highlights": [
+    "320 × 240 · 12 µm",
+    "Objektiv 9 mm · Sichtfeld 24.45° × 18.34°",
+    "Digitalzoom 1× – 4×",
+    "Bis zu 60 Hz",
+    "21 × 21 × 29 mm",
+    "23 g"
+  ],
+  "specs": [
+    {
+      "title": "Eckdaten",
+      "rows": [
+        {
+          "label": "Pixelabstand",
+          "value": "12 µm"
+        },
+        {
+          "label": "Abmessungen",
+          "value": "21 × 21 × 29 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "23 gr."
+        },
+        {
+          "label": "Objektiv",
+          "value": "9mm"
+        },
+        {
+          "label": "Sichtfeld [H × V]",
+          "value": "24.45° (H) × 18.34° (V)"
+        },
+        {
+          "label": "Matrixformat",
+          "value": "320 × 240"
+        },
+        {
+          "label": "Spektralbereich",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Digitalzoom",
+          "value": "1× – 4×"
+        },
+        {
+          "label": "Bildfrequenz",
+          "value": "Bis zu 60 Hz"
+        },
+        {
+          "label": "Auflösung Videoausgang",
+          "value": "NTSC/PAL"
+        },
+        {
+          "label": "Bildausrichtung",
+          "value": "Einstellbar"
+        },
+        {
+          "label": "Ungleichförmigkeitskorrektur",
+          "value": "Integrierter Shutter mit FFC"
+        },
+        {
+          "label": "Symboleinblendung",
+          "value": "Vollständige Einblendung in jedem Bild"
+        },
+        {
+          "label": "Betriebstemperatur",
+          "value": "-40°C bis +85°C"
+        },
+        {
+          "label": "Lagertemperatur",
+          "value": "-50°C bis 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Schnittstellen",
+      "rows": [
+        {
+          "label": "Steuerkanäle",
+          "value": "UART oder USB"
+        },
+        {
+          "label": "Peripheriekanäle",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Videokanäle",
+          "value": "Analog oder CMOS"
+        },
+        {
+          "label": "Eingangsspannung",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "TruVision 320-9 Kit, Wärmebildkern mit Objektiv 9 mm, Seitenansicht",
+    "TruVision 320-9 Kit, Vorderansicht des Objektivs 9 mm",
+    "TruVision 320-9 Kit, Wärmebildkern mit Objektiv 9 mm, Draufsicht"
+  ],
+  "document_titles": [
+    "Spezifikation TruVision 320",
+    "TruVisionPRO Setup 1.1.2.2"
+  ]
+}

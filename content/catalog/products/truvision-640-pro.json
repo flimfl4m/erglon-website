@@ -1,0 +1,187 @@
+{
+  "slug": "truvision-640-pro",
+  "category": "thermal-cores",
+  "sort": 10,
+  "status": "published",
+  "name": "TruVision 640 PRO",
+  "sku": null,
+  "summary": "TruVision 640 PRO Thermal Core — VGA @ 60Hz, 640 × 480, 12 µm, NETD < 20 mK, built-in AI, 64 GB storage, 12.5 g, waterproof and shockproof. 3-year warranty.",
+  "description_md": "The TruVision 640 PRO Thermal Camera Core combines advanced thermal imaging, integrated AI processing, and a rugged MIL-style design in a compact, low-power package for battery-powered and embedded applications. Built around a 640 × 480, 12 µm, NETD < 20 mK, NDAA-compliant thermal sensor, it delivers exceptional image quality, high thermal sensitivity, and reliable target detection in all operating conditions.\n\nAn integrated AI accelerator and advanced Thermal ISP provide real-time image enhancement, sensor fusion, object detection, target recognition, and intelligent video analytics at the edge. The Open SDK enables rapid software customization and integration of mission-specific algorithms and features.\n\nDesigned for UAVs, weapon sights, handheld systems, robotic platforms, and intelligent surveillance, the TruVision 640 PRO includes 64 GB of onboard storage (expandable via SDIO) for up to 4–6 hours of continuous recording. Built-in streaming, recording, configurable color palettes, advanced OSD, wide-range power input, and USB and analog video interfaces simplify integration into diverse platforms.",
+  "highlights": [
+    "640 × 480 · 12 µm",
+    "NETD < 20 mK",
+    "60 Hz",
+    "64 GB onboard storage",
+    "12.5 g",
+    "3-year warranty"
+  ],
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        {
+          "label": "Detector",
+          "value": "12 µm thermal detector"
+        },
+        {
+          "label": "Frame Rate",
+          "value": "60 Hz"
+        },
+        {
+          "label": "Start-up Time",
+          "value": "Below 3 s"
+        },
+        {
+          "label": "Digital Zoom",
+          "value": "1×, 2×, 4×, 8×"
+        },
+        {
+          "label": "Color Palettes",
+          "value": "8 adjustable"
+        },
+        {
+          "label": "Overlay",
+          "value": "Full on-board overlay"
+        },
+        {
+          "label": "Spectral Range",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Picture-in-Picture",
+          "value": "Supported"
+        },
+        {
+          "label": "Digital HD Stream",
+          "value": "60 fps"
+        },
+        {
+          "label": "Image Fusion",
+          "value": "3-Way Image Fusion"
+        },
+        {
+          "label": "Standby Mode",
+          "value": "Supported"
+        },
+        {
+          "label": "Video Output",
+          "value": "Analog or USB (plugin module)"
+        },
+        {
+          "label": "Onboard Recording",
+          "value": "Video recording and image capture"
+        },
+        {
+          "label": "External Power Supply",
+          "value": "Compatible"
+        },
+        {
+          "label": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "label": "Shockproof",
+          "value": "Yes"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years"
+        }
+      ]
+    },
+    {
+      "title": "Technical Specifications",
+      "rows": [
+        {
+          "label": "Detector Type / Spectral",
+          "value": "640 × 480 12 µm — VGA @ 60Hz"
+        },
+        {
+          "label": "Range",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Non-Uniformity Correction",
+          "value": "Built-in shutter with FFC"
+        },
+        {
+          "label": "Digital Zoom",
+          "value": "1× – 8× continuous"
+        },
+        {
+          "label": "Package",
+          "value": "Single Package"
+        },
+        {
+          "label": "Size",
+          "value": "21 × 21 × 20 mm (0.8 × 0.8 × 0.7 in)"
+        },
+        {
+          "label": "Control Channels",
+          "value": "UART, USB, I2C, SDIO"
+        },
+        {
+          "label": "Video Channels",
+          "value": "MIPI DSI, Parallel 24-bit, USB3.2, MIPI CSI"
+        },
+        {
+          "label": "Weight",
+          "value": "12.5 g"
+        },
+        {
+          "label": "Voltage",
+          "value": "3.3 VDC"
+        },
+        {
+          "label": "NETD",
+          "value": "< 20 mK"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/truvision-640-pro/truvision-core-new-design-5.webp",
+      "alt": "TruVision 640 PRO thermal core, front view with the sensor window"
+    },
+    {
+      "src": "recovered/products/images/truvision-640-pro/truvision-core-new-design-9.webp",
+      "alt": "TruVision 640 PRO thermal core, rear view with connectors"
+    }
+  ],
+  "documents": [
+    {
+      "title": "TruVision 640 PRO User Manual",
+      "kind": "manual",
+      "access": "request",
+      "file": null
+    },
+    {
+      "title": "TruVision 640 PRO Utility Manual",
+      "kind": "manual",
+      "access": "request",
+      "file": null
+    },
+    {
+      "title": "TruVisionPRO Setup 1.1.2.2",
+      "kind": "software",
+      "access": "request",
+      "file": null
+    },
+    {
+      "title": "TruVision 320 Specification",
+      "kind": "datasheet",
+      "access": "request",
+      "file": null
+    }
+  ],
+  "related": [
+    "truvision-320-19-kit",
+    "truvision-320-9-kit",
+    "truvision-640-4-9-kit",
+    "truvision-320"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "home": "Accueil",
+  "products": "Produits",
+  "specsLink": "Caractéristiques",
+  "quoteTitle": "Demander un devis",
+  "quoteLead": "Décrivez-nous votre application, les quantités et votre calendrier. Nos ingénieurs vous répondront par e-mail.",
+  "docsTitle": "Demander la documentation",
+  "docsLead": "Les documents techniques sont communiqués sur demande. Présentez-vous et nous reviendrons vers vous.",
+  "notFoundTitle": "Produit introuvable",
+  "galleryOpen": "Ouvrir l’image {n} sur {total}",
+  "galleryPrev": "Image précédente",
+  "galleryNext": "Image suivante",
+  "galleryLabel": "Visionneuse d’images",
+  "videoPlay": "Lire la vidéo"
+}

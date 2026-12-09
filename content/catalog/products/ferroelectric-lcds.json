@@ -1,0 +1,27 @@
+{
+  "slug": "ferroelectric-lcds",
+  "category": "components",
+  "sort": 30,
+  "status": "published",
+  "name": "Ferroelectric LCDs",
+  "sku": null,
+  "summary": "",
+  "description_md": null,
+  "highlights": [],
+  "specs": [],
+  "tables": [],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/ferroelectric-lcds/4.png",
+      "alt": "Ferroelectric LCD microdisplay modules with flex cables and a viewfinder optic"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "leds-for-lighting",
+    "crystal-units-crystal-oscillators",
+    "automotive-components"
+  ]
+}

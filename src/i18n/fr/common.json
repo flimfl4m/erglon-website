@@ -1,0 +1,95 @@
+{
+  "brand": "ERGLON",
+  "legalName": "Erglon Group LTD",
+  "skip": "Aller au contenu",
+  "nav": {
+    "label": "Menu principal",
+    "home": "Accueil",
+    "about": "À propos",
+    "products": "Produits",
+    "news": "Actualités",
+    "contact": "Contact",
+    "productsPanel": "Catégories de produits",
+    "allProducts": "Tous les produits",
+    "menu": "Menu",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "cta": "Demander un support ingénierie",
+    "ctaShort": "Support ingénierie"
+  },
+  "categories": {
+    "thermal-cores": "Cœurs thermiques et composants",
+    "edge-ai-processors": "Processeurs d’imagerie et IA embarquée",
+    "microdisplays": "Micro-écrans OLED et FLCOS",
+    "components": "Composants sur demande"
+  },
+  "lang": {
+    "label": "Langue",
+    "current": "Langue actuelle : {language}",
+    "choose": "Choisir une langue"
+  },
+  "actions": {
+    "learnMore": "En savoir plus",
+    "requestQuote": "Demander un devis",
+    "call": "Appeler",
+    "email": "E-mail",
+    "getInTouch": "Nous contacter",
+    "sendInquiry": "Envoyer la demande",
+    "close": "Fermer",
+    "back": "Retour",
+    "viewAll": "Tout voir",
+    "download": "Télécharger",
+    "openMap": "Ouvrir dans Google Maps"
+  },
+  "contact": {
+    "phoneLabel": "Téléphone",
+    "emailLabel": "E-mail",
+    "addressLabel": "Adresse",
+    "address": "7 Rozova Dolina Blvd, Kazanlak 6100, Bulgaria",
+    "addressLines": ["7 Rozova Dolina Blvd", "Kazanlak 6100", "Bulgaria"]
+  },
+  "footer": {
+    "tagline": "Fabricant européen de composants d’imagerie EO/IR intelligents et de technologies d’IA embarquée pour UAV, défense et systèmes autonomes.",
+    "contactTitle": "Contact",
+    "quickLinks": "Liens rapides",
+    "technologies": "Nos technologies",
+    "tech": {
+      "thermal": "Imagerie thermique",
+      "multispectral": "Imagerie multispectrale",
+      "erg1045": "IA embarquée ERG1045",
+      "lock": "Pixel Lock / NPU Lock"
+    },
+    "follow": "Suivez-nous",
+    "terms": "Conditions générales de vente",
+    "privacy": "Politique de confidentialité",
+    "rights": "© {year} Tous droits réservés",
+    "toTop": "Haut de page"
+  },
+  "newsletter": {
+    "title": "Lettre d’information",
+    "lead": "Actualités et nouveautés produits d’ERGLON.",
+    "email": "Votre adresse e-mail",
+    "consent": "J’accepte de recevoir des e-mails d’ERGLON. Je peux me désabonner à tout moment.",
+    "submit": "S’abonner",
+    "sending": "Abonnement…",
+    "done": "Merci. Vérifiez votre boîte de réception : un e-mail de confirmation vous y attend.",
+    "unsubscribed": "Votre désabonnement de la lettre d’information ERGLON est confirmé."
+  },
+  "social": {
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "instagram": "Instagram",
+    "x": "X",
+    "google": "Google",
+    "label": "ERGLON sur {network}"
+  },
+  "breadcrumb": "Fil d’Ariane",
+  "newTab": "(s’ouvre dans un nouvel onglet)",
+  "labelled": "{label} : {value}",
+  "illustration": "Illustration",
+  "routeAnnounce": "{title} — page chargée",
+  "loading": "Chargement…",
+  "noscript": "Ce formulaire nécessite JavaScript. Appelez le +359 (898) 612-354 ou écrivez à info@erglon.com.",
+  "catalogUnavailable": "Le catalogue des produits ne peut pas être affiché pour le moment. Appelez le +359 (898) 612-354 ou écrivez à info@erglon.com : nous vous aiderons sans attendre.",
+  "retry": "Réessayer"
+}

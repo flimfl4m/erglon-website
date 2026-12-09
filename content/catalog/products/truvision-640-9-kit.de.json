@@ -1,0 +1,110 @@
+{
+  "name": "TruVision 640-9 Kit",
+  "summary": "Höchste Präzision für den mobilen Einsatz mit dem Erglon TruVision 640-9 Kit – vielseitig und jederzeit griffbereit.",
+  "description_md": "Das Erglon TruVision 640-9 Kit ist eine Wärmebildlösung, die neue Maßstäbe in Leistung und Vielseitigkeit setzt. Der kompakte und dennoch robuste Wärmebildkern ist für unterschiedlichste Bildgebungsanwendungen ausgelegt und bietet höchste Präzision und Anpassungsfähigkeit.\n\nMit seinen kleinen Abmessungen von 21 × 21 × 29 mm und einem Gewicht von nur 23 Gramm ist das TruVision 640-9 Kit auf einfache Integration und Mobilität ausgelegt – ideal für dynamische Einsatzszenarien.\n\nMit einem Matrixformat von 640 × 480 Pixeln und einem Pixelabstand von 12 µm liefert dieser Wärmebildkern eine außergewöhnliche Bildschärfe und Genauigkeit. Der LWIR-Spektralbereich (8 µm – 14 µm) sorgt für eine gleichbleibende Wärmebildleistung über ein breites Temperaturspektrum.\n\nMit seinem Objektiv mit 9mm Brennweite bietet dieses Kit ein weites Sichtfeld (FoV) von 48.90° (H) × 36.67° (V) und erfasst so auch umfassende Szenen. Die einstellbare Bildausrichtung und der Digitalzoom von 1× bis 8× ermöglichen es, gezielt und präzise auf einzelne Details zu fokussieren.\n\nEin herausragendes Merkmal ist der integrierte Shutter mit FFC (Flat-Field-Korrektur) und Ungleichförmigkeitskorrektur, der unter wechselnden Bedingungen durchgehend scharfe und genaue Bilder sicherstellt. Zudem enthält jedes Bild eine vollständige Einblendung mit allen wesentlichen Informationen für ein besseres Lagebewusstsein.\n\nFür eine nahtlose Steuerung und Anbindung bietet das TruVision 640-9 Kit mehrere Kanäle: UART und USB zur Steuerung, I2C und SDIO für Peripheriegeräte sowie Analog oder CMOS für den Videoausgang. Ob Integration in ein bestehendes System oder Betrieb als eigenständiges Gerät – dieses Kit bietet Flexibilität und Komfort.\n\nMit einer Eingangsspannung von 3.3 VDC und einer hohen Bildfrequenz von bis zu 60 Hz bietet dieser Wärmebildkern die Leistung und Geschwindigkeit für anspruchsvolle Wärmebildaufgaben. Der zuverlässige Betrieb im Temperaturbereich von -40°C bis +85°C und die Lagerfähigkeit von -50°C bis 105°C machen ihn für extreme Umgebungsbedingungen geeignet.\n\nErweitern Sie Ihre Wärmebildfähigkeiten mit dem Erglon TruVision 640-9 Kit. Präzision, Vielseitigkeit und Mobilität vereinen sich in diesem außergewöhnlichen Wärmebildkern – die richtige Wahl für alle, die höchste Ansprüche an die Wärmebildtechnik stellen.",
+  "highlights": [
+    "640 × 480 · 12 µm",
+    "Objektiv 9 mm · Sichtfeld 48.90° × 36.67°",
+    "Digitalzoom 1× – 8×",
+    "Bis zu 60 Hz",
+    "21 × 21 × 29 mm",
+    "23 g"
+  ],
+  "specs": [
+    {
+      "title": "Eckdaten",
+      "rows": [
+        {
+          "label": "Pixelabstand",
+          "value": "12 µm"
+        },
+        {
+          "label": "Abmessungen",
+          "value": "21 × 21 × 29 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "23 gr."
+        },
+        {
+          "label": "Objektiv",
+          "value": "9mm"
+        },
+        {
+          "label": "Sichtfeld [H × V]",
+          "value": "48.90° (H) × 36.67° (V)"
+        },
+        {
+          "label": "Matrixformat",
+          "value": "640 × 480"
+        },
+        {
+          "label": "Spektralbereich",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Digitalzoom",
+          "value": "1× – 8×"
+        },
+        {
+          "label": "Bildfrequenz",
+          "value": "Bis zu 60 Hz"
+        },
+        {
+          "label": "Auflösung Videoausgang",
+          "value": "NTSC/PAL"
+        },
+        {
+          "label": "Bildausrichtung",
+          "value": "Einstellbar"
+        },
+        {
+          "label": "Ungleichförmigkeitskorrektur",
+          "value": "Integrierter Shutter mit FFC"
+        },
+        {
+          "label": "Symboleinblendung",
+          "value": "Vollständige Einblendung in jedem Bild"
+        },
+        {
+          "label": "Betriebstemperatur",
+          "value": "-40°C bis +85°C"
+        },
+        {
+          "label": "Lagertemperatur",
+          "value": "-50°C bis 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Schnittstellen",
+      "rows": [
+        {
+          "label": "Steuerkanäle",
+          "value": "UART oder USB"
+        },
+        {
+          "label": "Peripheriekanäle",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Videokanäle",
+          "value": "Analog oder CMOS"
+        },
+        {
+          "label": "Eingangsspannung",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "TruVision 640-9 Kit, Wärmebildkern mit Objektiv 9 mm, Seitenansicht",
+    "TruVision 640-9 Kit, Vorderansicht des Objektivs 9 mm",
+    "TruVision 640-9 Kit, Wärmebildkern mit Objektiv 9 mm, Draufsicht"
+  ],
+  "document_titles": [
+    "Spezifikation TruVision 320",
+    "TruVisionPRO Setup 1.1.2.2"
+  ]
+}

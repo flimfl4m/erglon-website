@@ -1,0 +1,89 @@
+{
+  "all": "All",
+  "categoriesLabel": "Product categories",
+  "count": "{count} products",
+  "countOne": "{count} product",
+  "learnMore": "Learn More",
+  "readNote": "Read the technology note",
+  "moreAbout": "More about this category",
+  "overview": "Overview",
+  "gallery": "Gallery",
+  "specifications": "Specifications",
+  "fov": "Field of view",
+  "fovH": "Horizontal",
+  "fovV": "Vertical",
+  "fovCaption": "Field of view: {h} horizontal × {v} vertical",
+  "video": "Video",
+  "videoPlay": "Play video",
+  "videoNote": "Loads the player from {host}.",
+  "downloads": "Downloads & support",
+  "downloadPdf": "Download PDF",
+  "onRequest": "Available on request",
+  "requestDoc": "Request documentation",
+  "related": "Related products",
+  "kind": {
+    "datasheet": "Datasheet",
+    "manual": "Manual",
+    "software": "Software",
+    "catalog": "Catalogue",
+    "other": "Document"
+  },
+  "imageOf": "{name}, image {n}",
+  "noImage": "Image coming soon",
+  "emptyCategory": "No products in this category yet.",
+  "newsletterSubject": "Your ERGLON newsletter subscription",
+  "newsletterBody": "Thank you for subscribing to news and product updates from ERGLON.\n\nIf you didn't ask for this, or want to stop at any time, use this link:\n{link}\n\nErglon Group LTD\n7 Rozova Dolina Blvd, Kazanlak 6100, Bulgaria\n+359 (898) 612-354 · info@erglon.com",
+  "sku": "SKU",
+  "news": {
+    "readMore": "Read more",
+    "attachments": "Documents",
+    "empty": "No news yet.",
+    "machine": "Machine translation",
+    "readOriginal": "Read the original",
+    "inLanguage": {
+      "en": "In English",
+      "fr": "In French",
+      "de": "In German",
+      "uk": "In Ukrainian",
+      "it": "In Italian",
+      "es": "In Spanish",
+      "bg": "In Bulgarian"
+    },
+    "translatedFrom": {
+      "en": "Translated from English. The English original is the reference version.",
+      "fr": "Translated from French. The French original is the reference version.",
+      "de": "Translated from German. The German original is the reference version.",
+      "uk": "Translated from Ukrainian. The Ukrainian original is the reference version.",
+      "it": "Translated from Italian. The Italian original is the reference version.",
+      "es": "Translated from Spanish. The Spanish original is the reference version.",
+      "bg": "Translated from Bulgarian. The Bulgarian original is the reference version."
+    },
+    "officialFrom": {
+      "en": "Unofficial translation, for information only. The English original and its documents are the only authoritative version.",
+      "fr": "Unofficial translation, for information only. The French original and its documents are the only authoritative version.",
+      "de": "Unofficial translation, for information only. The German original and its documents are the only authoritative version.",
+      "uk": "Unofficial translation, for information only. The Ukrainian original and its documents are the only authoritative version.",
+      "it": "Unofficial translation, for information only. The Italian original and its documents are the only authoritative version.",
+      "es": "Unofficial translation, for information only. The Spanish original and its documents are the only authoritative version.",
+      "bg": "Unofficial translation, for information only. The Bulgarian original and its documents are the only authoritative version."
+    },
+    "originalOnly": {
+      "en": "This post is available in English only.",
+      "fr": "This post is available in French only.",
+      "de": "This post is available in German only.",
+      "uk": "This post is available in Ukrainian only.",
+      "it": "This post is available in Italian only.",
+      "es": "This post is available in Spanish only.",
+      "bg": "This post is available in Bulgarian only."
+    },
+    "attachmentsIn": {
+      "en": "Documents in English",
+      "fr": "Documents in French",
+      "de": "Documents in German",
+      "uk": "Documents in Ukrainian",
+      "it": "Documents in Italian",
+      "es": "Documents in Spanish",
+      "bg": "Documents in Bulgarian"
+    }
+  }
+}

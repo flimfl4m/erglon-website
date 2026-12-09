@@ -1,0 +1,114 @@
+{
+  "name": "TruVision 640",
+  "summary": "Découvrez un nouveau niveau de précision avec le cœur thermique Erglon TruVision 640. Des performances inégalées pour chaque application.",
+  "description_md": "Voici le cœur thermique Erglon TruVision 640, un produit haut de gamme de la catégorie COMPOSANTS ET OEM. Ce cœur offre un format de matrice haute résolution de 640 × 480 pixels et un zoom numérique continu 1× – 8×, pour une image nette et précise même à distance.\n\nGrâce à la correction de non-uniformité intégrée, vous obtenez toujours l’image la plus nette possible. L’incrustation complète de symboles à chaque image vous donne toutes les informations utiles en un coup d’œil. Vous pouvez stocker vos enregistrements sur une mémoire externe via SDIO et enregistrer facilement vidéos et images fixes.\n\nLe cœur thermique TruVision 640 offre aussi des options de diffusion polyvalentes, dont la diffusion Wi-Fi via SDIO et la diffusion USB 3.0 à 30 FPS, pour visualiser facilement vos images en temps réel. Il dispose de plusieurs interfaces : canaux de commande UART ou USB, canaux périphériques I2C ou SDIO et canaux vidéo CMOS, LVDS ou USB.\n\nCe produit offre une large plage de température de fonctionnement, de -40°C à +85°C, et une plage de température de stockage de -50°C à 105°C, qui lui permettent de résister à des conditions climatiques extrêmes.\n\nProfitez des options supplémentaires disponibles : charge de batterie, diffusion vidéo USB, diffusion vidéo Wi-Fi, compteur de tirs graphique, boussole graphique, commandes à l’écran et réticules guidés. Toutes ces fonctions font du cœur thermique Erglon TruVision 640 un excellent choix pour tous vos besoins en imagerie thermique.\n\n## Caractéristiques du cœur\n\n- **Compact :** faible poids (seulement 12.5 grammes) et dimensions réduites (21 × 21 × 19 mm)\n- **8 styles de palettes d’affichage**\n- **Longue portée de détection :** détection d’une personne jusqu’à 3900 m avec un objectif de 75 mm\n- **Mode PiP (image dans l’image) intégré**\n- **Économie d’énergie**\n- **Diffusion Wi-Fi :** partagez vos images en direct\n- **Démarrage rapide :** moins de 3 secondes",
+  "highlights": [
+    "640 × 480",
+    "NETD < 25 mK",
+    "Jusqu’à 60 Hz",
+    "Zoom numérique 1× – 8×",
+    "21 × 21 × 19 mm",
+    "12 g"
+  ],
+  "specs": [
+    {
+      "title": "Caractéristiques générales",
+      "rows": [
+        {
+          "label": "Encombrement",
+          "value": "21 × 21 × 19 mm"
+        },
+        {
+          "label": "Poids",
+          "value": "12 g"
+        },
+        {
+          "label": "NETD",
+          "value": "< 25 mK"
+        },
+        {
+          "label": "Format de matrice",
+          "value": "640 × 480"
+        },
+        {
+          "label": "Bande spectrale",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Zoom numérique",
+          "value": "1× – 8× en continu"
+        },
+        {
+          "label": "Fréquence d’images",
+          "value": "Jusqu’à 60 Hz"
+        },
+        {
+          "label": "Résolution vidéo de sortie",
+          "value": "640 × 480"
+        },
+        {
+          "label": "Orientation de l’image",
+          "value": "Réglable"
+        },
+        {
+          "label": "Correction de non-uniformité",
+          "value": "Obturateur intégré avec FFC"
+        },
+        {
+          "label": "Incrustation de symboles",
+          "value": "Incrustation complète à chaque image"
+        },
+        {
+          "label": "Stockage",
+          "value": "Mémoire externe via SDIO"
+        },
+        {
+          "label": "Enregistrement",
+          "value": "Vidéo et image fixe"
+        },
+        {
+          "label": "Diffusion Wi-Fi",
+          "value": "Flux vidéo via SDIO"
+        },
+        {
+          "label": "Diffusion USB",
+          "value": "Diffusion USB 3.0 à 30 FPS"
+        },
+        {
+          "label": "Plage de temp. de stockage",
+          "value": "-50°C à 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Interfaces électriques",
+      "rows": [
+        {
+          "label": "Canaux de commande",
+          "value": "UART ou USB"
+        },
+        {
+          "label": "Canaux périphériques",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Canaux vidéo",
+          "value": "CMOS, LVDS, USB"
+        },
+        {
+          "label": "Tension d’entrée",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "Cœur thermique TruVision 640, vue de face avec la fenêtre du capteur",
+    "Petit cœur TruVision à côté d’un cœur TruVision 1280 et d’une pièce de 1 euro, pour l’échelle"
+  ],
+  "document_titles": [
+    "Manuel d’utilisation TruVision 640",
+    "Spécifications TruVision 320",
+    "Programme d’installation TruVisionPRO 1.1.2.2"
+  ]
+}

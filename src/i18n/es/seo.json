@@ -1,0 +1,15 @@
+{
+  "siteName": "ERGLON",
+  "home": { "title": "ERGLON | Hecho en UE/NATO: imagen térmica e IA en el borde", "description": "Fabricante europeo de componentes inteligentes de imagen EO/IR e IA en el borde para UAV, C-UAS, defensa y sistemas autónomos. Conforme a la NDAA, SDK abierto." },
+  "about": { "title": "Sobre nosotros | ERGLON", "description": "ERGLON fabrica en Europa componentes inteligentes de imagen EO/IR y tecnologías de IA en el borde para UAV, C-UAS, defensa, vigilancia y sistemas autónomos." },
+  "products": { "title": "Núcleos térmicos, procesadores de IA y micropantallas | ERGLON", "description": "Núcleos y kits térmicos LWIR TruVision, procesador de IA en el borde ERG1045, procesadores multimedia y micropantallas OLED y FLCOS. Presupuestos OEM a medida." },
+  "product": { "title": "{name} — {category} | ERGLON" },
+  "oled": { "title": "Pantallas oLED | ERGLON", "description": "Micropantallas oLED frente a LCD: calidad de imagen, tiempo de respuesta, eficiencia energética y vida útil, y las micropantallas que suministra ERGLON." },
+  "processors": { "title": "Procesadores multimedia de nueva generación | ERGLON", "description": "Procesadores multimedia para aplicaciones exigentes de imagen y multimedia: aceleración por hardware, IA, bajo consumo, conectividad y seguridad." },
+  "news": { "title": "Noticias, análisis y proyectos del programa | ERGLON", "description": "Noticias y eventos de ERGLON, y la publicidad de sus proyectos financiados por la UE." },
+  "post": { "title": "{title} | ERGLON" },
+  "contact": { "title": "Contacto | ERGLON", "description": "Llame al +359 (898) 612-354, escriba a info@erglon.com o envíe un mensaje a ERGLON sobre núcleos térmicos, procesadores de IA en el borde o proyectos OEM." },
+  "terms": { "title": "Condiciones generales de venta | ERGLON", "description": "Condiciones generales en las que ERGLON vende sus productos." },
+  "privacy": { "title": "Política de privacidad | ERGLON", "description": "Cómo recoge, utiliza y protege ERGLON los datos personales." },
+  "notFound": { "title": "Página no encontrada | ERGLON", "description": "La página que busca no existe o se ha trasladado." }
+}

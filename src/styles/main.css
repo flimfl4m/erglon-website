@@ -1,0 +1,18 @@
+@import 'tailwindcss' source(none);
+@source '../app';
+@source '../pages';
+@source '../components';
+
+@import './fonts.css';
+@import './tokens.css';
+@import './base.css';
+@import './components.css';
+@import './layout.css';
+@import './pages.css';
+@import './core.css';
+@import './published.css';
+
+/* Fallback mode (an address whose HTML isn't published yet): hide the home markup until the app renders. */
+html.is-fallback #root {
+  visibility: hidden;
+}

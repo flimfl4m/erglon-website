@@ -1,0 +1,78 @@
+{
+  "name": "FHD120",
+  "summary": "Luminosité élevée, large gamut de couleurs et haute résolution : une solution de nouvelle génération développée par GZOT pour le marché AR/VR, idéale pour les visiocasques et les autres afficheurs proches de l’œil.",
+  "description_md": "## Fonctionnalités\n\n- Luminosité élevée, contraste élevé, large gamut de couleurs\n- Interface double LVDS, compatible avec les formats vidéo standard VESA/JEIDA\n- Protocole série universel I2C : configuration en ligne du déplacement de l’image, de l’affichage en miroir et du réglage de la luminosité et du contraste\n- Capteur de température intégré, qui permet l’étalonnage automatique température-luminosité-gamma pour un affichage constant sur toute la plage de température\n- Gradation PWM intégrée, qui garantit la constance de la température de couleur et du gamma sur toute la plage de luminosité",
+  "highlights": [
+    "Vert : 3840×2160",
+    "Couleur : 1920×1080",
+    "Diagonale 1.2″",
+    "Double LVDS",
+    "60Hz",
+    "1.8V, 3.3V, 5V"
+  ],
+  "tables": [
+    {
+      "title": "Caractéristiques du produit",
+      "columns": [
+        "Type",
+        "Vert",
+        "Couleur"
+      ],
+      "rows": [
+        [
+          "Résolution",
+          "3840×2160",
+          "1920×1080"
+        ],
+        [
+          "Pixels de réserve",
+          "3880×2200",
+          "1940×1100"
+        ],
+        [
+          "Taille de sous-pixel",
+          "6.9µm×6.9µm",
+          "13.8µm×13.8µm"
+        ],
+        [
+          "Disposition des pixels",
+          "RGB carré",
+          "RGBW"
+        ],
+        [
+          "Zone d’affichage",
+          "26.77mm×15.18mm (diagonale 1.2″)",
+          "26.77mm×15.18mm (diagonale 1.2″)"
+        ],
+        [
+          "Dimensions de la structure",
+          "31.6mm×25.8mm×4.3mm",
+          "31.6mm×25.8mm×4.3mm"
+        ],
+        [
+          "Fréquence de rafraîchissement typique",
+          "60Hz",
+          "60Hz"
+        ],
+        [
+          "Luminance maximale",
+          "16000 cd/m²",
+          "5000 cd/m²"
+        ],
+        [
+          "Tension",
+          "1.8V, 3.3V, 5V",
+          "1.8V, 3.3V, 5V"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Micro-écran OLED FHD120 affichant une image en couleur, vue en biais",
+    "Micro-écran OLED FHD120, vue arrière de la carte avec ses deux connecteurs",
+    "Micro-écran OLED FHD120 affichant une image en couleur, vue de face",
+    "Micro-écran OLED FHD120 affichant une image verte, vue en biais",
+    "Micro-écran OLED FHD120 affichant une image verte, vue de face",
+    "Micro-écran OLED FHD120, vue arrière en biais de la carte"
+  ]
+}

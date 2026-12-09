@@ -1,0 +1,36 @@
+{
+  "eyebrow": "Sobre Erglon Group LTD",
+  "title": "Imagen inteligente europea",
+  "lead": "ERGLON es un fabricante europeo de componentes inteligentes de imagen EO/IR y tecnologías de IA en el borde para UAV, C-UAS, defensa, vigilancia y sistemas autónomos.",
+  "imageAlt": "Productos de imagen térmica de ERGLON",
+  "image2Alt": "Ingeniería de ERGLON",
+  "expertise": {
+    "eyebrow": "Nuestra experiencia",
+    "items": [
+      { "title": "Imagen EO/IR avanzada", "text": "ERGLON desarrolla componentes compactos de imagen LWIR, SWIR, NIR y multiespectral para UAV, C-UAS, defensa, vigilancia y sistemas autónomos. Nuestros núcleos térmicos combinan detectores de alta sensibilidad, procesamiento ISP avanzado, interfaces abiertas e IA en el borde en arquitecturas compactas de bajo SWaP, optimizadas para la integración OEM." },
+      { "title": "Imagen, procesamiento e IA en el borde", "text": "ERGLON reúne imagen, procesamiento e inteligencia en el borde en arquitecturas compactas listas para OEM. Desde los sensores térmicos y multiespectrales hasta el procesamiento de imagen avanzado y la IA a bordo, nuestras tecnologías están diseñadas para aplicaciones exigentes en las que el tamaño, el peso, el consumo y el rendimiento en tiempo real son determinantes." },
+      { "title": "Ingeniería para la integración OEM", "text": "Nuestros componentes de imagen están diseñados para integrarse en sistemas de misión crítica. Nos centramos en formatos compactos, arquitecturas de bajo SWaP, interfaces fiables y soluciones listas para producción que permiten a nuestros clientes desarrollar y escalar sus propias plataformas." }
+    ]
+  },
+  "why": {
+    "eyebrow": "¿Por qué elegir Erglon?",
+    "items": [
+      { "title": "Cadena de suministro europea", "text": "Fabricación y suministro europeos de componentes de imagen inteligente." },
+      { "title": "Soluciones conformes a la NDAA", "text": "Tecnologías de imagen diseñadas para aplicaciones de defensa y seguridad." },
+      { "title": "Integración abierta", "text": "SDK e interfaces abiertos, diseñados para la integración y la personalización OEM." },
+      { "title": "Producción rápida y plazos de entrega cortos", "text": "Capacidad de producción escalable para clientes que necesitan una disponibilidad más rápida." }
+    ]
+  },
+  "vision": {
+    "eyebrow": "Nuestra visión",
+    "quotes": [
+      "ERGLON está construyendo una plataforma europea de imagen inteligente que conecta sensores, procesamiento e IA en el borde para la próxima generación de sistemas autónomos, de defensa y de seguridad.",
+      "Nuestro objetivo es acercar la imagen avanzada a los OEM mediante arquitecturas compactas, integración abierta, producción escalable y entregas rápidas."
+    ]
+  },
+  "build": {
+    "eyebrow": "Desarrolle con ERGLON",
+    "text": "De la imagen térmica y multiespectral al procesamiento de IA en el borde, ERGLON aporta las tecnologías y el soporte de ingeniería necesarios para desarrollar sistemas de imagen de nueva generación.",
+    "cta": "Contactar"
+  }
+}

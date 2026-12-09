@@ -1,0 +1,115 @@
+{
+  "name": "TruVision 1280 PRO MAX",
+  "summary": "Cœur thermique TruVision 1280 PRO MAX — SXGA @ 60Hz, détecteur 12 µm, NETD < 20 mK, IA intégrée, sortie 4K, diffusion à 60 fps, garantie 3 ans.",
+  "description_md": "Le cœur thermique TruVision 1280 PRO MAX réunit de nombreuses fonctions dans une conception durcie de type MIL, et son IA intégrée, associée à un sous-système ISP thermique, facilite la détection d’objets. Doté d’un détecteur thermique de 12 microns, NETD < 20 mK, et de capteurs 1280 × 1024 de haute qualité conformes NDAA, le TV1280 PRO MAX fournit une imagerie thermique SXGA @ 60Hz d’une netteté exceptionnelle.\n\nLa mémoire de 32 GB (en option via SDIO) permet 4-6 heures d’enregistrement continu sur le terrain. Le sous-système d’IA intégré assure un traitement du signal multifonction, dont l’amélioration d’image, la fusion et la reconnaissance d’objets. Le SDK ouvert permet une personnalisation illimitée du code et l’ajout de nouvelles fonctions sur mesure.\n\nSon faible encombrement et sa faible consommation permettent de l’utiliser dans des drones, des lunettes de visée et des systèmes de surveillance intelligents nécessitant un minimum d’intervention humaine. Diffusion et enregistrement intégrés, larges options d’alimentation, incrustation étendue, interfaces vidéo USB ou analogique, diverses palettes de couleurs et 32 GB de stockage interne font du TV1280 PRO MAX l’un des produits les plus polyvalents et les plus légers de la famille irARM.\n\n## Options\n\n- Charge de batterie\n- Flux vidéo USB\n- Flux vidéo Wi-Fi\n- Compteur de tirs graphique\n- Boussole graphique\n- Commandes à l’écran\n- Application Android et iOS\n- Réticules guidés",
+  "highlights": [
+    "1280 × 1024 · 12 µm",
+    "NETD < 20 mK",
+    "60 Hz",
+    "Zoom numérique 1× – 16×",
+    "36 × 38.7 × 25.8 mm",
+    "Garantie 3 ans"
+  ],
+  "specs": [
+    {
+      "title": "Caractéristiques générales",
+      "rows": [
+        {
+          "label": "Encombrement",
+          "value": "36 × 38.7 × 25.8 mm"
+        },
+        {
+          "label": "Poids",
+          "value": "34 gr."
+        },
+        {
+          "label": "NETD",
+          "value": "< 20 mK"
+        },
+        {
+          "label": "Bande spectrale",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Zoom numérique",
+          "value": "1× – 16× en continu"
+        },
+        {
+          "label": "Fréquence d’images",
+          "value": "60 Hz"
+        },
+        {
+          "label": "Résolution vidéo de sortie",
+          "value": "1280 × 1024"
+        },
+        {
+          "label": "Orientation de l’image",
+          "value": "Réglable"
+        },
+        {
+          "label": "Correction de non-uniformité",
+          "value": "Obturateur intégré avec FFC"
+        },
+        {
+          "label": "Incrustation de symboles",
+          "value": "Réinscriptible à chaque image"
+        },
+        {
+          "label": "Stockage",
+          "value": "eMMC intégrée"
+        },
+        {
+          "label": "Enregistrement",
+          "value": "Vidéo et image fixe"
+        },
+        {
+          "label": "Diffusion Wi-Fi",
+          "value": "Flux vidéo via SDIO"
+        },
+        {
+          "label": "Diffusion USB",
+          "value": "Diffusion USB 3.0 à 30 FPS"
+        },
+        {
+          "label": "Plage de temp. de fonctionnement",
+          "value": "-40°C à +85°C"
+        },
+        {
+          "label": "Plage de temp. de stockage",
+          "value": "-50°C à 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Interfaces électriques",
+      "rows": [
+        {
+          "label": "Canaux de commande",
+          "value": "UART ou USB"
+        },
+        {
+          "label": "Canaux périphériques",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Canaux vidéo",
+          "value": "CMOS, LVDS, USB"
+        },
+        {
+          "label": "Tension d’entrée",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "Cœur thermique TruVision 1280 PRO MAX, vue de face avec la fenêtre du capteur",
+    "Cœur thermique TruVision 1280 PRO MAX, vue arrière avec le connecteur et les ailettes de refroidissement",
+    "Cœur TruVision 1280 à côté d’un cœur TruVision plus petit et d’une pièce de 1 euro, pour l’échelle"
+  ],
+  "document_titles": [
+    "Spécifications TruVision 1280",
+    "Spécifications TruVision 320",
+    "Programme d’installation TruVisionPRO 1.1.2.2"
+  ]
+}

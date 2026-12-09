@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "thermal-cores",
+    "name": "Thermal Cores & Components",
+    "intro_md": "Cutting-edge thermal cores that bring clarity and versatility to your imaging systems. Engineered to the highest standards of performance, they deliver precision in a compact, adaptable package that suits a wide range of applications.",
+    "more_md": null,
+    "note_path": null,
+    "sort": 10
+  },
+  {
+    "slug": "edge-ai-processors",
+    "name": "Edge AI & Imaging Processors",
+    "intro_md": "Media processors are specialized microprocessors engineered for high-performance multimedia applications. Advanced media processors deliver outstanding graphics and video performance and efficiently manage tasks like video encoding and decoding, 3D graphics rendering and audio processing.",
+    "more_md": null,
+    "note_path": "/next-level-media-processors/",
+    "sort": 20
+  },
+  {
+    "slug": "microdisplays",
+    "name": "OLED & FLCOS Microdisplays",
+    "intro_md": "OLED (organic light-emitting diode) displays use organic compounds that emit light when powered by an electric current. Compared with conventional LCDs they offer superior contrast ratios, quicker refresh rates, broader viewing angles and reduced power consumption, and they reach true black levels because each pixel generates its own light, with no backlight. Erglon Group LTD incorporates this technology in its solutions.\n\nFLCOS (ferroelectric liquid crystal on silicon) displays are a microdisplay technology that uses a ferroelectric liquid crystal layer to control light. Common in heads-up displays, projectors and near-eye displays, FLCOS provides high resolution, excellent contrast and low power consumption compared with other display options, and can produce full-color images without the need for color filters or polarizers.",
+    "more_md": "FLCOS displays are commonly found in electronic viewfinders (EVFs) for digital cameras, head-mounted displays (HMDs) for virtual reality (VR) and augmented reality (AR) applications, and various projection systems. How they work, and their key features:\n\n- **Reflective technology:** FLCOS displays reflect ambient light instead of emitting their own light, as seen in OLED or LCD displays. This makes them ideal for bright environments and outdoor settings where ambient light is plentiful.\n- **Liquid crystal modulation:** liquid crystal cells sit on a silicon backplane; each pixel is a liquid crystal cell above a reflective silicon surface. Applying voltage alters the polarization of light passing through the layer, controlling how much light is reflected.\n- **High resolution:** the small size of the individual silicon-based microdisplay elements gives sharp, detailed images, which is crucial for applications like digital cameras and VR/AR headsets.\n- **Color reproduction:** vibrant, precise colors for applications where color accuracy is essential, achieved with either color filters or color sequential techniques, depending on the FLCOS implementation.\n- **Compact size:** compact and lightweight, ideal for portable devices like digital cameras and VR/AR headsets, and for sleek, ergonomic designs.\n- **Low power consumption:** relatively low power compared with other display technologies, thanks to reflective technology and optimized driving circuitry, which suits battery-powered devices.\n- **Fast response time:** minimizes motion blur for a smooth viewing experience, especially in VR/AR applications where quick head movements are frequent.\n- **Scalability:** the technology scales to various sizes and resolutions, from compact EVFs in digital cameras to high-resolution HMDs in VR/AR systems.\n\nFLCOS displays also have limitations, such as potential image quality issues in low-light environments, restricted viewing angles and the complexity of manufacturing; ongoing research and development are working to overcome them.",
+    "note_path": "/oled-displays/",
+    "sort": 30
+  },
+  {
+    "slug": "components",
+    "name": "Components on Request",
+    "intro_md": null,
+    "more_md": null,
+    "note_path": null,
+    "sort": 40
+  }
+]

@@ -1,0 +1,110 @@
+{
+  "name": "TruVision 640-19 Kit",
+  "summary": "Descubra una nueva dimensión de la precisión con el Erglon TruVision 640-19 Kit. Versatilidad y rendimiento, ahora en sus manos.",
+  "description_md": "Le presentamos el Erglon TruVision 640-19 Kit, una solución de imagen térmica versátil y potente que redefine la precisión y el rendimiento. Este núcleo térmico, compacto y a la vez robusto, está diseñado para destacar en una amplia gama de aplicaciones de imagen, con una capacidad de adaptación y una innovación excepcionales.\n\nCon solo 21 × 21 × 43 mm y apenas 47 gramos de peso, el TruVision 640-19 Kit combina un diseño compacto con una construcción ligera, lo que facilita la integración y mejora la portabilidad para los profesionales en movimiento.\n\nCon un formato de matriz de 640 × 480 píxeles y un paso de píxel de 12 µm, este núcleo térmico ofrece una nitidez y una precisión de imagen excepcionales. El rango espectral LWIR (8 µm – 14 µm) garantiza un rendimiento de imagen térmica fiable en un amplio espectro de temperaturas.\n\nCon un objetivo de 19mm, este kit proporciona un campo de visión (FoV) concentrado de 23.16° (H) × 17.37° (V), que permite apuntar con precisión a detalles térmicos concretos. La orientación de imagen ajustable y el zoom digital de 1× a 8× aportan flexibilidad para captar datos térmicos críticos.\n\nUna de sus características más destacadas es el obturador integrado con FFC (Flat Field Correction, corrección de campo plano) y corrección de no uniformidad, que asegura imágenes nítidas y precisas en todo momento, sean cuales sean las condiciones ambientales. Además, cada fotograma incluye una superposición completa con la información esencial para mejorar la conciencia situacional.\n\nPara un control y una conectividad sin complicaciones, el TruVision 640-19 Kit ofrece varios canales: UART y USB para el control, I2C y SDIO para dispositivos periféricos, y analógico o CMOS para la salida de vídeo. Tanto si necesita integrarlo en un sistema existente como utilizarlo de forma autónoma, este kit ofrece capacidad de adaptación y comodidad.\n\nCon una tensión de entrada de 3.3 VDC y una frecuencia de imagen rápida de hasta 60 Hz, este núcleo térmico aporta la potencia y la velocidad necesarias para tareas de imagen térmica exigentes. Su funcionamiento fiable en un rango de temperatura de -40°C a +85°C y su rango de temperatura de almacenamiento de -50°C a 105°C lo hacen apto para condiciones ambientales extremas.\n\nAmplíe sus capacidades de imagen térmica con el Erglon TruVision 640-19 Kit. Precisión, versatilidad e innovación convergen en este núcleo térmico excepcional, la elección ideal para los profesionales que buscan tecnología de imagen térmica de primer nivel.",
+  "highlights": [
+    "640 × 480 · 12 µm",
+    "Óptica de 19 mm · campo de visión 23.16° × 17.37°",
+    "Zoom digital 1× – 8×",
+    "Hasta 60 Hz",
+    "21 × 21 × 43 mm",
+    "47 g"
+  ],
+  "specs": [
+    {
+      "title": "Información",
+      "rows": [
+        {
+          "label": "Paso de píxel",
+          "value": "12 µm"
+        },
+        {
+          "label": "Dimensiones",
+          "value": "21 × 21 × 43 mm"
+        },
+        {
+          "label": "Peso",
+          "value": "47 gr."
+        },
+        {
+          "label": "Objetivo",
+          "value": "19mm"
+        },
+        {
+          "label": "Campo de visión [H × V]",
+          "value": "23.16° (H) × 17.37° (V)"
+        },
+        {
+          "label": "Formato de matriz",
+          "value": "640 × 480"
+        },
+        {
+          "label": "Rango espectral",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Zoom digital",
+          "value": "1× – 8×"
+        },
+        {
+          "label": "Frecuencia de imagen",
+          "value": "Hasta 60 Hz"
+        },
+        {
+          "label": "Resolución de vídeo de salida",
+          "value": "NTSC/PAL"
+        },
+        {
+          "label": "Orientación de la imagen",
+          "value": "Ajustable"
+        },
+        {
+          "label": "Corrección de no uniformidad",
+          "value": "Obturador integrado con FFC"
+        },
+        {
+          "label": "Superposición de símbolos",
+          "value": "Superposición completa en cada fotograma"
+        },
+        {
+          "label": "Rango de temp. de funcionamiento",
+          "value": "-40°C a +85°C"
+        },
+        {
+          "label": "Rango de temp. de almacenamiento",
+          "value": "-50°C a 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Interfaces y alimentación",
+      "rows": [
+        {
+          "label": "Canales de control",
+          "value": "UART o USB"
+        },
+        {
+          "label": "Canales de periféricos",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Canales de vídeo",
+          "value": "Analógico o CMOS"
+        },
+        {
+          "label": "Tensión de entrada",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "TruVision 640-19 Kit, núcleo térmico con óptica de 19 mm, vista lateral",
+    "TruVision 640-19 Kit, vista frontal de la óptica de 19 mm",
+    "TruVision 640-19 Kit, núcleo térmico con óptica de 19 mm, vista superior"
+  ],
+  "document_titles": [
+    "Especificaciones de TruVision 320",
+    "Instalador de TruVisionPRO 1.1.2.2"
+  ]
+}

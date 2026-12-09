@@ -1,0 +1,16 @@
+{
+  "name": "AR 9321",
+  "summary": "SoC per sicurezza professionale di fascia base, sicurezza generica ed elettronica di consumo: quad-core A53, NPU INT8 da 2.5 TOPs, ISP 5MP @30fps per applicazioni di sicurezza, codifica H.264/265.",
+  "highlights": [
+    "CPU quad-core A53",
+    "NPU INT8 da 2.5 TOPs",
+    "ISP 5MP @30fps",
+    "Codifica H.264/265"
+  ],
+  "image_alts": [
+    "Package del system-on-chip Artosyn AR9321"
+  ],
+  "document_titles": [
+    "Artosyn: introduzione alla visione notturna termica"
+  ]
+}

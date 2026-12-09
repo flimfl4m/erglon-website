@@ -1,0 +1,88 @@
+{
+  "name": "SXGA+096",
+  "summary": "Luminosité élevée, large gamut de couleurs et haute résolution. Une nouvelle génération de solutions personnalisées, idéale pour les visiocasques AR/VR et les autres applications d’affichage proche de l’œil.",
+  "description_md": "## Fonctionnalités\n\n- Luminosité élevée, contraste élevé, large gamut de couleurs\n- Interface double LVDS, compatible avec les formats vidéo standard VESA/JEIDA\n- Protocole série universel I2C : configuration en ligne du déplacement de l’image, de l’affichage en miroir et du réglage de la luminosité et du contraste\n- Capteur de température intégré pour l’étalonnage automatique température-luminosité-gamma, qui garantit un affichage constant quelle que soit la température\n- Gradation PWM intégrée, qui garantit la constance de la température de couleur et du gamma sur toute la plage de luminosité",
+  "highlights": [
+    "1400×1050",
+    "Diagonale 0.96″",
+    "Couleur ou vert monochrome",
+    "Double LVDS",
+    "60Hz",
+    "1.8V, 3.3V, 5V"
+  ],
+  "tables": [
+    {
+      "title": "Caractéristiques du produit",
+      "columns": [
+        "Type",
+        "Couleur",
+        "Vert monochrome"
+      ],
+      "rows": [
+        [
+          "Résolution",
+          "1400×1050",
+          "1400×1050"
+        ],
+        [
+          "Pixels physiques de réserve",
+          "1440×1060",
+          "1440×1060"
+        ],
+        [
+          "Disposition des pixels",
+          "RGB en bandes",
+          "RGB en bandes"
+        ],
+        [
+          "Taille de sous-pixel",
+          "14µm×4.66µm, 14µm×4.66µm, 14µm×4.68µm",
+          "14µm×14µm"
+        ],
+        [
+          "Zone d’affichage",
+          "19.6mm×14.7mm (0.96″ de diagonale)",
+          "19.6mm×14.7mm (0.96″ de diagonale)"
+        ],
+        [
+          "Dimensions de la structure",
+          "28mm×24.7mm×4.3mm",
+          "28mm×24.7mm×4.3mm"
+        ],
+        [
+          "Fréquence de rafraîchissement typique",
+          "60Hz",
+          "60Hz"
+        ],
+        [
+          "Format du signal vidéo d’entrée",
+          "Double LVDS",
+          "Double LVDS"
+        ],
+        [
+          "Luminance maximale",
+          "5000 cd/m²",
+          "16000 cd/m²"
+        ],
+        [
+          "Plage de luminance recommandée",
+          "40 cd/m²~5000 cd/m²",
+          "0 cd/m²~16000 cd/m²"
+        ],
+        [
+          "Tension",
+          "1.8V, 3.3V, 5V",
+          "1.8V, 3.3V, 5V"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Micro-écran OLED SXGA+096 affichant une image en couleur, vue en biais",
+    "Micro-écran OLED SXGA+096 affichant une image vert monochrome, vue de face",
+    "Micro-écran OLED SXGA+096 affichant une image en couleur, vue de face",
+    "Micro-écran OLED SXGA+096 affichant une image vert monochrome, vue en biais",
+    "Micro-écran OLED SXGA+096 affichant une image monochrome, vue en biais",
+    "Micro-écran OLED SXGA+096, vue arrière avec le connecteur"
+  ]
+}

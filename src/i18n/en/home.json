@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "eyebrow": "ERGLON",
+    "title": "Intelligent Imaging at the Edge",
+    "line": "Thermal Vision • Multispectral Imaging • Edge AI • Target Tracking",
+    "sub": "EU/NATO-Made Imaging Components for UAV, C-UAS, Defense & Autonomous Systems",
+    "badges1": ["EU/NATO-Made", "NDAA-Compliant", "Open SDK"],
+    "badges2": ["LWIR Cores", "NIR/SWIR", "Edge AI Processors", "OEM Modules"],
+    "ctaImaging": "Explore Imaging",
+    "ctaErg": "Explore ERG1045",
+    "scrollHint": "Scroll to look inside the core"
+  },
+  "strip": {
+    "label": "Key specifications",
+    "items": ["12 µm", "<20 mK NETD", "60 Hz", "Onboard AI", "Open SDK", "NDAA-Compliant", "EU Manufacturing", "Rapid Production"]
+  },
+  "builtFor": {
+    "eyebrow": "Built for",
+    "title": "Mission-Critical Imaging Systems",
+    "feed": "Feed",
+    "items": {
+      "uav": "UAV",
+      "cuas": "C-UAS",
+      "defense": "Defense",
+      "robotics": "Robotics",
+      "oem": "OEM Imaging"
+    }
+  },
+  "featured": {
+    "eyebrow": "Featured technology",
+    "title": "Imaging, Processing & Edge AI",
+    "cards": {
+      "p640": {
+        "name": "TruVision 640 PRO",
+        "lead": "High-performance LWIR thermal camera core",
+        "points": ["640 × 480", "12 µm pixel pitch", "<20 mK NETD", "60 Hz real-time output", "Built-in AI", "NDAA-Compliant"],
+        "alt": "TruVision 640 PRO thermal core"
+      },
+      "p1280": {
+        "name": "TruVision 1280 PRO MAX",
+        "lead": "High-resolution LWIR thermal core with built-in AI for demanding imaging applications.",
+        "points": ["1280 × 1024 resolution", "12 µm pixel pitch", "<20 mK NETD", "60 Hz frame rate", "Built-in AI", "NDAA-Compliant"],
+        "alt": "TruVision 1280 PRO MAX thermal core"
+      },
+      "erg": {
+        "name": "ERG1045",
+        "lead": "Edge AI imaging processor for high-performance vision, analytics and intelligent systems.",
+        "points": ["Edge AI Processing", "4 TOPS NPU", "Onboard AI", "Real-Time Image Processing", "Open SDK", "Low-SWaP Architecture"],
+        "alt": "ERG1045 edge AI imaging processor chip"
+      },
+      "pixel": {
+        "name": "Pixel Lock",
+        "lead": "Real-time target tracking for precise and continuous target lock.",
+        "points": ["Real-Time Target Tracking", "Target Lock", "Pixel-Level Tracking", "Continuous Tracking", "Low-Latency Processing", "Precision Tracking"],
+        "alt": "Thermal image of an aircraft held inside a target-lock box"
+      },
+      "npu": {
+        "name": "NPU Lock",
+        "lead": "Onboard AI recognition and intelligent target understanding powered by NPU processing.",
+        "points": ["Onboard AI Recognition", "Target Recognition", "AI Classification", "Semantic Tracking", "NPU Processing", "Real-Time AI"],
+        "alt": "Aerial thermal image of a vehicle recognised and labelled by onboard AI"
+      }
+    }
+  },
+  "software": {
+    "eyebrow": "Software integration",
+    "title": "Software Built Around Your Imaging System",
+    "body": "We develop tailored software solutions for thermal cameras and imaging modules, including AI-based detection, video processing and custom interfaces for demanding applications.",
+    "cta": "Discuss Your Software Project",
+    "items": [
+      { "title": "Camera Control", "text": "Configuration & control" },
+      { "title": "Image Processing", "text": "Real-time enhancement" },
+      { "title": "AI Integration", "text": "Detection & tracking" },
+      { "title": "Video Streaming", "text": "Real-time video" },
+      { "title": "Custom Interfaces", "text": "Application-specific UI" }
+    ]
+  },
+  "why": {
+    "eyebrow": "Why ERGLON",
+    "title": "European Supply Chain. Fast Scale-Up.",
+    "body": "European intelligent imaging components built for rapid integration, scalable production and OEM applications.",
+    "items": ["EU/NATO Supply", "NDAA-Compliant", "Open SDK", "Low-SWaP-C", "Rapid Production", "Short Lead Times", "OEM Customization"]
+  },
+  "build": {
+    "eyebrow": "Build with ERGLON",
+    "title": "Let's Build Your Imaging Solution",
+    "body": "Tell us about your imaging requirements, OEM integration needs or custom software project. Our team will help you explore the right solution."
+  }
+}

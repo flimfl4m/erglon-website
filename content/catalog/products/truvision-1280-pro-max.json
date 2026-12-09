@@ -1,0 +1,153 @@
+{
+  "slug": "truvision-1280-pro-max",
+  "category": "thermal-cores",
+  "sort": 20,
+  "status": "published",
+  "name": "TruVision 1280 PRO MAX",
+  "sku": null,
+  "summary": "TruVision 1280 PRO MAX Thermal Core — SXGA @ 60Hz, 12 µm detector, NETD < 20 mK, built-in AI, 4K output, 60 fps streaming, 3-year warranty.",
+  "description_md": "The TruVision 1280 PRO MAX Thermal Core combines many features in a heavy-duty MIL-style design, enabling easy object detection with built-in AI and thermal ISP subsystem. Featuring a 12-micron NETD < 20 mK thermal detector and high-quality 1280 × 1024 NDAA-compliant sensors, the TV1280 PRO MAX delivers SXGA @ 60Hz thermal imaging with exceptional clarity.\n\nThe 32 GB of memory (option via SDIO) provides 4-6 hours of continuous field recording. The built-in AI subsystem enables multifunctional signal processing, including image enhancement, fusion, and object recognition. Open SDK enables unlimited code customization and the addition of new, personalized features.\n\nThe small form factor and low-power design allow use in drones, scopes, and intelligent surveillance systems with minimal human intervention. Built-in streaming, recording, wide power options, extended overlay, and video interfaces through USB or analog port, various color palettes, and 32 GB of internal storage capacity make the TV1280 PRO MAX one of the most functionally diverse and lightweight products in the irARM family.\n\n## Options\n\n- Battery charging\n- USB video stream\n- Wi-Fi video stream\n- Graphic Shot Counter\n- Graphic Compass\n- On screen controls\n- Android and iOS App\n- Guided reticles",
+  "highlights": [
+    "1280 × 1024 · 12 µm",
+    "NETD < 20 mK",
+    "60 Hz",
+    "1× – 16× digital zoom",
+    "36 × 38.7 × 25.8 mm",
+    "3-year warranty"
+  ],
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        {
+          "label": "Dimensions",
+          "value": "36 × 38.7 × 25.8 mm"
+        },
+        {
+          "label": "Weight",
+          "value": "34 gr."
+        },
+        {
+          "label": "NETD",
+          "value": "< 20 mK"
+        },
+        {
+          "label": "Spectral Range",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Digital Zoom",
+          "value": "1× – 16× continuous"
+        },
+        {
+          "label": "Frame Rate",
+          "value": "60 Hz"
+        },
+        {
+          "label": "Output Video Resolution",
+          "value": "1280 × 1024"
+        },
+        {
+          "label": "Image Orientation",
+          "value": "Adjustable"
+        },
+        {
+          "label": "Non-Uniformity Correction",
+          "value": "Built in shutter with FFC"
+        },
+        {
+          "label": "Symbol overlay",
+          "value": "Rewritable each frame"
+        },
+        {
+          "label": "Storage",
+          "value": "Integrated eMMC"
+        },
+        {
+          "label": "Recording",
+          "value": "Video and still image"
+        },
+        {
+          "label": "Wi-Fi Streaming",
+          "value": "Video stream over SDIO"
+        },
+        {
+          "label": "USB Streaming",
+          "value": "30 FPS USB 3.0 streaming"
+        },
+        {
+          "label": "Operating Temp. Range",
+          "value": "-40°C to +85°C"
+        },
+        {
+          "label": "Storage Temp. Range",
+          "value": "-50°C to 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Interfaces",
+      "rows": [
+        {
+          "label": "Control Channels",
+          "value": "UART or USB"
+        },
+        {
+          "label": "Peripheral Channels",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Video Channels",
+          "value": "CMOS, LVDS, USB"
+        },
+        {
+          "label": "Input Voltage",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/truvision-1280-pro-max/1280-thermal-core-800x800-contrast.webp",
+      "alt": "TruVision 1280 PRO MAX thermal core, front view with the sensor window"
+    },
+    {
+      "src": "recovered/products/images/truvision-1280-pro-max/truevision-core-1280-c.webp",
+      "alt": "TruVision 1280 PRO MAX thermal core, rear view with connector and cooling fins"
+    },
+    {
+      "src": "recovered/products/images/truvision-1280-pro-max/truevision-core-1280-1.webp",
+      "alt": "TruVision 1280 core beside a smaller TruVision core and a 1-euro coin, for scale"
+    }
+  ],
+  "documents": [
+    {
+      "title": "TruVision 1280 Specification",
+      "kind": "datasheet",
+      "access": "request",
+      "file": null
+    },
+    {
+      "title": "TruVision 320 Specification",
+      "kind": "datasheet",
+      "access": "request",
+      "file": null
+    },
+    {
+      "title": "TruVisionPRO Setup 1.1.2.2",
+      "kind": "software",
+      "access": "request",
+      "file": null
+    }
+  ],
+  "related": [
+    "truvision-320-19-kit",
+    "truvision-640-50-kit",
+    "truvision-640-pro",
+    "truvision-640-4-9-kit"
+  ]
+}

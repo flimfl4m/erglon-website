@@ -1,0 +1,147 @@
+{
+  "name": "TruVision 640 PRO",
+  "summary": "Núcleo térmico TruVision 640 PRO: VGA @ 60Hz, 640 × 480, 12 µm, NETD < 20 mK, IA integrada, 64 GB de almacenamiento, 12.5 g, estanco y resistente a impactos. Garantía de 3 años.",
+  "description_md": "El núcleo de cámara térmica TruVision 640 PRO combina imagen térmica avanzada, procesamiento de IA integrado y un diseño robusto de estilo MIL en un formato compacto y de bajo consumo para aplicaciones embebidas y alimentadas por batería. Construido en torno a un sensor térmico de 640 × 480, 12 µm y NETD < 20 mK, conforme a la NDAA, ofrece una calidad de imagen excepcional, una alta sensibilidad térmica y una detección de blancos fiable en todas las condiciones de funcionamiento.\n\nUn acelerador de IA integrado y un ISP térmico avanzado proporcionan mejora de imagen en tiempo real, fusión de sensores, detección de objetos, reconocimiento de blancos y analítica de vídeo inteligente en el borde. El SDK abierto permite personalizar rápidamente el software e integrar algoritmos y funciones específicos de cada misión.\n\nDiseñado para UAV, miras de armas, sistemas portátiles, plataformas robóticas y vigilancia inteligente, el TruVision 640 PRO incluye 64 GB de almacenamiento integrado (ampliable por SDIO) para hasta 4–6 horas de grabación continua. La transmisión y la grabación integradas, las paletas de color configurables, el OSD avanzado, la entrada de alimentación de amplio rango y las interfaces de vídeo USB y analógica facilitan su incorporación a plataformas muy diversas.",
+  "highlights": [
+    "640 × 480 · 12 µm",
+    "NETD < 20 mK",
+    "60 Hz",
+    "64 GB de almacenamiento integrado",
+    "12.5 g",
+    "Garantía de 3 años"
+  ],
+  "specs": [
+    {
+      "title": "Información",
+      "rows": [
+        {
+          "label": "Tipo de detector",
+          "value": "Detector térmico de 12 µm"
+        },
+        {
+          "label": "Frecuencia de imagen",
+          "value": "60 Hz"
+        },
+        {
+          "label": "Tiempo de arranque",
+          "value": "Menos de 3 s"
+        },
+        {
+          "label": "Zoom digital",
+          "value": "1×, 2×, 4×, 8×"
+        },
+        {
+          "label": "Paletas de color",
+          "value": "8 ajustables"
+        },
+        {
+          "label": "Superposición",
+          "value": "Superposición completa integrada"
+        },
+        {
+          "label": "Rango espectral",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Imagen en imagen (PiP)",
+          "value": "Disponible"
+        },
+        {
+          "label": "Transmisión digital HD",
+          "value": "60 fps"
+        },
+        {
+          "label": "Fusión de imágenes",
+          "value": "Fusión de imágenes de 3 vías"
+        },
+        {
+          "label": "Modo de espera",
+          "value": "Disponible"
+        },
+        {
+          "label": "Salida de vídeo",
+          "value": "Analógica o USB (módulo enchufable)"
+        },
+        {
+          "label": "Grabación integrada",
+          "value": "Grabación de vídeo y captura de imágenes"
+        },
+        {
+          "label": "Alimentación externa",
+          "value": "Compatible"
+        },
+        {
+          "label": "Estanco",
+          "value": "Sí"
+        },
+        {
+          "label": "Resistente a impactos",
+          "value": "Sí"
+        },
+        {
+          "label": "Garantía",
+          "value": "3 años"
+        }
+      ]
+    },
+    {
+      "title": "Especificaciones técnicas",
+      "rows": [
+        {
+          "label": "Tipo de detector",
+          "value": "640 × 480 12 µm — VGA @ 60Hz"
+        },
+        {
+          "label": "Rango espectral",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Corrección de no uniformidad",
+          "value": "Obturador integrado con FFC"
+        },
+        {
+          "label": "Zoom digital",
+          "value": "1× – 8× continuo"
+        },
+        {
+          "label": "Encapsulado",
+          "value": "Encapsulado único"
+        },
+        {
+          "label": "Tamaño",
+          "value": "21 × 21 × 20 mm (0.8 × 0.8 × 0.7 in)"
+        },
+        {
+          "label": "Canales de control",
+          "value": "UART, USB, I2C, SDIO"
+        },
+        {
+          "label": "Canales de vídeo",
+          "value": "MIPI DSI, paralelo de 24 bits, USB3.2, MIPI CSI"
+        },
+        {
+          "label": "Peso",
+          "value": "12.5 g"
+        },
+        {
+          "label": "Tensión",
+          "value": "3.3 VDC"
+        },
+        {
+          "label": "NETD",
+          "value": "< 20 mK"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "Núcleo térmico TruVision 640 PRO, vista frontal con la ventana del sensor",
+    "Núcleo térmico TruVision 640 PRO, vista trasera con los conectores"
+  ],
+  "document_titles": [
+    "Manual de usuario de TruVision 640 PRO",
+    "Manual de la utilidad de TruVision 640 PRO",
+    "Instalador de TruVisionPRO 1.1.2.2",
+    "Especificaciones de TruVision 320"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "slug": "svga060",
+  "category": "microdisplays",
+  "sort": 50,
+  "status": "published",
+  "name": "SVGA060",
+  "sku": "SVGA060",
+  "summary": "SVGA060 series: 800×600, 0.6″, 15 µm pixels; basic full color, high-brightness full color or high-brightness single green. Entry-level flagship for high-end observation, sighting and more.",
+  "description_md": "## Product Features\n\n- Support 24bit-RGB, 8/16/24bit-YCbCr, BT.656\n- Ultra-low-power mode for extreme low-power designs\n- PWM dimming mode to keep white balance consistent\n- High contrast, Gamma built-in, adjustable curve\n- With image digital brightness, contrast adjustment function\n- Built-in temperature sensor, can read screen temperature in real time\n- Support image display position adjustment and timing movement function\n- Support image horizontal/vertical mirroring",
+  "highlights": [
+    "800×600 · 0.6″",
+    "15 µm pixel size",
+    "RGB bar",
+    "10000:1 contrast",
+    "25Hz~75Hz",
+    "-45°C~+65°C"
+  ],
+  "specs": [],
+  "tables": [
+    {
+      "title": "Product characteristics",
+      "columns": [
+        "Product series",
+        "OLP060SVC01",
+        "OLP060SVC02",
+        "OLP060SVG01",
+        "OLP060SVC03"
+      ],
+      "rows": [
+        [
+          "Features",
+          "Low power full color",
+          "High brightness full color",
+          "Ultra brightness single green",
+          "Ultra brightness full color"
+        ],
+        [
+          "Resolution",
+          "800×600",
+          "800×600",
+          "800×600",
+          "800×600"
+        ],
+        [
+          "Pixel size",
+          "15µm×15µm",
+          "15µm×15µm",
+          "15µm×15µm",
+          "15µm×15µm"
+        ],
+        [
+          "Display size",
+          "0.6″ (12.0mm×9.0mm)",
+          "0.6″ (12.0mm×9.0mm)",
+          "0.6″ (12.0mm×9.0mm)",
+          "0.6″ (12.0mm×9.0mm)"
+        ],
+        [
+          "Pixel arrangement",
+          "RGB bar",
+          "RGB bar",
+          "RGB bar",
+          "RGB bar"
+        ],
+        [
+          "Brightness uniformity",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Contrast",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Grayscale",
+          "Level 256",
+          "Level 256",
+          "Level 256",
+          "Level 256"
+        ],
+        [
+          "Refresh rate",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz"
+        ],
+        [
+          "Video interface",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R"
+        ],
+        [
+          "Maximum brightness",
+          "300nit",
+          "800nit",
+          "10000nit",
+          "4000nit"
+        ],
+        [
+          "Typical brightness",
+          "100nit",
+          "800nit",
+          "5000nit",
+          "4000nit"
+        ],
+        [
+          "Typical power consumption",
+          "40mW@25Hz",
+          "300mW",
+          "150mW",
+          "360mW"
+        ],
+        [
+          "Supply voltage (Analog)",
+          "+5V",
+          "+5V",
+          "+5V",
+          "+5V"
+        ],
+        [
+          "Supply voltage (Digital)",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V"
+        ],
+        [
+          "Operating temperature",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/svga060/cb0482fb3c1b4b49bb70ac891f94f069.png",
+      "alt": "SVGA060 OLED microdisplay, front view"
+    },
+    {
+      "src": "recovered/products/images/svga060/826f74e4f506310df65e273aa522a807.png",
+      "alt": "SVGA060 OLED microdisplay showing an image, angled view"
+    },
+    {
+      "src": "recovered/products/images/svga060/e6d351133330b3d414b7d54d7a71bd17.jpg",
+      "alt": "SVGA060 OLED microdisplay showing an image, front view"
+    },
+    {
+      "src": "recovered/products/images/svga060/07524a39a57db551d9bf143a7bd2fe9e.png",
+      "alt": "SVGA060 OLED microdisplay, angled rear view of the driver board with its connector"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "sxga060",
+    "hd036",
+    "sxga096",
+    "fhd120"
+  ]
+}

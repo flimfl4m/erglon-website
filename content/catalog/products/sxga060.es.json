@@ -1,0 +1,145 @@
+{
+  "name": "SXGA060",
+  "summary": "Serie SXGA060: 1280×1024, 0.6″, píxeles de 9.3 µm; color normal, color de alto brillo o verde monocromo de alto brillo. Pantallas de alto rendimiento para visualización de gama alta, miras digitales y más.",
+  "description_md": "## Características del producto\n\n- Admite 24bit-RGB y 8/16/24bit-YCbCr\n- Modo de consumo ultrabajo para diseños de consumo extremadamente bajo\n- Función de ajuste digital del brillo y del contraste de la imagen\n- Sensor de temperatura integrado que permite leer la temperatura de la pantalla en tiempo real\n- Ajuste adaptativo del brillo e imagen nítida a temperaturas altas y bajas\n- Compatible con imágenes de baja resolución, que pueden mostrarse en cualquier zona de la pantalla",
+  "highlights": [
+    "1280×1024 · 0.6″",
+    "Tamaño de píxel de 9.3 µm",
+    "RGB en barras",
+    "Contraste 10000:1",
+    "25Hz~75Hz",
+    "-45°C~+65°C"
+  ],
+  "tables": [
+    {
+      "title": "Características del producto",
+      "columns": [
+        "Serie de producto",
+        "OLP060SXCO1",
+        "OLP060SXCO1",
+        "OLP060SXGO1",
+        "OLP060SXGO2"
+      ],
+      "rows": [
+        [
+          "Características",
+          "A todo color, bajo consumo",
+          "A todo color, alto rendimiento",
+          "Verde monocromo, brillo ultraalto",
+          "A todo color, brillo ultraalto"
+        ],
+        [
+          "Resolución",
+          "1280×1024",
+          "1280×1024",
+          "1280×1024",
+          "1280×1024"
+        ],
+        [
+          "Tamaño de píxel",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm"
+        ],
+        [
+          "Tamaño de pantalla",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)"
+        ],
+        [
+          "Disposición de píxeles",
+          "RGB en barras",
+          "RGB en barras",
+          "RGB en barras",
+          "RGB en barras"
+        ],
+        [
+          "Uniformidad de brillo",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Contraste",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Escala de grises",
+          "256 niveles",
+          "256 niveles",
+          "256 niveles",
+          "256 niveles"
+        ],
+        [
+          "Frecuencia de refresco",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz"
+        ],
+        [
+          "Interfaz de vídeo",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656"
+        ],
+        [
+          "Brillo máximo",
+          "300nit",
+          "300nit",
+          "12000nit",
+          "4000nit"
+        ],
+        [
+          "Brillo típico",
+          "100nit",
+          "150nit",
+          "12000nit",
+          "4000nit"
+        ],
+        [
+          "Consumo típico",
+          "70mW@25Hz",
+          "120mW",
+          "280mW",
+          "390mW"
+        ],
+        [
+          "Tensión de alimentación (VDN)",
+          "+5V",
+          "+5V",
+          "+5V",
+          "+5V"
+        ],
+        [
+          "Tensión de alimentación (VDD)",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V"
+        ],
+        [
+          "Temperatura de funcionamiento",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Micropantalla OLED SXGA060, vista frontal",
+    "Micropantalla OLED SXGA060 que muestra una imagen, vista en ángulo",
+    "Micropantalla OLED SXGA060, vista en ángulo",
+    "Micropantalla OLED SXGA060, vista trasera en ángulo de la placa controladora con su conector"
+  ]
+}

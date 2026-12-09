@@ -1,0 +1,146 @@
+{
+  "slug": "truvision-640-9-kit",
+  "category": "thermal-cores",
+  "sort": 60,
+  "status": "published",
+  "name": "TruVision 640-9 Kit",
+  "sku": null,
+  "summary": "Experience unmatched precision on the go with the Erglon TruVision 640-9 Kit. Versatility at your fingertips.",
+  "description_md": "Introducing the Erglon TruVision 640-9 Kit, a thermal imaging solution that sets new standards in performance and versatility. This compact yet robust thermal core is designed to excel in various imaging applications, delivering unmatched precision and adaptability.\n\nWith its diminutive dimensions of 21 × 21 × 29 mm and a lightweight build at just 23 grams, the TruVision 640-9 Kit is engineered for ease of integration and portability, making it the perfect choice for dynamic scenarios.\n\nBoasting a remarkable 640 × 480 pixel array format and a pixel pitch of 12 µm, this thermal core guarantees exceptional image clarity and accuracy. The LWIR spectral range (8 µm – 14 µm) ensures consistent thermal imaging performance across a wide temperature spectrum.\n\nFeaturing a 9mm objective lens, this kit offers an expansive field of view (FoV) measuring 48.90° (H) × 36.67° (V), allowing you to capture comprehensive scenes. The adjustable image orientation and an impressive 1× to 8× digital zoom empower you to focus on specific details with precision.\n\nOne of the standout features is the built-in shutter with FFC (Flat Field Correction) and non-uniformity correction, guaranteeing consistently sharp and accurate images under various conditions. Additionally, each frame includes a full overlay, providing essential information for enhanced situational awareness.\n\nFor seamless control and connectivity, the TruVision 640-9 Kit offers multiple channels, including UART and USB for control, I2C and SDIO for peripheral devices, and analog or CMOS for video output. Whether you need to integrate it into an existing system or operate it as a standalone device, this kit offers flexibility and convenience.\n\nWith an input voltage of 3.3 VDC and a high frame rate of up to 60 Hz, this thermal core provides the power and speed required for demanding thermal imaging tasks. Its reliable performance within a temperature range of -40°C to +85°C and storage capabilities from -50°C to 105°C make it suitable for extreme environmental conditions.\n\nElevate your thermal imaging capabilities with the Erglon TruVision 640-9 Kit. Precision, versatility, and portability come together in this exceptional thermal core, making it the ultimate choice for those who demand the best in thermal imaging technology.",
+  "highlights": [
+    "640 × 480 · 12 µm",
+    "9 mm lens · FoV 48.90° × 36.67°",
+    "1× – 8× digital zoom",
+    "Up to 60 Hz",
+    "21 × 21 × 29 mm",
+    "23 g"
+  ],
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        {
+          "label": "Pixel Pitch",
+          "value": "12 µm"
+        },
+        {
+          "label": "Dimensions",
+          "value": "21 × 21 × 29 mm"
+        },
+        {
+          "label": "Weight",
+          "value": "23 gr."
+        },
+        {
+          "label": "Objective lens",
+          "value": "9mm"
+        },
+        {
+          "label": "FoV [H × V]",
+          "value": "48.90° (H) × 36.67° (V)"
+        },
+        {
+          "label": "Array format",
+          "value": "640 × 480"
+        },
+        {
+          "label": "Spectral Range",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Digital Zoom",
+          "value": "1× – 8×"
+        },
+        {
+          "label": "Frame Rate",
+          "value": "Up to 60 Hz"
+        },
+        {
+          "label": "Output Video Resolution",
+          "value": "NTSC/PAL"
+        },
+        {
+          "label": "Image Orientation",
+          "value": "Adjustable"
+        },
+        {
+          "label": "Non-Uniformity Correction",
+          "value": "Built in shutter with FFC"
+        },
+        {
+          "label": "Symbol overlay",
+          "value": "Full overlay each frame"
+        },
+        {
+          "label": "Operating Temp. Range",
+          "value": "-40°C to +85°C"
+        },
+        {
+          "label": "Storage Temp. Range",
+          "value": "-50°C to 105°C"
+        }
+      ]
+    },
+    {
+      "title": "Interfaces",
+      "rows": [
+        {
+          "label": "Control Channels",
+          "value": "UART or USB"
+        },
+        {
+          "label": "Peripheral Channels",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Video Channels",
+          "value": "Analog or CMOS"
+        },
+        {
+          "label": "Input Voltage",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "video_url": null,
+  "fov": {
+    "h": 48.9,
+    "v": 36.67
+  },
+  "images": [
+    {
+      "src": "recovered/products/images/truvision-640-9-kit/ThruVision-9mm-Kit-side-view-smaller.webp",
+      "alt": "TruVision 640-9 Kit, thermal core with 9 mm lens, side view"
+    },
+    {
+      "src": "recovered/products/images/truvision-640-9-kit/ThruVision-9mm-Kit-front-view-smaller.webp",
+      "alt": "TruVision 640-9 Kit, front view of the 9 mm lens"
+    },
+    {
+      "src": "recovered/products/images/truvision-640-9-kit/ThruVision-9mm-Kit-top-view-smaller.webp",
+      "alt": "TruVision 640-9 Kit, thermal core with 9 mm lens, top view"
+    }
+  ],
+  "documents": [
+    {
+      "title": "TruVision 320 Specification",
+      "kind": "datasheet",
+      "access": "request",
+      "file": null
+    },
+    {
+      "title": "TruVisionPRO Setup 1.1.2.2",
+      "kind": "software",
+      "access": "request",
+      "file": null
+    }
+  ],
+  "related": [
+    "truvision-320-19-kit",
+    "truvision-640-4-9-kit",
+    "truvision-640",
+    "truvision-320"
+  ]
+}

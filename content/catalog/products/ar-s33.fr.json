@@ -1,0 +1,19 @@
+{
+  "name": "AR S33",
+  "summary": "SoC pour les marchés de l’imagerie thermique et du bas niveau de lumière : quadricœur A53, 3.2 TOPs, unité de traitement d’image thermique, ISP bas niveau de lumière 4K. Pour les conceptions thermiques et bas niveau de lumière, bispectrales ou monospectrales.",
+  "description_md": "## Caractéristiques du produit\n\n- **CPU :** quadricœur A53\n- **ISP d’imagerie thermique :** prise en charge de la résolution 256\n- **ISP de vision bas niveau de lumière :** 4K@30 (Gen2)\n- **DSP :** CEVA XM6\n- **Unité de traitement neuronal :** NPU 3.2 Tops (Gen2)\n- **Interfaces :** 4× entrée MIPI + 1× sortie MIPI",
+  "highlights": [
+    "CPU quadricœur A53",
+    "NPU 3.2 TOPs",
+    "DSP CEVA XM6",
+    "ISP vision bas niveau de lumière 4K@30",
+    "Imagerie thermique bispectrale et monospectrale",
+    "4× entrée MIPI + 1× sortie MIPI"
+  ],
+  "image_alts": [
+    "Boîtier du système sur puce Artosyn ARS33"
+  ],
+  "document_titles": [
+    "Présentation Artosyn de la vision nocturne thermique"
+  ]
+}

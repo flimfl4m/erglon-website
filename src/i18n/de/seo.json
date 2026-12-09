@@ -1,0 +1,15 @@
+{
+  "siteName": "ERGLON",
+  "home": { "title": "ERGLON | Wärmebild- & Edge-KI-Komponenten aus EU/NATO", "description": "Intelligente EO/IR-Bildgebungskomponenten und Edge-KI-Technologien aus Europa – für UAV, C-UAS, Verteidigung und autonome Systeme. NDAA-konform, offenes SDK." },
+  "about": { "title": "Über uns | ERGLON", "description": "ERGLON fertigt in Europa intelligente EO/IR-Bildgebungskomponenten und Edge-KI-Technologien für UAV, C-UAS, Verteidigung, Überwachung und autonome Systeme." },
+  "products": { "title": "Wärmebildkerne, Edge-KI-Prozessoren & Mikrodisplays | ERGLON", "description": "TruVision LWIR-Wärmebildkerne und -Kits, Edge-KI-Prozessor ERG1045, Medienprozessoren, OLED- und FLCOS-Mikrodisplays. Angebot für Ihr OEM-Projekt anfordern." },
+  "product": { "title": "{name} — {category} | ERGLON" },
+  "oled": { "title": "oLED-Displays | ERGLON", "description": "oLED-Mikrodisplays im Vergleich zu LCD: Bildqualität, Reaktionszeit, Energieeffizienz und Lebensdauer – und die Mikrodisplays, die ERGLON liefert." },
+  "processors": { "title": "Medienprozessoren der nächsten Generation | ERGLON", "description": "Medienprozessoren für anspruchsvolle Bildgebungs- und Multimedia-Anwendungen: Hardwarebeschleunigung, KI, geringe Leistungsaufnahme, Konnektivität, Sicherheit." },
+  "news": { "title": "Aktuelles, Einblicke und Förderprojekte | ERGLON", "description": "Unternehmensnachrichten und Veranstaltungen von ERGLON sowie die Bekanntmachungen zu seinen EU-geförderten Projekten." },
+  "post": { "title": "{title} | ERGLON" },
+  "contact": { "title": "Kontakt | ERGLON", "description": "Telefon +359 (898) 612-354, E-Mail info@erglon.com oder Nachricht an ERGLON: zu Wärmebildkernen, Edge-KI-Prozessoren oder Ihrem OEM-Projekt." },
+  "terms": { "title": "Allgemeine Verkaufsbedingungen | ERGLON", "description": "Die Bedingungen, zu denen ERGLON seine Produkte verkauft." },
+  "privacy": { "title": "Datenschutzerklärung | ERGLON", "description": "Wie ERGLON personenbezogene Daten erhebt, verwendet und schützt." },
+  "notFound": { "title": "Seite nicht gefunden | ERGLON", "description": "Die gesuchte Seite existiert nicht oder wurde verschoben." }
+}

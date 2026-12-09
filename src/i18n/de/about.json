@@ -1,0 +1,36 @@
+{
+  "eyebrow": "Über Erglon Group LTD",
+  "title": "Intelligente Bildgebung aus Europa",
+  "lead": "ERGLON ist ein europäischer Hersteller intelligenter EO/IR-Bildgebungskomponenten und Edge-KI-Technologien für UAV, C-UAS, Verteidigung, Überwachung und autonome Systeme.",
+  "imageAlt": "Wärmebildprodukte von ERGLON",
+  "image2Alt": "Entwicklung bei ERGLON",
+  "expertise": {
+    "eyebrow": "Unsere Kompetenz",
+    "items": [
+      { "title": "Moderne EO/IR-Bildgebung", "text": "ERGLON entwickelt kompakte LWIR-, SWIR-, NIR- und multispektrale Bildgebungskomponenten für UAV, C-UAS, Verteidigung, Überwachung und autonome Systeme. Unsere Wärmebildkerne vereinen hochempfindliche Detektoren, leistungsfähige ISP-Verarbeitung, offene Schnittstellen und Edge-KI in kompakten Low-SWaP-Architekturen, optimiert für die OEM-Integration." },
+      { "title": "Bildgebung, Verarbeitung & Edge-KI", "text": "ERGLON vereint Bildgebung, Verarbeitung und Edge-Intelligenz in kompakten, OEM-fähigen Architekturen. Von Wärmebild- und Multispektralsensoren bis zu moderner Bildverarbeitung und Onboard-KI: Unsere Technologien sind für anspruchsvolle Anwendungen ausgelegt, bei denen Größe, Gewicht, Leistungsaufnahme und Echtzeitleistung zählen." },
+      { "title": "Engineering für die OEM-Integration", "text": "Unsere Bildgebungskomponenten sind für die Integration in einsatzkritische Systeme konzipiert. Wir setzen auf kompakte Formfaktoren, Low-SWaP-Architekturen, zuverlässige Schnittstellen und serienreife Lösungen, mit denen unsere Kunden ihre eigenen Plattformen entwickeln und skalieren können." }
+    ]
+  },
+  "why": {
+    "eyebrow": "Warum Erglon?",
+    "items": [
+      { "title": "Europäische Lieferkette", "text": "Europäische Fertigung und Lieferung intelligenter Bildgebungskomponenten." },
+      { "title": "NDAA-konforme Lösungen", "text": "Bildgebungstechnologien für Verteidigungs- und Sicherheitsanwendungen." },
+      { "title": "Offene Integration", "text": "Offene SDKs und Schnittstellen für OEM-Integration und kundenspezifische Anpassung." },
+      { "title": "Schnelle Produktion & kurze Lieferzeiten", "text": "Skalierbare Produktionskapazitäten für Kunden, die eine schnellere Verfügbarkeit benötigen." }
+    ]
+  },
+  "vision": {
+    "eyebrow": "Unsere Vision",
+    "quotes": [
+      "ERGLON baut eine europäische Plattform für intelligente Bildgebung auf, die Sensorik, Verarbeitung und Edge-KI für die nächste Generation autonomer Systeme sowie Verteidigungs- und Sicherheitssysteme verbindet.",
+      "Unser Ziel ist es, OEMs moderne Bildgebung durch kompakte Architekturen, offene Integration, skalierbare Produktion und schnelle Lieferung leichter zugänglich zu machen."
+    ]
+  },
+  "build": {
+    "eyebrow": "Mit ERGLON entwickeln",
+    "text": "Von der Wärmebild- und Multispektralbildgebung bis zur Edge-KI-Verarbeitung: ERGLON liefert die Technologien und den Engineering-Support, die Sie für bildgebende Systeme der nächsten Generation benötigen.",
+    "cta": "Kontakt aufnehmen"
+  }
+}

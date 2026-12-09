@@ -1,0 +1,15 @@
+{
+  "siteName": "ERGLON",
+  "home": { "title": "ERGLON | Componenti UE/NATO per imaging termico ed edge AI", "description": "Produttore europeo di componenti intelligenti per l’imaging EO/IR e tecnologie edge AI per UAV, C-UAS, difesa e sistemi autonomi. Conformi NDAA, SDK aperto." },
+  "about": { "title": "Chi siamo | ERGLON", "description": "ERGLON è un produttore europeo di componenti per l’imaging EO/IR e di tecnologie edge AI per UAV, C-UAS, difesa, sorveglianza e sistemi autonomi." },
+  "products": { "title": "Core termici, processori edge AI e microdisplay | ERGLON", "description": "Core termici LWIR e kit TruVision, processore edge AI ERG1045, processori multimediali, microdisplay OLED e FLCOS. Preventivi per progetti OEM." },
+  "product": { "title": "{name} — {category} | ERGLON" },
+  "oled": { "title": "Display oLED | ERGLON", "description": "Microdisplay oLED e LCD a confronto: qualità d’immagine, tempo di risposta, efficienza energetica e durata. E i microdisplay forniti da ERGLON." },
+  "processors": { "title": "Processori multimediali di nuova generazione | ERGLON", "description": "Processori multimediali per applicazioni di imaging e multimediali esigenti: accelerazione hardware, IA, basso consumo, connettività e sicurezza." },
+  "news": { "title": "Notizie, approfondimenti e progetti finanziati | ERGLON", "description": "Notizie ed eventi di ERGLON e comunicazioni sui progetti dell’azienda finanziati dall’UE." },
+  "post": { "title": "{title} | ERGLON" },
+  "contact": { "title": "Contatti | ERGLON", "description": "Chiamate il +359 (898) 612-354, scrivete a info@erglon.com o inviate un messaggio a ERGLON su core termici, processori edge AI o progetti OEM." },
+  "terms": { "title": "Condizioni generali di vendita | ERGLON", "description": "Le condizioni generali alle quali ERGLON vende i propri prodotti." },
+  "privacy": { "title": "Informativa privacy | ERGLON", "description": "Come ERGLON raccoglie, utilizza e protegge i dati personali." },
+  "notFound": { "title": "Pagina non trovata | ERGLON", "description": "La pagina che cercate non esiste o è stata spostata." }
+}

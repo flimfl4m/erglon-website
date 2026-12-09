@@ -1,0 +1,29 @@
+{
+  "eyebrow": "Blick in den Kern",
+  "title": "Erfassen. Verarbeiten. Verstehen.",
+  "lead": "Scrollen Sie, um den Wärmebildkern TruVision 640 PRO Schicht für Schicht zu zerlegen – vom Objektiv bis zu den Schnittstellen.",
+  "caption": "Schematische Explosionsansicht",
+  "listLabel": "Bauteile des Kerns, von vorn nach hinten",
+  "stillAlt": "Schematische Explosionsansicht des Wärmebildkerns TruVision 640 PRO, die Bauteile entlang der optischen Achse auseinandergezogen",
+  "assembledAlt": "Wärmebildkern TruVision 640 PRO, montiert",
+  "stages": [
+    { "key": "sense", "index": "01", "title": "Erfassen", "caption": "Bildgebung: LWIR / SWIR / NIR / CMOS", "text": "Hochempfindliche LWIR-Detektoren mit 12 µm Pixelabstand und NETD unter 20 mK, ergänzt durch SWIR-, NIR- und CMOS-Bildgebung." },
+    { "key": "process", "index": "02", "title": "Verarbeiten", "caption": "ERG1045 Edge-KI-/Bildprozessor", "text": "Leistungsfähige ISP-Verarbeitung und Onboard-KI machen aus Sensorrohdaten optimiertes Echtzeitvideo mit 60 Hz – in einer kompakten Low-SWaP-Architektur." },
+    { "key": "understand", "index": "03", "title": "Verstehen", "caption": "Pixel Lock / NPU Lock / Verfolgung / Erkennung / Fusion", "text": "Pixel Lock hält ein Ziel präzise und kontinuierlich aufgeschaltet. NPU Lock ergänzt Erkennung und Klassifizierung durch Onboard-KI." }
+  ],
+  "parts": [
+    { "key": "optics", "title": "LWIR-Optik", "text": "Kits mit Objektiven von 4.9 mm, 9 mm, 19 mm und 50 mm" },
+    { "key": "shutter", "title": "Integrierter Shutter mit FFC", "text": "Ungleichförmigkeitskorrektur im Kern" },
+    { "key": "detector", "title": "LWIR-Detektor", "text": "640 × 480, 12 µm Pixelabstand, NETD < 20 mK, 8 µm – 14 µm" },
+    { "key": "isp", "title": "Wärmebild-ISP und KI-Beschleuniger", "text": "Bildverbesserung, Sensorfusion, Objektdetektion und Zielerkennung in Echtzeit am Edge" },
+    { "key": "storage", "title": "64 GB interner Speicher", "text": "Erweiterbar über SDIO: bis zu 4–6 Stunden Daueraufzeichnung" },
+    { "key": "interfaces", "title": "Schnittstellen", "text": "USB- und Analogvideo, Weitbereichs-Spannungseingang, offenes SDK" },
+    { "key": "body", "title": "Robustes Design im MIL-Stil", "text": "Kompakt, stromsparend, wasserdicht und stoßfest, 12.5 g" }
+  ],
+  "feed": {
+    "label": "Sensorbild",
+    "status": "Erfasst",
+    "caption": "Pixel Lock / NPU Lock / Verfolgung / Erkennung / Fusion"
+  },
+  "cta": "Zum TruVision 640 PRO"
+}

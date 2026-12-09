@@ -1,0 +1,107 @@
+{
+  "name": "HD036",
+  "summary": "Microdisplay OLED su silicio: 1280×720, 0.36″, pixel da 6.3 µm; a colori ad alta luminosità, bicolore rosso e verde o verde monocromatico. Luminosità eccezionale, ampia gamma cromatica; modello di punta per l’AR di fascia alta.",
+  "description_md": "## Caratteristiche del prodotto\n\n- Elevata luminosità di 4000nit, contrasto elevato, ampia gamma cromatica\n- Elevata densità di pixel di 4030PPI, struttura dei pixel Real-RGB\n- Basso consumo, ridotta generazione di calore, design facilmente miniaturizzabile\n- Interfaccia LVDS, compatibile con il formato video standard VESA/JEIDA\n- Funzione di regolazione digitale della luminosità e del contrasto dell’immagine\n- Sensore di temperatura integrato per la lettura in tempo reale della temperatura dello schermo\n- Regolazione adattiva della luminosità per mantenerne la stabilità\n- Supporto della specchiatura orizzontale/verticale dell’immagine e della regolazione libera della posizione di visualizzazione",
+  "highlights": [
+    "1280×720 · 0.36″",
+    "Dimensione pixel 6.3 µm",
+    "Densità di pixel 4030PPI",
+    "Luminosità elevata: 4000nit",
+    "Interfaccia LVDS",
+    "25Hz~90Hz"
+  ],
+  "tables": [
+    {
+      "title": "Caratteristiche tecniche",
+      "columns": [
+        "Serie prodotto",
+        "GZ036PCC02",
+        "GZ036PCH02"
+      ],
+      "rows": [
+        [
+          "Caratteristiche",
+          "A colori, altissima luminosità",
+          "Bicolore rosso e verde, altissima luminosità"
+        ],
+        [
+          "Risoluzione massima",
+          "1280×720",
+          "1280×720"
+        ],
+        [
+          "Dimensione pixel",
+          "6.3µm×6.3µm",
+          "6.3µm×6.3µm"
+        ],
+        [
+          "Dimensioni del display",
+          "0.36″ (8.06mm×4.54mm)",
+          "0.36″ (8.06mm×4.54mm)"
+        ],
+        [
+          "Disposizione dei pixel",
+          "RGB esagonale",
+          "RGB esagonale"
+        ],
+        [
+          "Uniformità di luminosità",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Contrasto",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Scala di grigi",
+          "256 livelli",
+          "256 livelli"
+        ],
+        [
+          "Frequenza di aggiornamento",
+          "25Hz~90Hz",
+          "25Hz~90Hz"
+        ],
+        [
+          "Formato del segnale video in ingresso",
+          "LVDS",
+          "LVDS"
+        ],
+        [
+          "Intervallo di luminosità massima",
+          "3000nit~5000nit",
+          "8000nit~12000nit"
+        ],
+        [
+          "Luminosità tipica",
+          "4000nit",
+          "10000nit"
+        ],
+        [
+          "Consumo tipico",
+          "260mW",
+          "260mW"
+        ],
+        [
+          "Tensione di alimentazione",
+          "+1.8V, +6V, -6V",
+          "+1.8V, +6V, -6V"
+        ],
+        [
+          "Temperatura di esercizio",
+          "-20°C~+65°C",
+          "-20°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Microdisplay OLED HD036 sul cavo flessibile, con un’immagine visualizzata, vista in prospettiva",
+    "Microdisplay OLED HD036 sul cavo flessibile, vista posteriore",
+    "Microdisplay OLED HD036 sul cavo flessibile, vista frontale",
+    "Microdisplay OLED HD036 sul cavo flessibile, vista frontale in prospettiva",
+    "Microdisplay OLED HD036 sul cavo flessibile, vista posteriore in prospettiva"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "AR 9321",
+  "summary": "SoC pour la sécurité professionnelle d’entrée de gamme, la sécurité générale et l’électronique grand public : quadricœur A53, NPU INT8 2.5 TOPs, ISP 5MP @30fps de niveau vidéosurveillance, encodage H.264/265.",
+  "highlights": [
+    "CPU quadricœur A53",
+    "NPU INT8 2.5 TOPs",
+    "ISP 5MP @30fps",
+    "Encodage H.264/265"
+  ],
+  "image_alts": [
+    "Boîtier du système sur puce Artosyn AR9321"
+  ],
+  "document_titles": [
+    "Présentation Artosyn de la vision nocturne thermique"
+  ]
+}

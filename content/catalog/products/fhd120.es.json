@@ -1,0 +1,78 @@
+{
+  "name": "FHD120",
+  "summary": "Alto brillo, amplia gama de colores y alta resolución: una solución de nueva generación desarrollada por GZOT para el mercado de AR/VR, ideal para dispositivos montados en la cabeza y otras pantallas cercanas al ojo.",
+  "description_md": "## Características del producto\n\n- Alto brillo, alto contraste y amplia gama de colores\n- Interfaz LVDS dual, compatible con el formato de vídeo estándar VESA/JEIDA\n- Admite el protocolo serie universal I2C, la configuración en línea del desplazamiento de la imagen, la visualización en espejo y el ajuste de brillo/contraste\n- Sensor de temperatura integrado que permite la calibración automática temperatura-brillo-gamma para mantener una visualización constante en todo el rango de temperatura\n- Función de atenuación en modo PWM integrada, que garantiza la constancia de la temperatura de color y de la gamma en todo el rango de brillo",
+  "highlights": [
+    "Verde: 3840×2160",
+    "Color: 1920×1080",
+    "1.2″ de diagonal",
+    "LVDS dual",
+    "60Hz",
+    "1.8V, 3.3V, 5V"
+  ],
+  "tables": [
+    {
+      "title": "Características del producto",
+      "columns": [
+        "Tipo",
+        "Verde",
+        "Color"
+      ],
+      "rows": [
+        [
+          "Resolución",
+          "3840×2160",
+          "1920×1080"
+        ],
+        [
+          "Píxeles de reserva",
+          "3880×2200",
+          "1940×1100"
+        ],
+        [
+          "Tamaño de subpíxel",
+          "6.9µm×6.9µm",
+          "13.8µm×13.8µm"
+        ],
+        [
+          "Disposición de píxeles",
+          "RGB cuadrada",
+          "RGBW"
+        ],
+        [
+          "Área de visualización",
+          "26.77mm×15.18mm (diagonal de 1.2″)",
+          "26.77mm×15.18mm (diagonal de 1.2″)"
+        ],
+        [
+          "Dimensiones de la estructura",
+          "31.6mm×25.8mm×4.3mm",
+          "31.6mm×25.8mm×4.3mm"
+        ],
+        [
+          "Frecuencia de refresco típica",
+          "60Hz",
+          "60Hz"
+        ],
+        [
+          "Brillo máximo",
+          "16000 cd/m²",
+          "5000 cd/m²"
+        ],
+        [
+          "Tensión",
+          "1.8V, 3.3V, 5V",
+          "1.8V, 3.3V, 5V"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Micropantalla OLED FHD120 que muestra una imagen en color, vista en ángulo",
+    "Micropantalla OLED FHD120, vista trasera de la placa con dos conectores",
+    "Micropantalla OLED FHD120 que muestra una imagen en color, vista frontal",
+    "Micropantalla OLED FHD120 que muestra una imagen en verde, vista en ángulo",
+    "Micropantalla OLED FHD120 que muestra una imagen en verde, vista frontal",
+    "Micropantalla OLED FHD120, vista trasera en ángulo de la placa"
+  ]
+}

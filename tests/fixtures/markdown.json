@@ -1,0 +1,1003 @@
+[
+ {
+  "name": "empty",
+  "md": "",
+  "html": ""
+ },
+ {
+  "name": "paragraph",
+  "md": "A thermal core for OEM integration.",
+  "html": "<p>A thermal core for OEM integration.</p>"
+ },
+ {
+  "name": "two paragraphs",
+  "md": "First paragraph.\n\nSecond paragraph.",
+  "html": "<p>First paragraph.</p>\n<p>Second paragraph.</p>"
+ },
+ {
+  "name": "line break",
+  "md": "Line one\nLine two",
+  "html": "<p>Line one<br>Line two</p>"
+ },
+ {
+  "name": "heading",
+  "md": "## Applications\nUAV payloads and C-UAS.",
+  "html": "<h3>Applications</h3>\n<p>UAV payloads and C-UAS.</p>"
+ },
+ {
+  "name": "heading level 2",
+  "md": "## Overview\n\nText.",
+  "heading": 2,
+  "html": "<h2>Overview</h2>\n<p>Text.</p>"
+ },
+ {
+  "name": "heading level 4",
+  "md": "## Overview",
+  "heading": 4,
+  "html": "<h4>Overview</h4>"
+ },
+ {
+  "name": "bullets",
+  "md": "- 640×512 resolution\n- 12 µm pixel pitch\n- <20 mK NETD",
+  "html": "<ul><li>640×512 resolution</li><li>12 µm pixel pitch</li><li>&lt;20 mK NETD</li></ul>"
+ },
+ {
+  "name": "list then paragraph",
+  "md": "- one\n- two\nAfter the list.",
+  "html": "<ul><li>one</li><li>two</li></ul>\n<p>After the list.</p>"
+ },
+ {
+  "name": "paragraph then list",
+  "md": "Before the list.\n- one\n- two",
+  "html": "<p>Before the list.</p>\n<ul><li>one</li><li>two</li></ul>"
+ },
+ {
+  "name": "bold",
+  "md": "This is **very** important and **this too**.",
+  "html": "<p>This is <strong>very</strong> important and <strong>this too</strong>.</p>"
+ },
+ {
+  "name": "https link",
+  "md": "See [the datasheet](https://example.com/a.pdf).",
+  "html": "<p>See <a href=\"https://example.com/a.pdf\" rel=\"noopener noreferrer\">the datasheet</a>.</p>"
+ },
+ {
+  "name": "relative link",
+  "md": "Read [the note](/oled-microdisplays/) first.",
+  "html": "<p>Read <a href=\"/oled-microdisplays/\">the note</a> first.</p>"
+ },
+ {
+  "name": "mailto and tel",
+  "md": "[Email](mailto:info@erglon.com) or [call](tel:+359898612354).",
+  "html": "<p><a href=\"mailto:info@erglon.com\">Email</a> or <a href=\"tel:+359898612354\">call</a>.</p>"
+ },
+ {
+  "name": "javascript link stays text",
+  "md": "[click](javascript:alert(1))",
+  "html": "<p>[click](javascript:alert(1))</p>"
+ },
+ {
+  "name": "protocol-relative stays text",
+  "md": "[x](//evil.example/)",
+  "html": "<p>[x](//evil.example/)</p>"
+ },
+ {
+  "name": "http stays text",
+  "md": "[x](http://example.com/)",
+  "html": "<p>[x](http://example.com/)</p>"
+ },
+ {
+  "name": "html escaped",
+  "md": "<script>alert(\"x\")</script> & <b>bold</b>",
+  "html": "<p>&lt;script&gt;alert(&quot;x&quot;)&lt;/script&gt; &amp; &lt;b&gt;bold&lt;/b&gt;</p>"
+ },
+ {
+  "name": "quotes escaped",
+  "md": "It's \"quoted\".",
+  "html": "<p>It&#039;s &quot;quoted&quot;.</p>"
+ },
+ {
+  "name": "ampersand in url",
+  "md": "[q](https://example.com/?a=1&b=2)",
+  "html": "<p><a href=\"https://example.com/?a=1&amp;b=2\" rel=\"noopener noreferrer\">q</a></p>"
+ },
+ {
+  "name": "quote in url",
+  "md": "[q](https://example.com/\"onmouseover=\"x)",
+  "html": "<p><a href=\"https://example.com/&quot;onmouseover=&quot;x\" rel=\"noopener noreferrer\">q</a></p>"
+ },
+ {
+  "name": "crlf",
+  "md": "One\r\nTwo\r\n\r\nThree\rFour",
+  "html": "<p>One<br>Two</p>\n<p>Three<br>Four</p>"
+ },
+ {
+  "name": "trailing whitespace",
+  "md": "Text  \t\n\n## Head  \n- item \t",
+  "html": "<p>Text</p>\n<h3>Head</h3>\n<ul><li>item</li></ul>"
+ },
+ {
+  "name": "indented lines",
+  "md": "   Indented\n\t- tab bullet\n  ## spaced heading",
+  "html": "<p>Indented</p>\n<ul><li>tab bullet</li></ul>\n<h3>spaced heading</h3>"
+ },
+ {
+  "name": "h3 is text",
+  "md": "### Not a heading\n# Not either",
+  "html": "<p>### Not a heading<br># Not either</p>"
+ },
+ {
+  "name": "hash without space",
+  "md": "##Tight",
+  "html": "<p>##Tight</p>"
+ },
+ {
+  "name": "dash without space",
+  "md": "-item\n--double",
+  "html": "<p>-item<br>--double</p>"
+ },
+ {
+  "name": "empty heading and bullet",
+  "md": "## \n- ",
+  "html": "<p>##<br>-</p>"
+ },
+ {
+  "name": "many blank lines",
+  "md": "\n\n\nA\n\n\n\nB\n\n",
+  "html": "<p>A</p>\n<p>B</p>"
+ },
+ {
+  "name": "bold with star inside",
+  "md": "**a*b** and **unclosed",
+  "html": "<p>**a*b<strong> and </strong>unclosed</p>"
+ },
+ {
+  "name": "bold across lines",
+  "md": "**start\nend**",
+  "html": "<p>**start<br>end**</p>"
+ },
+ {
+  "name": "label with bracket",
+  "md": "[a [b] c](https://example.com/)",
+  "html": "<p>[a [b] c](https://example.com/)</p>"
+ },
+ {
+  "name": "space in url",
+  "md": "[x](https://example.com/a b)",
+  "html": "<p>[x](https://example.com/a b)</p>"
+ },
+ {
+  "name": "tel with spaces is text",
+  "md": "[call](tel:+359 898 612 354)",
+  "html": "<p>[call](tel:+359 898 612 354)</p>"
+ },
+ {
+  "name": "bold link",
+  "md": "**[bold link](https://example.com/)**",
+  "html": "<p><strong><a href=\"https://example.com/\" rel=\"noopener noreferrer\">bold link</a></strong></p>"
+ },
+ {
+  "name": "link with bold label",
+  "md": "[**b**](/products/)",
+  "html": "<p><a href=\"/products/\"><strong>b</strong></a></p>"
+ },
+ {
+  "name": "cyrillic",
+  "md": "## Термални ядра\nПроизводител на **оптоелектроника** — [повече](/bg/products/).",
+  "html": "<h3>Термални ядра</h3>\n<p>Производител на <strong>оптоелектроника</strong> — <a href=\"/bg/products/\">повече</a>.</p>"
+ },
+ {
+  "name": "ukrainian",
+  "md": "- Інтеграція ґрунтується на їхніх даних\n- Єдиний модуль",
+  "html": "<ul><li>Інтеграція ґрунтується на їхніх даних</li><li>Єдиний модуль</li></ul>"
+ },
+ {
+  "name": "byte 0x85 in url",
+  "md": "[Ņ](https://example.com/Ņ)",
+  "html": "<p><a href=\"https://example.com/Ņ\" rel=\"noopener noreferrer\">Ņ</a></p>"
+ },
+ {
+  "name": "nbsp and line separator",
+  "md": "## Not heading\n## Head tail\n - nbsp bullet\n- item ",
+  "html": "<p>## Not heading</p>\n<h3>Head tail</h3>\n<p> - nbsp bullet</p>\n<ul><li>item </li></ul>"
+ },
+ {
+  "name": "bom and nel",
+  "md": "﻿## After BOM\nAB",
+  "html": "<p>﻿## After BOM<br>AB</p>"
+ },
+ {
+  "name": "emoji",
+  "md": "- 🔥 heat\n\n**🎯** lock",
+  "html": "<ul><li>🔥 heat</li></ul>\n<p><strong>🎯</strong> lock</p>"
+ },
+ {
+  "name": "nested bullets flatten",
+  "md": "- a\n  - b\n    - c",
+  "html": "<ul><li>a</li><li>b</li><li>c</li></ul>"
+ },
+ {
+  "name": "unicode spaces in url",
+  "md": "[x](https://example.com/a b)",
+  "html": "<p><a href=\"https://example.com/a b\" rel=\"noopener noreferrer\">x</a></p>"
+ },
+ {
+  "name": "dollar signs",
+  "md": "**$1** costs [$&](/x$1/)",
+  "html": "<p><strong>$1</strong> costs <a href=\"/x$1/\">$&amp;</a></p>"
+ },
+ {
+  "name": "product: link url with stars",
+  "md": "[a](/x**b**)",
+  "html": "<p><a href=\"/x**b**\">a</a></p>"
+ },
+ {
+  "name": "product: bold across link boundary",
+  "md": "**a [b** c](/x/) d**",
+  "html": "<p><strong>a <a href=\"/x/\">b** c</a> d</strong></p>"
+ },
+ {
+  "name": "product: em markers stay text",
+  "md": "a *b* c",
+  "html": "<p>a *b* c</p>"
+ },
+ {
+  "name": "news: empty",
+  "profile": "news",
+  "md": "",
+  "html": "",
+  "text": "",
+  "excerpt": ""
+ },
+ {
+  "name": "news: h2 and h3",
+  "profile": "news",
+  "md": "## Section\n### Sub\nText.",
+  "html": "<h2>Section</h2>\n<h3>Sub</h3>\n<p>Text.</p>",
+  "text": "Section Sub Text.",
+  "excerpt": "Section Sub Text."
+ },
+ {
+  "name": "news: h4 and h1 are text",
+  "profile": "news",
+  "md": "#### Four\n# One\n##Tight",
+  "html": "<p>#### Four<br># One<br>##Tight</p>",
+  "text": "#### Four # One ##Tight",
+  "excerpt": "#### Four # One ##Tight"
+ },
+ {
+  "name": "news: paragraph line break",
+  "profile": "news",
+  "md": "Line one\nLine two\n\nNext",
+  "html": "<p>Line one<br>Line two</p>\n<p>Next</p>",
+  "text": "Line one Line two Next",
+  "excerpt": "Line one Line two Next"
+ },
+ {
+  "name": "news: ordered list",
+  "profile": "news",
+  "md": "1. one\n2. two\n10. ten",
+  "html": "<ol><li>one</li><li>two</li><li>ten</li></ol>",
+  "text": "one two ten",
+  "excerpt": "one two ten"
+ },
+ {
+  "name": "news: ordered number ignored",
+  "profile": "news",
+  "md": "3. three\n7. seven",
+  "html": "<ol><li>three</li><li>seven</li></ol>",
+  "text": "three seven",
+  "excerpt": "three seven"
+ },
+ {
+  "name": "news: ul then ol",
+  "profile": "news",
+  "md": "- a\n- b\n1. c\n2. d\n- e",
+  "html": "<ul><li>a</li><li>b</li></ul>\n<ol><li>c</li><li>d</li></ol>\n<ul><li>e</li></ul>",
+  "text": "a b c d e",
+  "excerpt": "a b c d e"
+ },
+ {
+  "name": "news: list then paragraph",
+  "profile": "news",
+  "md": "1. one\nAfter.",
+  "html": "<ol><li>one</li></ol>\n<p>After.</p>",
+  "text": "one After.",
+  "excerpt": "one After."
+ },
+ {
+  "name": "news: number without space is text",
+  "profile": "news",
+  "md": "1.5 million\n2.\n3) three",
+  "html": "<p>1.5 million<br>2.<br>3) three</p>",
+  "text": "1.5 million 2. 3) three",
+  "excerpt": "1.5 million 2. 3) three"
+ },
+ {
+  "name": "news: em and strong",
+  "profile": "news",
+  "md": "A *quiet* and **loud** and ***both*** word.",
+  "html": "<p>A <em>quiet</em> and <strong>loud</strong> and <em><strong>both</strong></em> word.</p>",
+  "text": "A quiet and loud and both word.",
+  "excerpt": "A quiet and loud and both word."
+ },
+ {
+  "name": "news: em inside strong label",
+  "profile": "news",
+  "md": "**Bold with *em* inside**",
+  "html": "<p>**Bold with <em>em</em> inside**</p>",
+  "text": "**Bold with em inside**",
+  "excerpt": "**Bold with em inside**"
+ },
+ {
+  "name": "news: lone star",
+  "profile": "news",
+  "md": "5 * 3 = 15 and 2 * 2",
+  "html": "<p>5 * 3 = 15 and 2 * 2</p>",
+  "text": "5 * 3 = 15 and 2 * 2",
+  "excerpt": "5 * 3 = 15 and 2 * 2"
+ },
+ {
+  "name": "news: unclosed em",
+  "profile": "news",
+  "md": "*open only",
+  "html": "<p>*open only</p>",
+  "text": "*open only",
+  "excerpt": "*open only"
+ },
+ {
+  "name": "news: link with em label",
+  "profile": "news",
+  "md": "[*erglon.com*](/)*.*",
+  "html": "<p><a href=\"/\"><em>erglon.com</em></a><em>.</em></p>",
+  "text": "erglon.com.",
+  "excerpt": "erglon.com."
+ },
+ {
+  "name": "news: em around link",
+  "profile": "news",
+  "md": "*“Quote in[ AmCham](https://amcham.bg/events/x/) here.”*",
+  "html": "<p><em>“Quote in<a href=\"https://amcham.bg/events/x/\" rel=\"noopener noreferrer\"> AmCham</a> here.”</em></p>",
+  "text": "“Quote in AmCham here.”",
+  "excerpt": "“Quote in AmCham here.”"
+ },
+ {
+  "name": "news: strong around link",
+  "profile": "news",
+  "md": "**Contact us via our [contact page.](/contact-us/)**",
+  "html": "<p><strong>Contact us via our <a href=\"/contact-us/\">contact page.</a></strong></p>",
+  "text": "Contact us via our contact page.",
+  "excerpt": "Contact us via our contact page."
+ },
+ {
+  "name": "news: link with strong label",
+  "profile": "news",
+  "md": "- [**Техническа спецификация**](/files/news/softuerni-produkti/technical-specification.pdf)",
+  "html": "<ul><li><a href=\"/files/news/softuerni-produkti/technical-specification.pdf\"><strong>Техническа спецификация</strong></a></li></ul>",
+  "text": "Техническа спецификация",
+  "excerpt": "Техническа спецификация"
+ },
+ {
+  "name": "news: stars inside url untouched",
+  "profile": "news",
+  "md": "[a](/x**b**/) and [c](/y*d*/)",
+  "html": "<p><a href=\"/x**b**/\">a</a> and <a href=\"/y*d*/\">c</a></p>",
+  "text": "a and c",
+  "excerpt": "a and c"
+ },
+ {
+  "name": "news: link inside parentheses",
+  "profile": "news",
+  "md": "**Erglon** ([erglon.com](/)) е",
+  "html": "<p><strong>Erglon</strong> (<a href=\"/\">erglon.com</a>) е</p>",
+  "text": "Erglon (erglon.com) е",
+  "excerpt": "Erglon (erglon.com) е"
+ },
+ {
+  "name": "news: unsafe links stay text",
+  "profile": "news",
+  "md": "[a](javascript:alert(1)) [b](//evil.example/) [c](http://x.example/) [d](data:text/html,x)",
+  "html": "<p>[a](javascript:alert(1)) [b](//evil.example/) [c](http://x.example/) [d](data:text/html,x)</p>",
+  "text": "[a](javascript:alert(1)) [b](//evil.example/) [c](http://x.example/) [d](data:text/html,x)",
+  "excerpt": "[a](javascript:alert(1)) [b](//evil.example/) [c](http://x.example/) [d](data:text/html,x)"
+ },
+ {
+  "name": "news: mailto tel https",
+  "profile": "news",
+  "md": "[m](mailto:info@erglon.com) [t](tel:+359898612354) [h](https://example.com/?a=1&b=2)",
+  "html": "<p><a href=\"mailto:info@erglon.com\">m</a> <a href=\"tel:+359898612354\">t</a> <a href=\"https://example.com/?a=1&amp;b=2\" rel=\"noopener noreferrer\">h</a></p>",
+  "text": "m t h",
+  "excerpt": "m t h"
+ },
+ {
+  "name": "news: html escaped",
+  "profile": "news",
+  "md": "<script>alert(\"x\")</script> & <b>it's</b>",
+  "html": "<p>&lt;script&gt;alert(&quot;x&quot;)&lt;/script&gt; &amp; &lt;b&gt;it&#039;s&lt;/b&gt;</p>",
+  "text": "<script>alert(\"x\")</script> & <b>it's</b>",
+  "excerpt": "<script>alert(\"x\")</script> & <b>it's</b>"
+ },
+ {
+  "name": "news: token lookalike",
+  "profile": "news",
+  "md": "a <0> b [x](/y/) <1> c",
+  "html": "<p>a &lt;0&gt; b <a href=\"/y/\">x</a> &lt;1&gt; c</p>",
+  "text": "a <0> b x <1> c",
+  "excerpt": "a <0> b x <1> c"
+ },
+ {
+  "name": "news: fence",
+  "profile": "news",
+  "md": "Before\n```\n  indented <b> & \"q\"\n[ Classification ] ---> x\n**not bold**\n```\nAfter",
+  "html": "<p>Before</p>\n<pre tabindex=\"0\">  indented &lt;b&gt; &amp; &quot;q&quot;\n[ Classification ] ---&gt; x\n**not bold**</pre>\n<p>After</p>",
+  "text": "Before indented <b> & \"q\" [ Classification ] ---> x **not bold** After",
+  "excerpt": "Before indented <b> & \"q\" [ Classification ] ---> x **not bold** After"
+ },
+ {
+  "name": "news: fence info string ignored",
+  "profile": "news",
+  "md": "```text\nA → B\n```",
+  "html": "<pre tabindex=\"0\">A → B</pre>",
+  "text": "A → B",
+  "excerpt": "A → B"
+ },
+ {
+  "name": "news: fence blank edges dropped",
+  "profile": "news",
+  "md": "```\n\n\nx\n\n```",
+  "html": "<pre tabindex=\"0\">x</pre>",
+  "text": "x",
+  "excerpt": "x"
+ },
+ {
+  "name": "news: empty fence",
+  "profile": "news",
+  "md": "```\n```\nText",
+  "html": "<p>Text</p>",
+  "text": "Text",
+  "excerpt": "Text"
+ },
+ {
+  "name": "news: unclosed fence runs to end",
+  "profile": "news",
+  "md": "```\nline 1\n\nline 3",
+  "html": "<pre tabindex=\"0\">line 1\n\nline 3</pre>",
+  "text": "line 1 line 3",
+  "excerpt": "line 1 line 3"
+ },
+ {
+  "name": "news: fence close indented",
+  "profile": "news",
+  "md": "```\na\n   ```\nb",
+  "html": "<pre tabindex=\"0\">a</pre>\n<p>b</p>",
+  "text": "a b",
+  "excerpt": "a b"
+ },
+ {
+  "name": "news: fence trailing spaces trimmed",
+  "profile": "news",
+  "md": "```\na   \n b\t\n```",
+  "html": "<pre tabindex=\"0\">a\n b</pre>",
+  "text": "a b",
+  "excerpt": "a b"
+ },
+ {
+  "name": "news: backticks in text",
+  "profile": "news",
+  "md": "Use ``` inline ``` here",
+  "html": "<p>Use ``` inline ``` here</p>",
+  "text": "Use ``` inline ``` here",
+  "excerpt": "Use ``` inline ``` here"
+ },
+ {
+  "name": "news: picture seed",
+  "profile": "news",
+  "md": "Text\n![EU emblem „x“](image:7)\nMore",
+  "images": {
+   "7": {
+    "path_base": "/files/news/dostavka-na-senzori/safinansirano-ot-eu",
+    "ext": "webp",
+    "widths": [],
+    "width": 1200,
+    "height": 628
+   }
+  },
+  "html": "<p>Text</p>\n<figure><img src=\"/files/news/dostavka-na-senzori/safinansirano-ot-eu.webp\" alt=\"EU emblem „x“\" width=\"1200\" height=\"628\" loading=\"lazy\" decoding=\"async\"></figure>\n<p>More</p>",
+  "text": "Text More",
+  "excerpt": "Text More"
+ },
+ {
+  "name": "news: picture upload srcset",
+  "profile": "news",
+  "md": "![Alt & \"q\"](image:31)",
+  "images": {
+   "31": {
+    "path_base": "/uploads/news/23/0123456789abcdef",
+    "ext": "webp",
+    "widths": [
+     1600,
+     480,
+     960
+    ],
+    "width": 1600,
+    "height": 900
+   }
+  },
+  "html": "<figure><img src=\"/uploads/news/23/0123456789abcdef.960.webp\" srcset=\"/uploads/news/23/0123456789abcdef.480.webp 480w, /uploads/news/23/0123456789abcdef.960.webp 960w, /uploads/news/23/0123456789abcdef.1600.webp 1600w\" sizes=\"(min-width: 960px) 880px, 92vw\" alt=\"Alt &amp; &quot;q&quot;\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"></figure>",
+  "text": "",
+  "excerpt": ""
+ },
+ {
+  "name": "news: picture small widths",
+  "profile": "news",
+  "md": "![a](image:32)",
+  "images": {
+   "32": {
+    "path_base": "/uploads/news/23/fedcba9876543210",
+    "ext": "jpg",
+    "widths": [
+     480,
+     700
+    ],
+    "width": 700,
+    "height": 400
+   }
+  },
+  "html": "<figure><img src=\"/uploads/news/23/fedcba9876543210.700.jpg\" srcset=\"/uploads/news/23/fedcba9876543210.480.jpg 480w, /uploads/news/23/fedcba9876543210.700.jpg 700w\" sizes=\"(min-width: 960px) 880px, 92vw\" alt=\"a\" width=\"700\" height=\"400\" loading=\"lazy\" decoding=\"async\"></figure>",
+  "text": "",
+  "excerpt": ""
+ },
+ {
+  "name": "news: picture empty alt",
+  "profile": "news",
+  "md": "![](image:7)",
+  "images": {
+   "7": {
+    "path_base": "/files/news/dostavka-na-senzori/safinansirano-ot-eu",
+    "ext": "webp",
+    "widths": [],
+    "width": 1200,
+    "height": 628
+   }
+  },
+  "html": "<figure><img src=\"/files/news/dostavka-na-senzori/safinansirano-ot-eu.webp\" alt=\"\" width=\"1200\" height=\"628\" loading=\"lazy\" decoding=\"async\"></figure>",
+  "text": "",
+  "excerpt": ""
+ },
+ {
+  "name": "news: unknown picture dropped",
+  "profile": "news",
+  "md": "A\n\n![x](image:8)\n\nB",
+  "images": {
+   "7": {
+    "path_base": "/files/news/dostavka-na-senzori/safinansirano-ot-eu",
+    "ext": "webp",
+    "widths": [],
+    "width": 1200,
+    "height": 628
+   }
+  },
+  "html": "<p>A</p>\n<p>B</p>",
+  "text": "A B",
+  "excerpt": "A B"
+ },
+ {
+  "name": "news: no images map",
+  "profile": "news",
+  "md": "![x](image:7)",
+  "html": "",
+  "text": "",
+  "excerpt": ""
+ },
+ {
+  "name": "news: picture syntax inside text",
+  "profile": "news",
+  "md": "see ![x](image:7) here",
+  "images": {
+   "7": {
+    "path_base": "/files/news/dostavka-na-senzori/safinansirano-ot-eu",
+    "ext": "webp",
+    "widths": [],
+    "width": 1200,
+    "height": 628
+   }
+  },
+  "html": "<p>see ![x](image:7) here</p>",
+  "text": "see ![x](image:7) here",
+  "excerpt": "see ![x](image:7) here"
+ },
+ {
+  "name": "news: picture other targets are text",
+  "profile": "news",
+  "md": "![x](/files/a.webp)\n![x](image:07)\n![x](image:0)",
+  "images": {
+   "7": {
+    "path_base": "/files/news/dostavka-na-senzori/safinansirano-ot-eu",
+    "ext": "webp",
+    "widths": [],
+    "width": 1200,
+    "height": 628
+   }
+  },
+  "html": "<p>!<a href=\"/files/a.webp\">x</a><br>![x](image:07)<br>![x](image:0)</p>",
+  "text": "!x ![x](image:07) ![x](image:0)",
+  "excerpt": "!x ![x](image:07) ![x](image:0)"
+ },
+ {
+  "name": "news: bad picture entries dropped",
+  "profile": "news",
+  "md": "![a](image:40)\n![b](image:41)\n![c](image:42)\n![d](image:43)\n![e](image:44)\n![f](image:45)",
+  "images": {
+   "40": {
+    "path_base": "javascript:alert(1)//",
+    "ext": "webp",
+    "widths": [],
+    "width": 10,
+    "height": 10
+   },
+   "41": {
+    "path_base": "/files/news/x/a\"b",
+    "ext": "webp",
+    "widths": [],
+    "width": 10,
+    "height": 10
+   },
+   "42": {
+    "path_base": "/files/news/x/ok",
+    "ext": "svg+xml",
+    "widths": [],
+    "width": 10,
+    "height": 10
+   },
+   "43": {
+    "path_base": "/files/news/x/ok",
+    "ext": "webp",
+    "widths": [],
+    "width": 0,
+    "height": 10
+   },
+   "44": {
+    "path_base": "//evil.example/x/y",
+    "ext": "webp",
+    "widths": [],
+    "width": 10,
+    "height": 10
+   },
+   "45": {
+    "path_base": "/files/news/x/ok",
+    "ext": "webp",
+    "widths": [],
+    "width": 12.5,
+    "height": 10
+   },
+   "46": {
+    "path_base": "/files/news/x/ok",
+    "ext": "webp",
+    "widths": [
+     "480",
+     "x",
+     -5,
+     960.5
+    ],
+    "width": "640",
+    "height": "360"
+   },
+   "47": {
+    "path_base": "/files/news/x/../ok",
+    "ext": "webp",
+    "widths": [],
+    "width": 10,
+    "height": 10
+   }
+  },
+  "html": "",
+  "text": "",
+  "excerpt": ""
+ },
+ {
+  "name": "news: picture string numbers",
+  "profile": "news",
+  "md": "![g](image:46)\n![h](image:47)",
+  "images": {
+   "40": {
+    "path_base": "javascript:alert(1)//",
+    "ext": "webp",
+    "widths": [],
+    "width": 10,
+    "height": 10
+   },
+   "41": {
+    "path_base": "/files/news/x/a\"b",
+    "ext": "webp",
+    "widths": [],
+    "width": 10,
+    "height": 10
+   },
+   "42": {
+    "path_base": "/files/news/x/ok",
+    "ext": "svg+xml",
+    "widths": [],
+    "width": 10,
+    "height": 10
+   },
+   "43": {
+    "path_base": "/files/news/x/ok",
+    "ext": "webp",
+    "widths": [],
+    "width": 0,
+    "height": 10
+   },
+   "44": {
+    "path_base": "//evil.example/x/y",
+    "ext": "webp",
+    "widths": [],
+    "width": 10,
+    "height": 10
+   },
+   "45": {
+    "path_base": "/files/news/x/ok",
+    "ext": "webp",
+    "widths": [],
+    "width": 12.5,
+    "height": 10
+   },
+   "46": {
+    "path_base": "/files/news/x/ok",
+    "ext": "webp",
+    "widths": [
+     "480",
+     "x",
+     -5,
+     960.5
+    ],
+    "width": "640",
+    "height": "360"
+   },
+   "47": {
+    "path_base": "/files/news/x/../ok",
+    "ext": "webp",
+    "widths": [],
+    "width": 10,
+    "height": 10
+   }
+  },
+  "html": "<figure><img src=\"/files/news/x/ok.480.webp\" srcset=\"/files/news/x/ok.480.webp 480w\" sizes=\"(min-width: 960px) 880px, 92vw\" alt=\"g\" width=\"640\" height=\"360\" loading=\"lazy\" decoding=\"async\"></figure>",
+  "text": "",
+  "excerpt": ""
+ },
+ {
+  "name": "news: bold across link boundary",
+  "profile": "news",
+  "md": "**a [b** c](/x/) d**",
+  "html": "<p><strong>a <a href=\"/x/\">b** c</a> d</strong></p>",
+  "text": "a b** c d",
+  "excerpt": "a b** c d"
+ },
+ {
+  "name": "news: star inside url and label",
+  "profile": "news",
+  "md": "[*a](/x*/) and *[b*](/y/)",
+  "html": "<p><a href=\"/x*/\">*a</a> and *<a href=\"/y/\">b*</a></p>",
+  "text": "*a and *b*",
+  "excerpt": "*a and *b*"
+ },
+ {
+  "name": "news: strong em adjacent",
+  "profile": "news",
+  "md": "**a***b*",
+  "html": "<p><strong>a</strong><em>b</em></p>",
+  "text": "ab",
+  "excerpt": "ab"
+ },
+ {
+  "name": "news: intraword",
+  "profile": "news",
+  "md": "a**b**c and 2*3*4",
+  "html": "<p>a<strong>b</strong>c and 2<em>3</em>4</p>",
+  "text": "abc and 234",
+  "excerpt": "abc and 234"
+ },
+ {
+  "name": "news: localise bg",
+  "profile": "news",
+  "lang": "bg",
+  "md": "[a](/) [b](/about-us/) [c](/products/#thermal-cores) [d](/?q=1) [e](/news/x-y/)",
+  "html": "<p><a href=\"/bg/\">a</a> <a href=\"/bg/about-us/\">b</a> <a href=\"/bg/products/#thermal-cores\">c</a> <a href=\"/bg/?q=1\">d</a> <a href=\"/bg/news/x-y/\">e</a></p>",
+  "text": "a b c d e",
+  "excerpt": "a b c d e"
+ },
+ {
+  "name": "news: localise keeps",
+  "profile": "news",
+  "lang": "de",
+  "md": "[f](/files/news/x/a.pdf) [u](/uploads/news/1/a.pdf) [s](/assets/x.css) [g](/george-stantchev/) [l](/bg/news/) [x](/robots.txt) [y](/About-Us/) [z](/contact-us) [w](https://erglon.com/) [m](mailto:a@b.c)",
+  "html": "<p><a href=\"/files/news/x/a.pdf\">f</a> <a href=\"/uploads/news/1/a.pdf\">u</a> <a href=\"/assets/x.css\">s</a> <a href=\"/george-stantchev/\">g</a> <a href=\"/bg/news/\">l</a> <a href=\"/robots.txt\">x</a> <a href=\"/About-Us/\">y</a> <a href=\"/contact-us\">z</a> <a href=\"https://erglon.com/\" rel=\"noopener noreferrer\">w</a> <a href=\"mailto:a@b.c\">m</a></p>",
+  "text": "f u s g l x y z w m",
+  "excerpt": "f u s g l x y z w m"
+ },
+ {
+  "name": "news: localise en unchanged",
+  "profile": "news",
+  "lang": "en",
+  "md": "[b](/about-us/)",
+  "html": "<p><a href=\"/about-us/\">b</a></p>",
+  "text": "b",
+  "excerpt": "b"
+ },
+ {
+  "name": "news: localise unknown lang unchanged",
+  "profile": "news",
+  "lang": "xx",
+  "md": "[b](/about-us/)",
+  "html": "<p><a href=\"/about-us/\">b</a></p>",
+  "text": "b",
+  "excerpt": "b"
+ },
+ {
+  "name": "news: localise keep list",
+  "profile": "news",
+  "lang": "uk",
+  "md": "[admin](/admin/) [api](/api/) [assets](/assets/) [files](/files/) [icons](/icons/) [og](/og/) [private](/private/) [uploads](/uploads/) [x-template](/x-template/) [george-stantchev](/george-stantchev/) [styleguide](/styleguide/) [dev](/dev/) [shop](/shop/) [cart](/cart/) [checkout](/checkout/) [my-account](/my-account/) [my-account-2](/my-account-2/) [login](/login/) [registration](/registration/) [lost-password](/lost-password/) [product-category](/product-category/) [interface](/interface/) [category](/category/) [global-styles](/global-styles/) [sample-page](/sample-page/) [hello-world](/hello-world/) [post-01](/post-01/) [imaging-and-media-processors-from-artosyn-inc](/imaging-and-media-processors-from-artosyn-inc/)",
+  "html": "<p><a href=\"/admin/\">admin</a> <a href=\"/api/\">api</a> <a href=\"/assets/\">assets</a> <a href=\"/files/\">files</a> <a href=\"/icons/\">icons</a> <a href=\"/og/\">og</a> <a href=\"/private/\">private</a> <a href=\"/uploads/\">uploads</a> <a href=\"/x-template/\">x-template</a> <a href=\"/george-stantchev/\">george-stantchev</a> <a href=\"/styleguide/\">styleguide</a> <a href=\"/dev/\">dev</a> <a href=\"/shop/\">shop</a> <a href=\"/cart/\">cart</a> <a href=\"/checkout/\">checkout</a> <a href=\"/my-account/\">my-account</a> <a href=\"/my-account-2/\">my-account-2</a> <a href=\"/login/\">login</a> <a href=\"/registration/\">registration</a> <a href=\"/lost-password/\">lost-password</a> <a href=\"/product-category/\">product-category</a> <a href=\"/interface/\">interface</a> <a href=\"/category/\">category</a> <a href=\"/global-styles/\">global-styles</a> <a href=\"/sample-page/\">sample-page</a> <a href=\"/hello-world/\">hello-world</a> <a href=\"/post-01/\">post-01</a> <a href=\"/imaging-and-media-processors-from-artosyn-inc/\">imaging-and-media-processors-from-artosyn-inc</a></p>",
+  "text": "admin api assets files icons og private uploads x-template george-stantchev styleguide dev shop cart checkout my-account my-account-2 login registration lost-password product-category interface category global-styles sample-page hello-world post-01 imaging-and-media-processors-from-artosyn-inc",
+  "excerpt": "admin api assets files icons og private uploads x-template george-stantchev styleguide dev shop cart checkout my-account my-account-2 login registration lost-password product-category interface category global-styles…"
+ },
+ {
+  "name": "news: crlf and tabs",
+  "profile": "news",
+  "md": "## Head\t\r\n\t- tab item\r\n\r\n  1. spaced",
+  "html": "<h2>Head</h2>\n<ul><li>tab item</li></ul>\n<ol><li>spaced</li></ol>",
+  "text": "Head tab item spaced",
+  "excerpt": "Head tab item spaced"
+ },
+ {
+  "name": "news: emoji and cyrillic",
+  "profile": "news",
+  "md": "### 👁️ Why?\n- 📅 **Dates:** October 7–8, 2026\n\nНАТО и „Ерглон“ ЕООД",
+  "html": "<h3>👁️ Why?</h3>\n<ul><li>📅 <strong>Dates:</strong> October 7–8, 2026</li></ul>\n<p>НАТО и „Ерглон“ ЕООД</p>",
+  "text": "👁️ Why? 📅 Dates: October 7–8, 2026 НАТО и „Ерглон“ ЕООД",
+  "excerpt": "👁️ Why? 📅 Dates: October 7–8, 2026 НАТО и „Ерглон“ ЕООД"
+ },
+ {
+  "name": "news: nbsp kept",
+  "profile": "news",
+  "md": "a b :",
+  "html": "<p>a b :</p>",
+  "text": "a b :",
+  "excerpt": "a b :"
+ },
+ {
+  "name": "news: excerpt long",
+  "profile": "news",
+  "md": "**Lead.** Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. ",
+  "html": "<p><strong>Lead.</strong> Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време.</p>",
+  "text": "Lead. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време.",
+  "excerpt": "Lead. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време. Сензорът измерва топлина в реално време.…"
+ },
+ {
+  "name": "news: excerpt trailing punct",
+  "profile": "news",
+  "md": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx abc, — yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+  "html": "<p>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx abc, — yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy</p>",
+  "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx abc, — yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+  "excerpt": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx abc…"
+ },
+ {
+  "name": "news: excerpt no spaces",
+  "profile": "news",
+  "md": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+  "html": "<p>zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz</p>",
+  "text": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+  "excerpt": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz…"
+ },
+ {
+  "name": "news: picture closes a list",
+  "profile": "news",
+  "md": "- a\n![x](image:7)\n- b",
+  "images": {
+   "7": {
+    "path_base": "/files/news/dostavka-na-senzori/safinansirano-ot-eu",
+    "ext": "webp",
+    "widths": [],
+    "width": 1200,
+    "height": 628
+   }
+  },
+  "html": "<ul><li>a</li></ul>\n<figure><img src=\"/files/news/dostavka-na-senzori/safinansirano-ot-eu.webp\" alt=\"x\" width=\"1200\" height=\"628\" loading=\"lazy\" decoding=\"async\"></figure>\n<ul><li>b</li></ul>",
+  "text": "a b",
+  "excerpt": "a b"
+ },
+ {
+  "name": "news: heading closes a paragraph and a list",
+  "profile": "news",
+  "md": "p\n## H\n- a\n### I\nq",
+  "html": "<p>p</p>\n<h2>H</h2>\n<ul><li>a</li></ul>\n<h3>I</h3>\n<p>q</p>",
+  "text": "p H a I q",
+  "excerpt": "p H a I q"
+ },
+ {
+  "name": "news: ordered number of nine digits",
+  "profile": "news",
+  "md": "123456789. nine\n1234567890. ten",
+  "html": "<ol><li>nine</li></ol>\n<p>1234567890. ten</p>",
+  "text": "nine 1234567890. ten",
+  "excerpt": "nine 1234567890. ten"
+ },
+ {
+  "name": "news: picture ten digit id",
+  "profile": "news",
+  "md": "![a](image:1234567890)\n![b](image:12345678901)",
+  "images": {
+   "1234567890": {
+    "path_base": "/uploads/news/9/00000000000000aa",
+    "ext": "webp",
+    "widths": [
+     480
+    ],
+    "width": 480,
+    "height": 270
+   }
+  },
+  "html": "<figure><img src=\"/uploads/news/9/00000000000000aa.480.webp\" srcset=\"/uploads/news/9/00000000000000aa.480.webp 480w\" sizes=\"(min-width: 960px) 880px, 92vw\" alt=\"a\" width=\"480\" height=\"270\" loading=\"lazy\" decoding=\"async\"></figure>\n<p>![b](image:12345678901)</p>",
+  "text": "![b](image:12345678901)",
+  "excerpt": "![b](image:12345678901)"
+ },
+ {
+  "name": "news: localise language prefixes kept",
+  "profile": "news",
+  "lang": "it",
+  "md": "[a](/en/) [b](/fr/news/) [c](/it/) [d](/bg/x-y/?q=1)",
+  "html": "<p><a href=\"/en/\">a</a> <a href=\"/fr/news/\">b</a> <a href=\"/it/\">c</a> <a href=\"/bg/x-y/?q=1\">d</a></p>",
+  "text": "a b c d",
+  "excerpt": "a b c d"
+ },
+ {
+  "name": "news: localise escaped query",
+  "profile": "news",
+  "lang": "fr",
+  "md": "[a](/products/?q=a&b=c#x) [b](/news/?a=1&amp;b=2)",
+  "html": "<p><a href=\"/fr/products/?q=a&amp;b=c#x\">a</a> <a href=\"/fr/news/?a=1&amp;amp;b=2\">b</a></p>",
+  "text": "a b",
+  "excerpt": "a b"
+ },
+ {
+  "name": "news: dollar and backslash are literal",
+  "profile": "news",
+  "md": "**$1** *$&* \\*x\\* [$1](/x$1/)",
+  "html": "<p><strong>$1</strong> <em>$&amp;</em> \\<em>x\\</em> <a href=\"/x$1/\">$1</a></p>",
+  "text": "$1 $& \\x\\ $1",
+  "excerpt": "$1 $& \\x\\ $1"
+ },
+ {
+  "name": "news: fence keeps inner tabs",
+  "profile": "news",
+  "md": "```\n\tx\ty\n  z\n```",
+  "html": "<pre tabindex=\"0\">\tx\ty\n  z</pre>",
+  "text": "x y z",
+  "excerpt": "x y z"
+ },
+ {
+  "name": "news: lone cr",
+  "profile": "news",
+  "md": "a\rb\r\r- c\r1. d",
+  "html": "<p>a<br>b</p>\n<ul><li>c</li></ul>\n<ol><li>d</li></ol>",
+  "text": "a b c d",
+  "excerpt": "a b c d"
+ },
+ {
+  "name": "news: excerpt exactly max",
+  "profile": "news",
+  "md": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "html": "<p>aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</p>",
+  "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "excerpt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+ },
+ {
+  "name": "news: excerpt counts code points",
+  "profile": "news",
+  "md": "🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥",
+  "html": "<p>🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥</p>",
+  "text": "🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥",
+  "excerpt": "🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥…"
+ }
+]

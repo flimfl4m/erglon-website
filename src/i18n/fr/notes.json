@@ -1,0 +1,78 @@
+{
+  "eyebrow": "Note technologique",
+  "getQuote": "Obtenir un devis",
+  "oled": {
+    "title": "Écrans oLED",
+    "intro": "Les écrans oLED (diodes électroluminescentes organiques) reposent sur une technologie d’affichage qui utilise des composés organiques émettant de la lumière lorsqu’un courant électrique les traverse. Par rapport aux écrans LCD traditionnels, les écrans oLED présentent plusieurs avantages, dont des taux de contraste plus élevés, des fréquences de rafraîchissement plus rapides, des angles de vision plus larges et une consommation plus faible. Ils peuvent également produire un noir parfait, car chaque pixel émet sa propre lumière de façon indépendante, sans dépendre d’un rétroéclairage. Ils sont donc très utilisés dans des applications telles que les smartphones, les téléviseurs et les objets connectés portables.",
+    "pointsTitle": "Avantages",
+    "pointsLead": "Les écrans OLED offrent plusieurs avantages par rapport aux technologies d’affichage traditionnelles comme le LCD (écran à cristaux liquides), notamment :",
+    "points": [
+      {
+        "title": "Meilleure qualité d’image",
+        "text": "Les écrans OLED offrent généralement des taux de contraste plus élevés et des angles de vision plus larges que les LCD. Chaque pixel d’un écran OLED émet sa propre lumière, ce qui permet d’obtenir un noir parfait et des couleurs éclatantes sans rétroéclairage."
+      },
+      {
+        "title": "Plus fins et plus légers",
+        "text": "Les écrans OLED peuvent être plus fins et plus légers, car ils n’ont pas besoin d’une couche de rétroéclairage distincte comme les LCD. Ils conviennent donc bien aux appareils fins et légers tels que les smartphones, les tablettes et les téléviseurs OLED."
+      },
+      {
+        "title": "Écrans flexibles et incurvés",
+        "text": "La technologie OLED permet de concevoir des écrans flexibles, voire incurvés. Cette souplesse ouvre la voie à des formats innovants et à de nouveaux types d’appareils, comme les smartphones pliables et les téléviseurs OLED incurvés."
+      },
+      {
+        "title": "Temps de réponse plus rapide",
+        "text": "Les écrans OLED ont des temps de réponse plus courts que les LCD, d’où des mouvements plus fluides et un flou de mouvement réduit, ce qui compte particulièrement pour les jeux vidéo et les contenus vidéo rapides."
+      },
+      {
+        "title": "Efficacité énergétique",
+        "text": "Les écrans OLED sont plus économes en énergie que les LCD traditionnels, car seuls les pixels qui émettent de la lumière consomment du courant. À l’inverse, les LCD nécessitent un rétroéclairage permanent, même pour afficher des contenus sombres, ce qui peut gaspiller de l’énergie."
+      },
+      {
+        "title": "Large gamut de couleurs",
+        "text": "Les écrans OLED peuvent reproduire une large gamme de couleurs, ce qui les rend adaptés aux applications où la fidélité et l’éclat des couleurs sont importants, comme la photographie professionnelle et le montage vidéo."
+      },
+      {
+        "title": "Robustesse et durée de vie",
+        "text": "Les écrans OLED ont une durée de vie plus longue que des technologies d’affichage plus anciennes comme le plasma et, lorsqu’ils sont bien conçus, ils peuvent aussi être très robustes. Ils sont toutefois sujets à une dégradation dans le temps, notamment de la luminosité et de la fidélité des couleurs, un facteur à prendre en compte pour une utilisation de longue durée."
+      }
+    ],
+    "closing": "Malgré ces avantages, les écrans OLED présentent aussi des inconvénients, dont des risques de rémanence (marquage), des coûts de production plus élevés que ceux des LCD et des interrogations sur leur fiabilité et leur durée de vie à long terme. Les progrès continus de la technologie OLED répondent toutefois à bon nombre de ces difficultés, ce qui rend les écrans OLED de plus en plus répandus dans l’électronique grand public et les applications d’affichage."
+  },
+  "processors": {
+    "title": "Processeurs multimédias nouvelle génération",
+    "intro": "Les processeurs multimédias sont des microprocesseurs avancés, optimisés pour les applications multimédias à hautes performances. Ils équipent un large éventail d’appareils, dont les smartphones, les tablettes, les téléviseurs et les consoles de jeu. Les processeurs multimédias de nouvelle génération sont conçus pour offrir des performances graphiques et vidéo exceptionnelles et permettre aux utilisateurs de profiter de contenus de haute qualité sur leurs appareils. Ils prennent en charge sans difficulté des tâches comme l’encodage et le décodage vidéo, le rendu graphique 3D et le traitement audio, pour une expérience multimédia fluide et sans interruption.",
+    "pointsTitle": "Caractéristiques et avancées",
+    "pointsLead": "Ces processeurs sont conçus pour offrir hautes performances, efficacité énergétique et fonctions avancées aux applications multimédias exigeantes, sur des appareils et des plateformes variés. Voici quelques caractéristiques et avancées propres aux processeurs multimédias de nouvelle génération :",
+    "points": [
+      {
+        "title": "Hautes performances",
+        "text": "Les processeurs multimédias de nouvelle génération intègrent de puissants cœurs CPU (processeur central) et GPU (processeur graphique), ainsi que des accélérateurs matériels dédiés aux tâches multimédias. Ils traitent des tâches multimédias complexes avec une grande efficacité, pour une lecture fluide des vidéos haute résolution, le montage vidéo en temps réel et des expériences de jeu immersives."
+      },
+      {
+        "title": "Accélération matérielle",
+        "text": "Les processeurs multimédias de nouvelle génération intègrent souvent des blocs matériels ou des accélérateurs spécialisés pour certaines tâches multimédias, comme le décodage vidéo (par ex. H.264, H.265/HEVC, VP9), l’encodage vidéo, le traitement d’image (par ex. redimensionnement, filtrage, correction colorimétrique) et le traitement audio (par ex. décodage, mixage, audio spatial). L’accélération matérielle améliore les performances et l’efficacité énergétique en déchargeant le CPU et le GPU de ces tâches."
+      },
+      {
+        "title": "IA et apprentissage automatique",
+        "text": "Certains processeurs multimédias de nouvelle génération intègrent des capacités d’IA (intelligence artificielle) et d’apprentissage automatique pour enrichir l’expérience multimédia. Les algorithmes d’IA peuvent servir à l’analyse de contenu (par ex. détection de scènes, reconnaissance d’objets), à l’amélioration d’image (par ex. super-résolution, réduction du bruit) et à la recommandation de contenus personnalisés."
+      },
+      {
+        "title": "Faible consommation",
+        "text": "L’efficacité énergétique est un critère essentiel pour les appareils mobiles et alimentés par batterie. Les processeurs multimédias de nouvelle génération sont conçus pour allier hautes performances et consommation minimale, ce qui prolonge l’autonomie et améliore la gestion thermique. Des techniques avancées de gestion de l’énergie, comme l’ajustement dynamique de la tension et de la fréquence (DVFS) et le clock gating adaptatif, contribuent à optimiser l’efficacité énergétique."
+      },
+      {
+        "title": "Prise en charge des normes multimédias",
+        "text": "Les processeurs multimédias de nouvelle génération prennent en charge un large éventail de normes et de formats multimédias, pour garantir la compatibilité avec diverses sources de contenu et divers appareils de lecture. Ces normes peuvent inclure des codecs vidéo (par ex. H.264, H.265/HEVC, VP9), des codecs audio (par ex. AAC, MP3, Dolby Atmos), des formats d’image (par ex. JPEG, PNG, WebP) et des protocoles de streaming (par ex. HLS, MPEG-DASH)."
+      },
+      {
+        "title": "Connectivité",
+        "text": "Les processeurs multimédias de nouvelle génération offrent des options de connectivité avancées pour faciliter une intégration transparente avec les appareils et réseaux externes. Il peut s’agir d’interfaces haut débit comme l’USB, le PCIe, le HDMI, le DisplayPort et l’Ethernet, ainsi que de technologies sans fil comme le Wi-Fi, le Bluetooth et le NFC (communication en champ proche)."
+      },
+      {
+        "title": "Sécurité",
+        "text": "La sécurité est un enjeu majeur pour les processeurs multimédias, en particulier pour le traitement de contenus sensibles comme les médias protégés par gestion des droits numériques (DRM). Les processeurs multimédias de nouvelle génération intègrent des fonctions de sécurité matérielles, comme le démarrage sécurisé, le stockage sécurisé des clés et la prise en charge matérielle des DRM, pour se protéger contre le piratage, les manipulations et les accès non autorisés."
+      }
+    ],
+    "closing": "Globalement, les processeurs multimédias de nouvelle génération jouent un rôle essentiel dans les expériences multimédias avancées sur un large éventail d’appareils, dont les smartphones, les tablettes, les téléviseurs connectés, les consoles de jeu, les systèmes d’infodivertissement automobile et les objets connectés (IoT, Internet des objets). Avec l’évolution continue des technologies multimédias, ces processeurs devraient encore progresser pour répondre à la demande croissante de contenus plus riches, plus immersifs et plus interactifs."
+  }
+}

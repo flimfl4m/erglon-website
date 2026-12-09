@@ -1,0 +1,88 @@
+{
+  "name": "SXGA+096",
+  "summary": "Hohe Helligkeit, großer Farbraum und hohe Auflösung. Eine neue Generation kundenspezifischer Lösungen, ideal für am Kopf getragene AR/VR-Geräte und andere augennahe Displayanwendungen.",
+  "description_md": "## Produktmerkmale\n\n- Hohe Helligkeit, hoher Kontrast, großer Farbraum\n- Dual-LVDS-Schnittstelle, kompatibel mit dem Standard-Videoformat VESA/JEIDA\n- Unterstützt das universelle serielle I2C-Protokoll; im Betrieb konfigurierbar: Bildverschiebung, Spiegelung, Helligkeit/Kontrast\n- Integrierter Temperatursensor für die automatische Temperatur-Helligkeits-Gamma-Kalibrierung und damit eine gleichbleibende Darstellung bei jeder Temperatur\n- Integrierte PWM-Dimmfunktion für konstante Farbtemperatur und Gammawerte über den gesamten Helligkeitsbereich",
+  "highlights": [
+    "1400×1050",
+    "0.96″ Diagonale",
+    "Vollfarbe oder Mono-Grün",
+    "Dual-LVDS",
+    "60Hz",
+    "1.8V, 3.3V, 5V"
+  ],
+  "tables": [
+    {
+      "title": "Kenndaten",
+      "columns": [
+        "Typ",
+        "Vollfarbe",
+        "Mono-Grün"
+      ],
+      "rows": [
+        [
+          "Auflösung",
+          "1400×1050",
+          "1400×1050"
+        ],
+        [
+          "Physische Reservepixel",
+          "1440×1060",
+          "1440×1060"
+        ],
+        [
+          "Pixelanordnung",
+          "RGB-Streifen",
+          "RGB-Streifen"
+        ],
+        [
+          "Subpixelgröße",
+          "14µm×4.66µm, 14µm×4.66µm, 14µm×4.68µm",
+          "14µm×14µm"
+        ],
+        [
+          "Anzeigefläche",
+          "19.6mm×14.7mm (0.96″ Diagonale)",
+          "19.6mm×14.7mm (0.96″ Diagonale)"
+        ],
+        [
+          "Baugröße",
+          "28mm×24.7mm×4.3mm",
+          "28mm×24.7mm×4.3mm"
+        ],
+        [
+          "Typische Bildwiederholrate",
+          "60Hz",
+          "60Hz"
+        ],
+        [
+          "Video-Eingangsformat",
+          "Dual LVDS",
+          "Dual LVDS"
+        ],
+        [
+          "Maximale Helligkeit",
+          "5000 cd/m²",
+          "16000 cd/m²"
+        ],
+        [
+          "Empfohlener Helligkeitsbereich",
+          "40 cd/m²~5000 cd/m²",
+          "0 cd/m²~16000 cd/m²"
+        ],
+        [
+          "Spannung",
+          "1.8V, 3.3V, 5V",
+          "1.8V, 3.3V, 5V"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "OLED-Mikrodisplay SXGA+096 mit vollfarbigem Bild, Schrägansicht",
+    "OLED-Mikrodisplay SXGA+096 mit mono-grünem Bild, Vorderansicht",
+    "OLED-Mikrodisplay SXGA+096 mit vollfarbigem Bild, Vorderansicht",
+    "OLED-Mikrodisplay SXGA+096 mit mono-grünem Bild, Schrägansicht",
+    "OLED-Mikrodisplay SXGA+096 mit monochromem Bild, Schrägansicht",
+    "OLED-Mikrodisplay SXGA+096, Rückansicht mit Steckverbinder"
+  ]
+}

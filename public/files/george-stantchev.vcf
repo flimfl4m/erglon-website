@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Stantchev;George;;Dr.;
+FN:Dr. George Stantchev
+ORG:Erglon Group LTD
+TITLE:CEO
+EMAIL;TYPE=INTERNET,WORK:george@comerg.com
+TEL;TYPE=WORK,VOICE:+16022848038
+ADR;TYPE=WORK:;;;Phoenix;AZ;;
+URL:https://erglon.com/george-stantchev/
+END:VCARD

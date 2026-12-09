@@ -1,0 +1,21 @@
+{
+  "stack": "php-mysql",
+  "php": "8.1",
+  "api": "/api/",
+  "health": "/api/health.php",
+  "forms": [
+    {
+      "path": "/api/enquiry.php",
+      "dry_run": true,
+      "fields": {
+        "form": "contact",
+        "name": "Rebuildly deploy check",
+        "email": "deploy-check@example.invalid",
+        "phone": "028 9000 0000",
+        "topic": "other",
+        "consent": "1",
+        "message": "Automated test after a deploy (dry run): not a real enquiry."
+      }
+    }
+  ]
+}

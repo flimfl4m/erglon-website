@@ -1,0 +1,137 @@
+{
+  "slug": "hd036",
+  "category": "microdisplays",
+  "sort": 60,
+  "status": "published",
+  "name": "HD036",
+  "sku": "HD036",
+  "summary": "Silicon-based OLED microdisplays: 1280×720, 0.36″, 6.3 µm pixels; high-brightness full color, red & green bi-color or single green. Exceptional brightness, wide color gamut; flagship for high-end AR.",
+  "description_md": "## Product Features\n\n- 4000nit high brightness, high contrast, high color gamut\n- 4030PPI high pixel density, Real-RGB pixel design\n- Low power consumption, low heat generation, easy to miniaturize design\n- LVDS interface, compatible with VESA/JEIDA standard video format\n- With image digital brightness, contrast adjustment function\n- Built-in temperature sensor, can read screen temperature in real time\n- Brightness adaptive adjustment to maintain brightness stability\n- Support image horizontal/vertical mirroring and arbitrary adjustment of display position",
+  "highlights": [
+    "1280×720 · 0.36″",
+    "6.3 µm pixel size",
+    "4030PPI pixel density",
+    "4000nit high brightness",
+    "LVDS interface",
+    "25Hz~90Hz"
+  ],
+  "specs": [],
+  "tables": [
+    {
+      "title": "Product characteristics",
+      "columns": [
+        "Product Series",
+        "GZ036PCC02",
+        "GZ036PCH02"
+      ],
+      "rows": [
+        [
+          "Features",
+          "Ultra brightness color",
+          "Ultra brightness red and green two-color"
+        ],
+        [
+          "Maximum display",
+          "1280×720",
+          "1280×720"
+        ],
+        [
+          "Pixel size",
+          "6.3µm×6.3µm",
+          "6.3µm×6.3µm"
+        ],
+        [
+          "Display size",
+          "0.36″ (8.06mm×4.54mm)",
+          "0.36″ (8.06mm×4.54mm)"
+        ],
+        [
+          "Pixel arrangement",
+          "RGB hexagon",
+          "RGB hexagon"
+        ],
+        [
+          "Brightness uniformity",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Contrast",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Grayscale",
+          "Level 256",
+          "Level 256"
+        ],
+        [
+          "Refresh rate",
+          "25Hz~90Hz",
+          "25Hz~90Hz"
+        ],
+        [
+          "Input video signal format",
+          "LVDS",
+          "LVDS"
+        ],
+        [
+          "Maximum brightness range",
+          "3000nit~5000nit",
+          "8000nit~12000nit"
+        ],
+        [
+          "Typical brightness",
+          "4000nit",
+          "10000nit"
+        ],
+        [
+          "Typical power consumption",
+          "260mW",
+          "260mW"
+        ],
+        [
+          "Supply voltage",
+          "+1.8V, +6V, -6V",
+          "+1.8V, +6V, -6V"
+        ],
+        [
+          "Operating temperature",
+          "-20°C~+65°C",
+          "-20°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/hd036/7dd9d0d60a50846790a271e35deaff51.png",
+      "alt": "HD036 OLED microdisplay on its flex cable, showing an image, angled view"
+    },
+    {
+      "src": "recovered/products/images/hd036/9130be3cd6dbb6baa328c039da926479.png",
+      "alt": "HD036 OLED microdisplay on its flex cable, rear view"
+    },
+    {
+      "src": "recovered/products/images/hd036/0755e967079a50a1cd210a14bd0db63c.png",
+      "alt": "HD036 OLED microdisplay on its flex cable, front view"
+    },
+    {
+      "src": "recovered/products/images/hd036/931f2fb9d93f69f946cde7bbdf6a6a18.png",
+      "alt": "HD036 OLED microdisplay on its flex cable, angled front view"
+    },
+    {
+      "src": "recovered/products/images/hd036/b72bd4e84cb50bb9ba8d42654575bffb.png",
+      "alt": "HD036 OLED microdisplay on its flex cable, angled rear view"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "svga060",
+    "fhd120",
+    "sxga060",
+    "quad-vga-flcd-module"
+  ]
+}

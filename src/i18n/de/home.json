@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "eyebrow": "ERGLON",
+    "title": "Intelligente Bildgebung am Edge",
+    "line": "Wärmebildtechnik • Multispektrale Bildgebung • Edge-KI • Zielverfolgung",
+    "sub": "Bildgebungskomponenten aus EU/NATO-Fertigung für UAV, C-UAS, Verteidigung & autonome Systeme",
+    "badges1": ["EU/NATO-Fertigung", "NDAA-konform", "Offenes SDK"],
+    "badges2": ["LWIR-Kerne", "NIR/SWIR", "Edge-KI-Prozessoren", "OEM-Module"],
+    "ctaImaging": "Bildgebung entdecken",
+    "ctaErg": "ERG1045 entdecken",
+    "scrollHint": "Scrollen, um in den Kern zu blicken"
+  },
+  "strip": {
+    "label": "Eckdaten",
+    "items": ["12 µm", "<20 mK NETD", "60 Hz", "Onboard-KI", "Offenes SDK", "NDAA-konform", "EU-Fertigung", "Schnelle Produktion"]
+  },
+  "builtFor": {
+    "eyebrow": "Entwickelt für",
+    "title": "Einsatzkritische Bildgebungssysteme",
+    "feed": "Kanal",
+    "items": {
+      "uav": "UAV",
+      "cuas": "C-UAS",
+      "defense": "Verteidigung",
+      "robotics": "Robotik",
+      "oem": "OEM-Bildgebung"
+    }
+  },
+  "featured": {
+    "eyebrow": "Technologie im Fokus",
+    "title": "Bildgebung, Verarbeitung & Edge-KI",
+    "cards": {
+      "p640": {
+        "name": "TruVision 640 PRO",
+        "lead": "Leistungsstarker LWIR-Wärmebildkern",
+        "points": ["640 × 480", "Pixelabstand 12 µm", "<20 mK NETD", "Echtzeitausgabe mit 60 Hz", "Integrierte KI", "NDAA-konform"],
+        "alt": "Wärmebildkern TruVision 640 PRO"
+      },
+      "p1280": {
+        "name": "TruVision 1280 PRO MAX",
+        "lead": "Hochauflösender LWIR-Wärmebildkern mit integrierter KI für anspruchsvolle Bildgebungsanwendungen.",
+        "points": ["Auflösung 1280 × 1024", "Pixelabstand 12 µm", "<20 mK NETD", "Bildfrequenz 60 Hz", "Integrierte KI", "NDAA-konform"],
+        "alt": "Wärmebildkern TruVision 1280 PRO MAX"
+      },
+      "erg": {
+        "name": "ERG1045",
+        "lead": "Edge-KI-Bildprozessor für leistungsstarkes maschinelles Sehen, Analytik und intelligente Systeme.",
+        "points": ["Edge-KI-Verarbeitung", "NPU mit 4 TOPS", "Onboard-KI", "Bildverarbeitung in Echtzeit", "Offenes SDK", "Low-SWaP-Architektur"],
+        "alt": "Chip des Edge-KI-Bildprozessors ERG1045"
+      },
+      "pixel": {
+        "name": "Pixel Lock",
+        "lead": "Zielverfolgung in Echtzeit für eine präzise und kontinuierliche Zielaufschaltung.",
+        "points": ["Zielverfolgung in Echtzeit", "Zielaufschaltung", "Verfolgung auf Pixelebene", "Kontinuierliche Verfolgung", "Verarbeitung mit geringer Latenz", "Präzise Zielverfolgung"],
+        "alt": "Wärmebild eines Luftfahrzeugs, im Zielrahmen aufgeschaltet"
+      },
+      "npu": {
+        "name": "NPU Lock",
+        "lead": "Erkennung durch Onboard-KI und intelligentes Zielverständnis auf Basis der NPU-Verarbeitung.",
+        "points": ["Erkennung durch Onboard-KI", "Zielerkennung", "KI-Klassifizierung", "Semantische Verfolgung", "NPU-Verarbeitung", "KI in Echtzeit"],
+        "alt": "Wärmebild-Luftaufnahme eines Fahrzeugs, von der Onboard-KI erkannt und beschriftet"
+      }
+    }
+  },
+  "software": {
+    "eyebrow": "Softwareintegration",
+    "title": "Software, zugeschnitten auf Ihr Bildgebungssystem",
+    "body": "Wir entwickeln maßgeschneiderte Softwarelösungen für Wärmebildkameras und Bildgebungsmodule – darunter KI-gestützte Detektion, Videoverarbeitung und kundenspezifische Schnittstellen für anspruchsvolle Anwendungen.",
+    "cta": "Softwareprojekt besprechen",
+    "items": [
+      { "title": "Kamerasteuerung", "text": "Konfiguration & Steuerung" },
+      { "title": "Bildverarbeitung", "text": "Bildverbesserung in Echtzeit" },
+      { "title": "KI-Integration", "text": "Detektion & Verfolgung" },
+      { "title": "Video-Streaming", "text": "Video in Echtzeit" },
+      { "title": "Individuelle Schnittstellen", "text": "Anwendungsspezifische UI" }
+    ]
+  },
+  "why": {
+    "eyebrow": "Warum ERGLON",
+    "title": "Europäische Lieferkette. Schnelle Skalierung.",
+    "body": "Intelligente Bildgebungskomponenten aus Europa – für schnelle Integration, skalierbare Produktion und OEM-Anwendungen.",
+    "items": ["Lieferung aus EU/NATO", "NDAA-konform", "Offenes SDK", "Geringes SWaP-C", "Schnelle Produktion", "Kurze Lieferzeiten", "OEM-Anpassung"]
+  },
+  "build": {
+    "eyebrow": "Mit ERGLON entwickeln",
+    "title": "Gemeinsam zu Ihrer Bildgebungslösung",
+    "body": "Beschreiben Sie uns Ihre Anforderungen an die Bildgebung, Ihren Bedarf an OEM-Integration oder Ihr individuelles Softwareprojekt. Unser Team hilft Ihnen, die passende Lösung zu finden."
+  }
+}

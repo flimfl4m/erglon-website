@@ -1,0 +1,36 @@
+{
+  "eyebrow": "About Erglon Group LTD",
+  "title": "European Intelligent Imaging",
+  "lead": "ERGLON is a European manufacturer of intelligent EO/IR imaging components and edge-AI technologies for UAV, C-UAS, defense, surveillance and autonomous systems.",
+  "imageAlt": "ERGLON thermal imaging products",
+  "image2Alt": "ERGLON engineering",
+  "expertise": {
+    "eyebrow": "Our Expertise",
+    "items": [
+      { "title": "Advanced EO/IR Imaging", "text": "ERGLON develops compact LWIR, SWIR, NIR and multispectral imaging components for UAV, C-UAS, defense, surveillance and autonomous systems. Our thermal cores combine high-sensitivity detectors, advanced ISP processing, open interfaces and edge AI in compact, low-SWaP architectures optimized for OEM integration." },
+      { "title": "Imaging, Processing & Edge AI", "text": "ERGLON brings imaging, processing and edge intelligence together in compact, OEM-ready architectures. From thermal and multispectral sensors to advanced image processing and onboard AI, our technologies are designed for demanding applications where size, weight, power and real-time performance matter." },
+      { "title": "Engineering for OEM Integration", "text": "Our imaging components are engineered for integration into mission-critical systems. We focus on compact form factors, low-SWaP architectures, reliable interfaces and production-ready solutions that enable our customers to develop and scale their own platforms." }
+    ]
+  },
+  "why": {
+    "eyebrow": "Why Choose Erglon?",
+    "items": [
+      { "title": "European Supply Chain", "text": "European manufacturing and supply for intelligent imaging components." },
+      { "title": "NDAA-Compliant Solutions", "text": "Imaging technologies designed for defense and security applications." },
+      { "title": "Open Integration", "text": "Open SDKs and interfaces designed for OEM integration and customization." },
+      { "title": "Rapid Production & Short Lead Times", "text": "Scalable production capabilities for customers who need faster availability." }
+    ]
+  },
+  "vision": {
+    "eyebrow": "Our Vision",
+    "quotes": [
+      "ERGLON is building a European intelligent-imaging platform connecting sensors, processing and edge AI for the next generation of autonomous, defense and security systems.",
+      "Our goal is to make advanced imaging more accessible to OEMs through compact architectures, open integration, scalable production and rapid delivery."
+    ]
+  },
+  "build": {
+    "eyebrow": "Build with ERGLON",
+    "text": "From thermal and multispectral imaging to edge AI processing, ERGLON provides the technologies and engineering support needed to build next-generation imaging systems.",
+    "cta": "Get in touch"
+  }
+}

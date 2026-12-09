@@ -1,0 +1,145 @@
+{
+  "name": "SVGA060",
+  "summary": "Serie SVGA060: 800×600, 0.6″, píxeles de 15 µm; a todo color básico, a todo color de alto brillo o verde monocromo de alto brillo. Modelo insignia de gama de entrada para observación de gama alta, puntería y más.",
+  "description_md": "## Características del producto\n\n- Admite 24bit-RGB, 8/16/24bit-YCbCr y BT.656\n- Modo de consumo ultrabajo para diseños de consumo extremadamente bajo\n- Modo de atenuación PWM que mantiene constante el balance de blancos\n- Alto contraste, gamma integrada y curva ajustable\n- Función de ajuste digital del brillo y del contraste de la imagen\n- Sensor de temperatura integrado que permite leer la temperatura de la pantalla en tiempo real\n- Admite el ajuste de la posición de visualización de la imagen y la función de desplazamiento temporizado\n- Admite el volteo horizontal/vertical de la imagen",
+  "highlights": [
+    "800×600 · 0.6″",
+    "Tamaño de píxel de 15 µm",
+    "RGB en barras",
+    "Contraste 10000:1",
+    "25Hz~75Hz",
+    "-45°C~+65°C"
+  ],
+  "tables": [
+    {
+      "title": "Características del producto",
+      "columns": [
+        "Serie de producto",
+        "OLP060SVC01",
+        "OLP060SVC02",
+        "OLP060SVG01",
+        "OLP060SVC03"
+      ],
+      "rows": [
+        [
+          "Características",
+          "A todo color, bajo consumo",
+          "A todo color, alto brillo",
+          "Verde monocromo, brillo ultraalto",
+          "A todo color, brillo ultraalto"
+        ],
+        [
+          "Resolución",
+          "800×600",
+          "800×600",
+          "800×600",
+          "800×600"
+        ],
+        [
+          "Tamaño de píxel",
+          "15µm×15µm",
+          "15µm×15µm",
+          "15µm×15µm",
+          "15µm×15µm"
+        ],
+        [
+          "Tamaño de pantalla",
+          "0.6″ (12.0mm×9.0mm)",
+          "0.6″ (12.0mm×9.0mm)",
+          "0.6″ (12.0mm×9.0mm)",
+          "0.6″ (12.0mm×9.0mm)"
+        ],
+        [
+          "Disposición de píxeles",
+          "RGB en barras",
+          "RGB en barras",
+          "RGB en barras",
+          "RGB en barras"
+        ],
+        [
+          "Uniformidad de brillo",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Contraste",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Escala de grises",
+          "256 niveles",
+          "256 niveles",
+          "256 niveles",
+          "256 niveles"
+        ],
+        [
+          "Frecuencia de refresco",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz"
+        ],
+        [
+          "Interfaz de vídeo",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R"
+        ],
+        [
+          "Brillo máximo",
+          "300nit",
+          "800nit",
+          "10000nit",
+          "4000nit"
+        ],
+        [
+          "Brillo típico",
+          "100nit",
+          "800nit",
+          "5000nit",
+          "4000nit"
+        ],
+        [
+          "Consumo típico",
+          "40mW@25Hz",
+          "300mW",
+          "150mW",
+          "360mW"
+        ],
+        [
+          "Tensión de alimentación (analógica)",
+          "+5V",
+          "+5V",
+          "+5V",
+          "+5V"
+        ],
+        [
+          "Tensión de alimentación (digital)",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V"
+        ],
+        [
+          "Temperatura de funcionamiento",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Micropantalla OLED SVGA060, vista frontal",
+    "Micropantalla OLED SVGA060 que muestra una imagen, vista en ángulo",
+    "Micropantalla OLED SVGA060 que muestra una imagen, vista frontal",
+    "Micropantalla OLED SVGA060, vista trasera en ángulo de la placa controladora con su conector"
+  ]
+}

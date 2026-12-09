@@ -1,0 +1,15 @@
+{
+  "home": "Home",
+  "products": "Prodotti",
+  "specsLink": "Specifiche",
+  "quoteTitle": "Richiesta di preventivo",
+  "quoteLead": "Descriveteci l’applicazione, le quantità e le tempistiche. I nostri ingegneri vi risponderanno via e-mail.",
+  "docsTitle": "Richiesta di documentazione",
+  "docsLead": "I documenti tecnici sono disponibili su richiesta. Indicateci chi siete e vi contatteremo.",
+  "notFoundTitle": "Prodotto non trovato",
+  "galleryOpen": "Apri l’immagine {n} di {total}",
+  "galleryPrev": "Immagine precedente",
+  "galleryNext": "Immagine successiva",
+  "galleryLabel": "Visualizzatore di immagini",
+  "videoPlay": "Riproduci video"
+}

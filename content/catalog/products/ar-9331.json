@@ -1,0 +1,41 @@
+{
+  "slug": "ar-9331",
+  "category": "edge-ai-processors",
+  "sort": 30,
+  "status": "published",
+  "name": "AR 9331",
+  "sku": "AR9331",
+  "summary": "SoC for mid-to-high-end professional security, pan-security, automotive and consumer electronics: quad-core A53, 3.2 TOPs INT8 NPU, security-grade 8MP @30fps ISP, H.264/265 encoding.",
+  "description_md": "## Product Features\n\n- **CPU:** Dual-Core A53\n- **Thermal Imaging ISP:** supports 640×512, 384×288, and 256×192 resolutions\n- **Low-Light ISP:** 5MP at 30fps, Gen2\n- **Dual-light Fusion Engine:** supported\n- **Neural Processing Unit:** 2.0 Tops NPI (Gen3)\n- **Interfaces:** 2× MIPI Input + 1× MIPI Output, 1× DVP Input",
+  "highlights": [
+    "Thermal ISP: 640×512, 384×288, 256×192",
+    "Dual-light fusion engine",
+    "H.264/265 encoding",
+    "2× MIPI in + 1× MIPI out",
+    "1× DVP input"
+  ],
+  "specs": [],
+  "tables": [],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/ar-9331/fb9f2e12c24ada73cb07638c72593fcf.png",
+      "alt": "Artosyn AR9331 system-on-chip package"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Artosyn Thermal Night Vision Introduction",
+      "kind": "other",
+      "access": "public",
+      "file": "/files/artosyn-thermal-night-vision-introduction.pdf"
+    }
+  ],
+  "related": [
+    "ar-9341",
+    "ar-9321",
+    "erg-1045",
+    "ar-s33"
+  ]
+}

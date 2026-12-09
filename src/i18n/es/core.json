@@ -1,0 +1,29 @@
+{
+  "eyebrow": "Dentro del núcleo",
+  "title": "Percibir. Procesar. Comprender.",
+  "lead": "Desplácese para desmontar un núcleo térmico TruVision 640 PRO capa a capa, desde la óptica hasta las interfaces.",
+  "caption": "Vista explosionada ilustrativa",
+  "listLabel": "Componentes del núcleo, de delante atrás",
+  "stillAlt": "Vista explosionada ilustrativa de un núcleo térmico TruVision 640 PRO con sus componentes separados a lo largo del eje óptico",
+  "assembledAlt": "Núcleo térmico TruVision 640 PRO, montado",
+  "stages": [
+    { "key": "sense", "index": "01", "title": "Percibir", "caption": "Imagen LWIR / SWIR / NIR / CMOS", "text": "Detectores LWIR de alta sensibilidad con paso de píxel de 12 µm y NETD inferior a 20 mK, junto con imagen SWIR, NIR y CMOS." },
+    { "key": "process", "index": "02", "title": "Procesar", "caption": "ERG1045: IA en el borde / procesador de imagen", "text": "El procesamiento ISP avanzado y la IA a bordo convierten los datos en bruto del sensor en vídeo mejorado en tiempo real a 60 Hz, en una arquitectura compacta de bajo SWaP." },
+    { "key": "understand", "index": "03", "title": "Comprender", "caption": "Pixel Lock / NPU Lock / seguimiento / reconocimiento / fusión", "text": "Pixel Lock mantiene una fijación precisa y continua sobre el blanco. NPU Lock añade reconocimiento y clasificación por IA a bordo." }
+  ],
+  "parts": [
+    { "key": "optics", "title": "Óptica LWIR", "text": "Kits con ópticas de 4.9 mm, 9 mm, 19 mm y 50 mm" },
+    { "key": "shutter", "title": "Obturador integrado con FFC", "text": "Corrección de no uniformidad integrada" },
+    { "key": "detector", "title": "Detector LWIR", "text": "640 × 480, paso de píxel de 12 µm, NETD < 20 mK, 8 µm – 14 µm" },
+    { "key": "isp", "title": "ISP térmico y acelerador de IA", "text": "Mejora de imagen en tiempo real, fusión de sensores, detección de objetos y reconocimiento de blancos en el borde" },
+    { "key": "storage", "title": "64 GB de memoria interna", "text": "Ampliable por SDIO: hasta 4–6 horas de grabación continua" },
+    { "key": "interfaces", "title": "Interfaces", "text": "Vídeo USB y analógico, alimentación de amplio rango, SDK abierto" },
+    { "key": "body", "title": "Diseño robusto de estilo MIL", "text": "Compacto, de bajo consumo, estanco y resistente a impactos, 12.5 g" }
+  ],
+  "feed": {
+    "label": "Señal del sensor",
+    "status": "Fijado",
+    "caption": "Pixel Lock / NPU Lock / seguimiento / reconocimiento / fusión"
+  },
+  "cta": "Ver el TruVision 640 PRO"
+}

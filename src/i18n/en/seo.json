@@ -1,0 +1,15 @@
+{
+  "siteName": "ERGLON",
+  "home": { "title": "ERGLON | EU/NATO-Made Thermal Imaging & Edge AI Components", "description": "European manufacturer of intelligent EO/IR imaging components and edge-AI technologies for UAV, C-UAS, defense and autonomous systems. NDAA-compliant, Open SDK." },
+  "about": { "title": "About Us | ERGLON", "description": "ERGLON is a European manufacturer of intelligent EO/IR imaging components and edge-AI technologies for UAV, C-UAS, defense, surveillance and autonomous systems." },
+  "products": { "title": "Thermal Cores, Edge AI Processors & Microdisplays | ERGLON", "description": "TruVision LWIR thermal cores and kits, the ERG1045 edge AI processor, media processors and OLED and FLCOS microdisplays. Request a quote for your OEM project." },
+  "product": { "title": "{name} — {category} | ERGLON" },
+  "oled": { "title": "oLED Displays | ERGLON", "description": "How oLED microdisplays compare with LCD: picture quality, response time, energy efficiency and lifespan, and the microdisplays ERGLON supplies." },
+  "processors": { "title": "Next Level Media Processors | ERGLON", "description": "Media processors for demanding imaging and multimedia applications: hardware acceleration, AI, low power, connectivity and security." },
+  "news": { "title": "News, Insights and Program Projects | ERGLON", "description": "ERGLON company news and events, and the publicity for its EU-funded projects." },
+  "post": { "title": "{title} | ERGLON" },
+  "contact": { "title": "Contact Us | ERGLON", "description": "Call +359 (898) 612-354, email info@erglon.com or send ERGLON a message about thermal cores, edge AI processors or an OEM project." },
+  "terms": { "title": "Terms & Conditions of Sale | ERGLON", "description": "The terms and conditions under which ERGLON sells its products." },
+  "privacy": { "title": "Privacy Policy | ERGLON", "description": "How ERGLON collects, uses and protects personal data." },
+  "notFound": { "title": "Page not found | ERGLON", "description": "The page you're looking for doesn't exist or has moved." }
+}

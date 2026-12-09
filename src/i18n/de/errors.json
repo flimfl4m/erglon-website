@@ -1,0 +1,9 @@
+{
+  "notFound": {
+    "eyebrow": "Fehler 404",
+    "title": "Signal verloren",
+    "text": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "home": "Zur Startseite",
+    "products": "Produkte ansehen"
+  }
+}

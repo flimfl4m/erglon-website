@@ -1,0 +1,162 @@
+{
+  "name": "XGA039",
+  "summary": "Serie XGA039: 1024×768, 0.39″, Pixelgröße 7.8 µm; Vollfarbe (Basis), Vollfarbe mit hoher Helligkeit oder einfarbig Grün mit hoher Helligkeit. Einsatz in Nachtsicht, Wärmebildtechnik, HMDs, digitalen Zielgeräten, EVFs und FPV.",
+  "description_md": "## Produktmerkmale\n\n- Unterstützt 24bit-RGB und 8/16/24bit-YCbCr\n- Geringe Leistungsaufnahme, Helligkeitsregelung per PWM, gleichbleibender Weißabgleich\n- Hoher Kontrast, integrierte Gammakorrektur, einstellbare Kurve\n- Digitale Einstellung von Bildhelligkeit und Kontrast\n- Integrierter Temperatursensor, Displaytemperatur in Echtzeit auslesbar\n- Adaptive Helligkeitsregelung, klare Darstellung bei hohen und tiefen Temperaturen\n- Horizontale/vertikale Bildspiegelung und frei einstellbare Anzeigeposition\n- Kompatibel mit niedrig aufgelösten Bildern, die an beliebiger Stelle des Displays angezeigt werden können",
+  "highlights": [
+    "1024×768 · 0.39″",
+    "Pixelgröße 7.8 µm",
+    "RGB-Hexagon",
+    "Kontrast 10000:1",
+    "25Hz – 75Hz",
+    "-20°C~+65°C"
+  ],
+  "tables": [
+    {
+      "title": "Kenndaten",
+      "columns": [
+        "Produktserie",
+        "GZ039PBC01",
+        "GZ039PBC06",
+        "GZ039PBG01",
+        "GZ039PBG03",
+        "GZ039PBC07"
+      ],
+      "rows": [
+        [
+          "Merkmale",
+          "Farbe, Niederspannung",
+          "Farbe, Hochleistung",
+          "Einfarbig Grün, hohe Helligkeit",
+          "Einfarbig Grün, ultrahell",
+          "Vollfarbe, ultrahell"
+        ],
+        [
+          "Auflösung",
+          "1024×768",
+          "1024×768",
+          "1024×768",
+          "1024×768",
+          "1024×768"
+        ],
+        [
+          "Pixelgröße",
+          "7.8µm×7.8µm",
+          "7.8µm×7.8µm",
+          "7.8µm×7.8µm",
+          "7.8µm×7.8µm",
+          "7.8µm×7.8µm"
+        ],
+        [
+          "Displaygröße",
+          "0.39″ (8.14mm×6.15mm)",
+          "0.39″ (8.14mm×6.15mm)",
+          "0.39″ (8.14mm×6.15mm)",
+          "0.39″ (8.14mm×6.15mm)",
+          "0.39″ (8.14mm×6.15mm)"
+        ],
+        [
+          "Pixelanordnung",
+          "RGB-Hexagon",
+          "RGB-Hexagon",
+          "RGB-Hexagon",
+          "RGB-Hexagon",
+          "RGB-Hexagon"
+        ],
+        [
+          "Helligkeitshomogenität",
+          "≥90%",
+          "≥90%",
+          "≥90%",
+          "≥90%",
+          "≥90%"
+        ],
+        [
+          "Kontrast",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Graustufen",
+          "256 Stufen",
+          "256 Stufen",
+          "256 Stufen",
+          "256 Stufen",
+          "256 Stufen"
+        ],
+        [
+          "Bildwiederholrate",
+          "25Hz – 75Hz",
+          "25Hz – 75Hz",
+          "25Hz – 75Hz",
+          "25Hz – 75Hz",
+          "25Hz – 75Hz"
+        ],
+        [
+          "Videoschnittstelle",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656"
+        ],
+        [
+          "Maximale Helligkeit",
+          "200nit",
+          "400nit",
+          "1000nit",
+          "8000nit",
+          "4000nit"
+        ],
+        [
+          "Typische Helligkeit",
+          "150nit",
+          "200nit",
+          "500nit",
+          "4000nit",
+          "4000nit"
+        ],
+        [
+          "Typische Leistungsaufnahme",
+          "150mW",
+          "120mW",
+          "90mW",
+          "130mW",
+          "270mW"
+        ],
+        [
+          "Versorgungsspannung (analog)",
+          "+3.3V",
+          "+5V",
+          "+5V",
+          "+5V",
+          "+5V"
+        ],
+        [
+          "Versorgungsspannung (digital)",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V"
+        ],
+        [
+          "Betriebstemperatur",
+          "-20°C~+65°C",
+          "-20°C~+65°C",
+          "-20°C~+65°C",
+          "-20°C~+65°C",
+          "-20°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "OLED-Mikrodisplay XGA039, Schrägansicht",
+    "OLED-Mikrodisplay XGA039, schräge Rückansicht mit Flexkabelanschluss",
+    "OLED-Mikrodisplay XGA039 mit angezeigtem Bild, Schrägansicht",
+    "OLED-Mikrodisplay XGA039, Rückansicht"
+  ]
+}

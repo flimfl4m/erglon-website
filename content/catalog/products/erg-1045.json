@@ -1,0 +1,39 @@
+{
+  "slug": "erg-1045",
+  "category": "edge-ai-processors",
+  "sort": 10,
+  "status": "published",
+  "name": "ERG 1045",
+  "sku": "ERG1045",
+  "summary": "SoC for high-end professional security, smart transportation and robotics: quad-core A53, 600MHz RISC co-processor, CEVA XM6 DSP, 4 TOPs NPU, 1280 thermal + 4K@30 low-light ISP, H.264/265 codec.",
+  "description_md": "Engineered for absolute dominance in intelligent detection, the ERG1045 is a highly integrated, feature-rich System-on-a-Chip (SoC) built to power the next generation of advanced vision platforms.\n\nWhether you are developing high-end smart surveillance, industrial inspection drones, or advanced thermal imaging systems, the ERG1045 delivers uncompromising performance. By pairing a robust Quad-core A53 processor with a dedicated Gen2 4-TOPS Neural Processing Unit (NPU) and a CEVA XM6 DSP, this core processes complex AI detection algorithms right at the edge with zero latency.\n\nThe ERG1045 stands apart with its dual-threat imaging superiority: it seamlessly handles both 1280-resolution thermal imaging and 4K@30 low-light CMOS vision. This ensures crystal-clear, actionable data in pitch-black, high-contrast, or visually obscured environments.\n\nFurthermore, the ERG1045 provides military-grade data protection with a comprehensive hardware security subsystem (AES, DES, 3DES, RSA) and ultra-flexible integration via a massive array of I/O interfaces (USB 3.2, CAN, multiple MIPI lanes).\n\nWhy choose the ERG1045? It replaces multiple discrete components with a single, highly efficient SoC—lowering your BOM costs, accelerating your time-to-market, and giving your products the ultimate competitive edge in AI and thermal detection.\n\nBuild smarter. See further. Dominate the market with the ERG1045.\n\n## Functional block diagram\n\n- **CPU subsystem:** 4× A53 @ 1.8GHz with 32KB/32KB L1 cache, 512KB L2 cache, NEON/FPU and Coresight; NA900 RISC-V @ 600MHz\n- **AI subsystem:** CEVA DSP XM6 @ 1GHz; NPU 4T eOPS\n- **Vision subsystem:** ISP (4K@60fps RGB, 1080p@60fps IR, 3A/Demosaic, 2D/3D-denoise, 3F/2F-Frame WDR, 6-DoF EIS, Rolling-shutter Correct, Mirror/Flip, Bad Pixel Correct, Tone Mapping); Scaler; IFC; IVE; MIPI CSI (in), DVP (in); MIPI DSI (out), DVP (out)\n- **Video subsystem:** H.265/H.264 Codec (H.265: Main@L5.1 High tier; H.264: BP/MP/HP@L5.2); JPEG; GE2D; GDC ×3; Display Engine ×2\n- **Security subsystem:** AES/DES/3DES; RSA1024/2048/4096; TROOT; HASH; TZC400; 4Kbit Efuse; Registers/Timer/UART/WDT; SPAcc; TRNG_PKA\n- **Peripherals:** RTC; I2Cs ×6; SPIs; UARTs ×7; PVT; TS; PWMs ×10; SAR ADC; GPIO ×128; CAN FD\n- **Interconnect:** NOC bus (AMBA3.0/AMBA4.0)\n- **Memory and storage:** DDRC for DDR4/DDR3/DDR3L/LPDDR3; EMMC5.1 for eMMC; QSPI for NAND and NOR flash; SD3.0/SDIO3.0 ×3 for SD card or Wi-Fi\n- **External interfaces:** USB3.0/DP Rx Combo (USB 3, DisplayPort Rx); GMAC (GB-Ethernet PHY); LVDS TX (LVDS screen); MIPI CSI (MIPI sensor); MIPI DSI ×2 (MIPI LCD); DVP IN (DVP sensor); DVP OUT (LCD); I2S master/slave (audio codec); Audio Codec (mic/speaker)",
+  "highlights": [
+    "Quad-core A53 CPU",
+    "4 TOPs NPU",
+    "CEVA XM6 DSP",
+    "600MHz RISC co-processor",
+    "1280-resolution thermal imaging",
+    "4K@30 low-light vision ISP"
+  ],
+  "specs": [],
+  "tables": [],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/erg-1045/Erglon-procesors-erg1045.webp",
+      "alt": "Erglon ERG1045 system-on-chip package"
+    },
+    {
+      "src": "assets/71597bd669b938af.webp",
+      "alt": "ERG1045 functional block diagram: CPU, AI, vision, video and security subsystems, peripherals and memory and I/O controllers on a NOC bus (described in full under Functional block diagram)"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "ar-9341",
+    "ar-9331",
+    "ar-9321",
+    "ar-s33"
+  ]
+}

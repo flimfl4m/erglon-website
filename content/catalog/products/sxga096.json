@@ -1,0 +1,121 @@
+{
+  "slug": "sxga096",
+  "category": "microdisplays",
+  "sort": 30,
+  "status": "published",
+  "name": "SXGA+096",
+  "sku": "SXGA+096",
+  "summary": "High brightness, a wide color gamut and high resolution. A new generation of customized solutions, ideal for AR/VR head-mounted devices and other near-eye display applications.",
+  "description_md": "## Product Features\n\n- High brightness, high contrast, high color gamut\n- Dual LVDS interface, compatible with VESA/JEIDA standard video format\n- Support I2C universal serial protocol, online configuration image movement, mirror display, brightness/contrast adjustment\n- Built-in temperature sensor for automatic temperature-brightness-Gamma calibration to maintain consistent temperature display\n- Built-in PWM mode dimming function, which can ensure the color temperature and Gamma consistency under the full brightness range",
+  "highlights": [
+    "1400×1050",
+    "0.96″ diagonal",
+    "Full color or mono green",
+    "Dual LVDS",
+    "60Hz",
+    "1.8V, 3.3V, 5V"
+  ],
+  "specs": [],
+  "tables": [
+    {
+      "title": "Product characteristics",
+      "columns": [
+        "Type",
+        "Full color",
+        "Mono green"
+      ],
+      "rows": [
+        [
+          "Resolution",
+          "1400×1050",
+          "1400×1050"
+        ],
+        [
+          "Reserve physical pixels",
+          "1440×1060",
+          "1440×1060"
+        ],
+        [
+          "Pixel arrangement",
+          "RGB Bar",
+          "RGB Bar"
+        ],
+        [
+          "Sub-pixel size",
+          "14µm×4.66µm, 14µm×4.66µm, 14µm×4.68µm",
+          "14µm×14µm"
+        ],
+        [
+          "Display area",
+          "19.6mm×14.7mm (0.96″ diagonally)",
+          "19.6mm×14.7mm (0.96″ diagonally)"
+        ],
+        [
+          "Structure size",
+          "28mm×24.7mm×4.3mm",
+          "28mm×24.7mm×4.3mm"
+        ],
+        [
+          "Typical Refresh Rate",
+          "60Hz",
+          "60Hz"
+        ],
+        [
+          "Input video signal format",
+          "Dual LVDS",
+          "Dual LVDS"
+        ],
+        [
+          "Maximum brightness",
+          "5000 cd/m²",
+          "16000 cd/m²"
+        ],
+        [
+          "Recommended brightness range",
+          "40 cd/m²~5000 cd/m²",
+          "0 cd/m²~16000 cd/m²"
+        ],
+        [
+          "Voltage",
+          "1.8V, 3.3V, 5V",
+          "1.8V, 3.3V, 5V"
+        ]
+      ]
+    }
+  ],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/sxga096/f641c2c62dccf0a1fdee99683f0a690a.jpg",
+      "alt": "SXGA+096 OLED microdisplay showing a full-color image, angled view"
+    },
+    {
+      "src": "recovered/products/images/sxga096/7e399e52d1d764c0e678407456aafa9a.jpg",
+      "alt": "SXGA+096 OLED microdisplay showing a mono-green image, front view"
+    },
+    {
+      "src": "recovered/products/images/sxga096/90c6326aad1412737d1b7f4e940bb459.jpg",
+      "alt": "SXGA+096 OLED microdisplay showing a full-color image, front view"
+    },
+    {
+      "src": "recovered/products/images/sxga096/ac2e9b9e75e19bcaaccc1f28169d9e05.jpg",
+      "alt": "SXGA+096 OLED microdisplay showing a mono-green image, angled view"
+    },
+    {
+      "src": "recovered/products/images/sxga096/bd4a2cbc900428903c1227472f50c4cf.jpg",
+      "alt": "SXGA+096 OLED microdisplay showing a monochrome image, angled view"
+    },
+    {
+      "src": "recovered/products/images/sxga096/43e877c4c9e40e24f578c7e59f76ccee.jpg",
+      "alt": "SXGA+096 OLED microdisplay, rear view with the connector"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "xga039",
+    "sxga060",
+    "xga061",
+    "svga060"
+  ]
+}

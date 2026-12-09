@@ -1,0 +1,179 @@
+{
+  "name": "CMOS 3840×2160 HD",
+  "summary": "Cámara NIR para drones: Sony Starvis 3840 × 2160, CMOS de 1.45 µm, NIR 0.4–0.98 µm, 32 GB eMMC, 60 Hz, estanca y resistente a impactos. Óptica de 3.2 mm (campo de visión de 99.7°) o de 6.5 mm (49.1°). Optimizada para plataformas UAV.",
+  "description_md": "La cámara CMOS para drones reúne numerosas funciones en un diseño de estilo MIL para servicio intensivo y facilita la detección gracias a su IA integrada. Incorpora un detector CMOS de alta sensibilidad de 1.45 micras con HDR integrado. Su memoria interna de 32Gb proporciona 4-6 horas de grabación continua sobre el terreno. Su diseño para servicio intensivo permite utilizarla en drones y sistemas de vigilancia con una intervención humana mínima. La combinación de todas estas características físicas con la grabación integrada, las opciones de alimentación externa, la superposición ampliada, las interfaces de vídeo por el puerto USB Type-C o analógico, las diversas paletas de imagen y los 32GB de almacenamiento interno convierte a la cámara CMOS para drones en uno de los componentes más versátiles y ligeros de la familia de productos para drones irARM.",
+  "highlights": [
+    "Sony Starvis 3840 × 2160 · 1.45 µm",
+    "NIR 0.4 µm – 0.98 µm",
+    "32 GB eMMC",
+    "60 Hz",
+    "Óptica de 3.2 mm o 6.5 mm",
+    "Estanca y resistente a impactos"
+  ],
+  "specs": [
+    {
+      "title": "Información",
+      "rows": [
+        {
+          "label": "Tipo de detector",
+          "value": "Sony Starvis CMOS, 1.45 µm"
+        },
+        {
+          "label": "Formato de matriz",
+          "value": "3840 × 2160"
+        },
+        {
+          "label": "HDR",
+          "value": "Integrado"
+        },
+        {
+          "label": "Almacenamiento interno",
+          "value": "32 GB EMMC"
+        },
+        {
+          "label": "Tiempo de grabación",
+          "value": "4–6 horas"
+        },
+        {
+          "label": "Frecuencia de imagen",
+          "value": "60 Hz"
+        },
+        {
+          "label": "Zoom digital",
+          "value": "1×, 2×, 4×, 8×, 10×"
+        },
+        {
+          "label": "Paletas de color",
+          "value": "Ajustables"
+        },
+        {
+          "label": "Superposición",
+          "value": "Superposición completa integrada"
+        },
+        {
+          "label": "Balance de blancos",
+          "value": "Disponible"
+        },
+        {
+          "label": "Rango espectral",
+          "value": "NIR 0.4 µm – 0.98 µm"
+        },
+        {
+          "label": "Imagen en imagen (PiP)",
+          "value": "Disponible"
+        },
+        {
+          "label": "Modo de espera",
+          "value": "Disponible"
+        },
+        {
+          "label": "Salida de vídeo",
+          "value": "Analógica o USB Type-C"
+        },
+        {
+          "label": "Grabación de vídeo integrada",
+          "value": "Disponible"
+        },
+        {
+          "label": "Captura de imágenes integrada",
+          "value": "Disponible"
+        },
+        {
+          "label": "Alimentación externa",
+          "value": "Compatible"
+        },
+        {
+          "label": "Estanco",
+          "value": "Sí"
+        },
+        {
+          "label": "Resistente a impactos",
+          "value": "Sí"
+        },
+        {
+          "label": "Garantía",
+          "value": "3 años"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Especificaciones técnicas",
+      "columns": [
+        "Característica",
+        "HD 3840 6.5mm",
+        "HD 3840 3.2mm"
+      ],
+      "rows": [
+        [
+          "Óptica",
+          "6.5 mm",
+          "3.2 mm"
+        ],
+        [
+          "Campo de visión (H × V)",
+          "49.08° × 27.61°",
+          "99.70° × 56.08°"
+        ],
+        [
+          "Detector",
+          "Sony Starvis 3840 × 2160, 1.45 µm",
+          "Sony Starvis 3840 × 2160, 1.45 µm"
+        ],
+        [
+          "Memoria",
+          "32 GB: hasta 4 horas de vídeo",
+          "32 GB: hasta 4 horas de vídeo"
+        ],
+        [
+          "Encapsulado",
+          "Encapsulado único con USB 3.2 / salida analógica",
+          "Encapsulado único con USB 3.2 / salida analógica"
+        ],
+        [
+          "Tamaño",
+          "21 × 21 × 30 mm (0.9 × 0.9 × 1.18 in)",
+          "21 × 21 × 30 mm (0.9 × 0.9 × 1.18 in)"
+        ],
+        [
+          "Peso",
+          "30 g",
+          "30 g"
+        ]
+      ]
+    },
+    {
+      "title": "Variantes de óptica",
+      "columns": [
+        "Modelo",
+        "Óptica",
+        "Campo de visión (H × V)",
+        "Detección de vehículos",
+        "Detección de personas",
+        "Detección de rostros"
+      ],
+      "rows": [
+        [
+          "HD3840-3",
+          "3.2 mm",
+          "99.70 × 56.08",
+          "1900 m / 4600 ft",
+          "470 m / 1150 ft",
+          "240 m / 570 ft"
+        ],
+        [
+          "HD3840-6.5",
+          "6.5 mm",
+          "49.08 × 27.61",
+          "3800 m / 9200 ft",
+          "950 m / 2300 ft",
+          "470 m / 1150 ft"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Módulo de cámara CMOS 3840×2160 HD con óptica"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "name": "TruVision 320",
+  "summary": "Core termico Erglon TruVision 320: imaging termico di nuova generazione, con precisione e versatilità in un formato compatto.",
+  "description_md": "Cercate un core termico ad alte prestazioni da integrare nel vostro sistema di imaging? Il core termico Erglon TruVision 320 risponde a questa esigenza. Con un passo pixel di 12 µm, questo core compatto offre prestazioni elevate e immagini nitidissime nella gamma spettrale LWIR 8 µm – 14 µm. Il formato matrice 320 × 240 fornisce un ampio livello di dettaglio e l’orientamento regolabile dell’immagine consente di adattare la configurazione alle vostre esigenze specifiche. Il core dispone inoltre di otturatore integrato con FFC, correzione della non uniformità e sovrimpressione completa dei simboli a ogni fotogramma, così da avere sempre a disposizione le informazioni necessarie. Con opzioni come lo streaming video Wi-Fi e USB, la ricarica della batteria, il contacolpi grafico e la bussola grafica, è un core tanto versatile quanto potente.\n\nChe stiate realizzando un sistema di imaging su misura o aggiornando quello esistente, il core termico Erglon TruVision 320 è la scelta giusta. Le applicazioni sono molteplici – dall’osservazione notturna della fauna selvatica alle missioni di ricerca e soccorso – e ne fanno uno strumento ideale per ogni impiego dell’imaging termico. Ordinatelo oggi stesso e verificate di persona le prestazioni della tecnologia Erglon.\n\n## Caratteristiche principali\n\n- **Compatto:** peso ridotto (solo 12.5 grammi) e dimensioni contenute (21 × 21 × 19 mm)\n- **8 stili di tavolozza di visualizzazione**\n- **Elevata portata di rilevamento:** rilevamento di una persona fino a 3900 m con obiettivo da 75 mm\n- **Modalità PiP (immagine nell’immagine) integrata**\n- **Risparmio energetico**\n- **Streaming Wi-Fi:** condivisione delle riprese in diretta streaming\n- **Avvio rapido:** meno di 3 secondi\n\n## Opzioni\n\n- Ricarica della batteria\n- Streaming video USB\n- Streaming video Wi-Fi\n- Contacolpi grafico\n- Bussola grafica\n- Comandi a schermo\n- App Android e iOS\n- Reticoli guidati",
+  "highlights": [
+    "320 × 240 · 12 µm",
+    "NETD < 25 mK",
+    "Fino a 60 Hz",
+    "Zoom digitale 1× – 4×",
+    "12 g",
+    "LWIR 8 µm – 14 µm"
+  ],
+  "specs": [
+    {
+      "title": "Informazioni",
+      "rows": [
+        {
+          "label": "Passo pixel",
+          "value": "12 µm"
+        },
+        {
+          "label": "Peso",
+          "value": "12 g"
+        },
+        {
+          "label": "NETD",
+          "value": "< 25 mK"
+        },
+        {
+          "label": "Formato matrice",
+          "value": "320 × 240"
+        },
+        {
+          "label": "Gamma spettrale",
+          "value": "LWIR 8 µm – 14 µm"
+        },
+        {
+          "label": "Zoom digitale",
+          "value": "1× – 4× continuo"
+        },
+        {
+          "label": "Frequenza fotogrammi",
+          "value": "Fino a 60 Hz"
+        },
+        {
+          "label": "Risoluzione video in uscita",
+          "value": "320 × 240"
+        },
+        {
+          "label": "Orientamento immagine",
+          "value": "Regolabile"
+        },
+        {
+          "label": "Correzione della non uniformità",
+          "value": "Otturatore integrato con FFC"
+        },
+        {
+          "label": "Sovrimpressione simboli",
+          "value": "Sovrimpressione completa a ogni fotogramma"
+        },
+        {
+          "label": "Memoria",
+          "value": "Memoria esterna tramite SDIO"
+        },
+        {
+          "label": "Registrazione",
+          "value": "Video e immagini fisse"
+        },
+        {
+          "label": "Streaming Wi-Fi",
+          "value": "Flusso video tramite SDIO"
+        },
+        {
+          "label": "Streaming USB",
+          "value": "Streaming USB 3.0 a 30 FPS"
+        }
+      ]
+    },
+    {
+      "title": "Interfacce",
+      "rows": [
+        {
+          "label": "Canali di controllo",
+          "value": "UART o USB"
+        },
+        {
+          "label": "Canali per periferiche",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Canali video",
+          "value": "CMOS, LVDS, USB"
+        },
+        {
+          "label": "Tensione di ingresso",
+          "value": "3.3 VDC"
+        }
+      ]
+    }
+  ],
+  "image_alts": [
+    "Core termico TruVision 320, vista frontale con la finestra del sensore",
+    "Core TruVision piccolo accanto a un core TruVision 1280 e a una moneta da 1 euro, per confronto"
+  ],
+  "document_titles": [
+    "Specifiche TruVision 320",
+    "Installazione TruVisionPRO 1.1.2.2"
+  ]
+}

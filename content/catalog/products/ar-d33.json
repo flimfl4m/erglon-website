@@ -1,0 +1,42 @@
+{
+  "slug": "ar-d33",
+  "category": "edge-ai-processors",
+  "sort": 60,
+  "status": "published",
+  "name": "AR D33",
+  "sku": "ARD33",
+  "summary": "SoC for drones, sweeping robots, toy robots, depth cameras and other robotics: quad-core A53, 3.2 TOPs, XM6 DSP, binocular depth extraction, 8MP@30fps ISP, H.264/265 encoding and decoding.",
+  "description_md": null,
+  "highlights": [
+    "Quad-core A53 CPU",
+    "3.2 TOPs",
+    "XM6 DSP",
+    "Binocular depth extraction",
+    "8MP@30fps ISP",
+    "H.264/265 encoding and decoding"
+  ],
+  "specs": [],
+  "tables": [],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/ar-d33/f93b69fa8638f2cd74a1f8170c73a899.png",
+      "alt": "Artosyn ARD33 system-on-chip package"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Artosyn Thermal Night Vision Introduction",
+      "kind": "other",
+      "access": "public",
+      "file": "/files/artosyn-thermal-night-vision-introduction.pdf"
+    }
+  ],
+  "related": [
+    "ar-s33",
+    "ar-9321",
+    "ar-9331",
+    "ar-9341"
+  ]
+}

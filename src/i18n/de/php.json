@@ -1,0 +1,89 @@
+{
+  "all": "Alle",
+  "categoriesLabel": "Produktkategorien",
+  "count": "{count} Produkte",
+  "countOne": "{count} Produkt",
+  "learnMore": "Mehr erfahren",
+  "readNote": "Technologiebeitrag lesen",
+  "moreAbout": "Mehr zu dieser Kategorie",
+  "overview": "Übersicht",
+  "gallery": "Galerie",
+  "specifications": "Technische Daten",
+  "fov": "Sichtfeld",
+  "fovH": "Horizontal",
+  "fovV": "Vertikal",
+  "fovCaption": "Sichtfeld: {h} horizontal × {v} vertikal",
+  "video": "Produktvideo",
+  "videoPlay": "Video abspielen",
+  "videoNote": "Lädt den Player von {host}.",
+  "downloads": "Unterlagen & Support",
+  "downloadPdf": "PDF herunterladen",
+  "onRequest": "Auf Anfrage erhältlich",
+  "requestDoc": "Unterlagen anfordern",
+  "related": "Ähnliche Produkte",
+  "kind": {
+    "datasheet": "Datenblatt",
+    "manual": "Handbuch",
+    "software": "Software",
+    "catalog": "Katalog",
+    "other": "Dokument"
+  },
+  "imageOf": "{name}, Bild {n}",
+  "noImage": "Bild folgt in Kürze",
+  "emptyCategory": "In dieser Kategorie gibt es noch keine Produkte.",
+  "newsletterSubject": "Ihre Anmeldung zum ERGLON-Newsletter",
+  "newsletterBody": "Vielen Dank für Ihre Anmeldung zu Unternehmensnachrichten und Produktneuheiten von ERGLON.\n\nFalls Sie dies nicht veranlasst haben oder die Zusendung beenden möchten, verwenden Sie jederzeit diesen Link:\n{link}\n\nErglon Group LTD\n7 Rozova Dolina Blvd, Kazanlak 6100, Bulgarien\n+359 (898) 612-354 · info@erglon.com",
+  "sku": "Art.-Nr.",
+  "news": {
+    "readMore": "Weiterlesen",
+    "attachments": "Dokumente",
+    "empty": "Noch keine Meldungen.",
+    "machine": "Maschinelle Übersetzung",
+    "readOriginal": "Original lesen",
+    "inLanguage": {
+      "en": "Auf Englisch",
+      "fr": "Auf Französisch",
+      "de": "Auf Deutsch",
+      "uk": "Auf Ukrainisch",
+      "it": "Auf Italienisch",
+      "es": "Auf Spanisch",
+      "bg": "Auf Bulgarisch"
+    },
+    "translatedFrom": {
+      "en": "Aus dem Englischen übersetzt. Als Referenz gilt das englische Original.",
+      "fr": "Aus dem Französischen übersetzt. Als Referenz gilt das französische Original.",
+      "de": "Aus dem Deutschen übersetzt. Als Referenz gilt das deutsche Original.",
+      "uk": "Aus dem Ukrainischen übersetzt. Als Referenz gilt das ukrainische Original.",
+      "it": "Aus dem Italienischen übersetzt. Als Referenz gilt das italienische Original.",
+      "es": "Aus dem Spanischen übersetzt. Als Referenz gilt das spanische Original.",
+      "bg": "Aus dem Bulgarischen übersetzt. Als Referenz gilt das bulgarische Original."
+    },
+    "officialFrom": {
+      "en": "Inoffizielle Übersetzung, nur zu Informationszwecken. Maßgeblich sind allein das englische Original und die zugehörigen Dokumente.",
+      "fr": "Inoffizielle Übersetzung, nur zu Informationszwecken. Maßgeblich sind allein das französische Original und die zugehörigen Dokumente.",
+      "de": "Inoffizielle Übersetzung, nur zu Informationszwecken. Maßgeblich sind allein das deutsche Original und die zugehörigen Dokumente.",
+      "uk": "Inoffizielle Übersetzung, nur zu Informationszwecken. Maßgeblich sind allein das ukrainische Original und die zugehörigen Dokumente.",
+      "it": "Inoffizielle Übersetzung, nur zu Informationszwecken. Maßgeblich sind allein das italienische Original und die zugehörigen Dokumente.",
+      "es": "Inoffizielle Übersetzung, nur zu Informationszwecken. Maßgeblich sind allein das spanische Original und die zugehörigen Dokumente.",
+      "bg": "Inoffizielle Übersetzung, nur zu Informationszwecken. Maßgeblich sind allein das bulgarische Original und die zugehörigen Dokumente."
+    },
+    "originalOnly": {
+      "en": "Diese Meldung ist nur auf Englisch verfügbar.",
+      "fr": "Diese Meldung ist nur auf Französisch verfügbar.",
+      "de": "Diese Meldung ist nur auf Deutsch verfügbar.",
+      "uk": "Diese Meldung ist nur auf Ukrainisch verfügbar.",
+      "it": "Diese Meldung ist nur auf Italienisch verfügbar.",
+      "es": "Diese Meldung ist nur auf Spanisch verfügbar.",
+      "bg": "Diese Meldung ist nur auf Bulgarisch verfügbar."
+    },
+    "attachmentsIn": {
+      "en": "Dokumente auf Englisch",
+      "fr": "Dokumente auf Französisch",
+      "de": "Dokumente auf Deutsch",
+      "uk": "Dokumente auf Ukrainisch",
+      "it": "Dokumente auf Italienisch",
+      "es": "Dokumente auf Spanisch",
+      "bg": "Dokumente auf Bulgarisch"
+    }
+  }
+}

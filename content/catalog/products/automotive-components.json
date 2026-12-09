@@ -1,0 +1,27 @@
+{
+  "slug": "automotive-components",
+  "category": "components",
+  "sort": 10,
+  "status": "published",
+  "name": "Automotive components",
+  "sku": null,
+  "summary": "",
+  "description_md": null,
+  "highlights": [],
+  "specs": [],
+  "tables": [],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/automotive-components/2.png",
+      "alt": "Assorted machined metal automotive components"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "leds-for-lighting",
+    "ferroelectric-lcds",
+    "crystal-units-crystal-oscillators"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "fields": {
+    "name": "Nombre y apellidos",
+    "email": "Correo profesional",
+    "emailPlain": "Correo electrónico",
+    "phone": "Teléfono",
+    "company": "Organización / empresa",
+    "country": "País",
+    "topic": "¿En qué podemos ayudarle?",
+    "questionType": "Tipo de consulta",
+    "message": "Requisitos del proyecto / mensaje",
+    "messagePlain": "Mensaje",
+    "requirements": "¿Algún requisito específico?",
+    "product": "Producto",
+    "document": "Documento",
+    "interests": "Me interesa",
+    "note": "Nota",
+    "consent": "Acepto que ERGLON utilice estos datos para responder a mi consulta.",
+    "optional": "opcional",
+    "required": "obligatorio",
+    "website": "Deje este campo vacío"
+  },
+  "placeholders": {
+    "name": "Su nombre",
+    "email": "name@company.com",
+    "phone": "+359 …",
+    "company": "Nombre de la empresa",
+    "message": "Plataforma, cantidades, plazos…",
+    "select": "Seleccione…"
+  },
+  "topics": {
+    "engineering-support": "Soporte de ingeniería",
+    "evaluation-unit": "Solicitar una unidad de evaluación",
+    "product-info": "Información de producto",
+    "datasheet": "Ficha técnica",
+    "oem-integration": "Integración OEM",
+    "customization": "Personalización",
+    "software": "Desarrollo de software",
+    "other": "Otra consulta"
+  },
+  "interests": {
+    "thermal-imaging": "Soluciones de imagen térmica",
+    "connected-devices": "Ingeniería de dispositivos conectados",
+    "thermal-management": "Tecnología de gestión térmica",
+    "custom-engineering": "Soluciones de ingeniería a medida"
+  },
+  "submit": {
+    "inquiry": "Enviar consulta",
+    "support": "Enviar solicitud",
+    "contact": "Enviar mensaje",
+    "quote": "Pedir presupuesto",
+    "docs": "Solicitar documentación",
+    "ceo": "Enviar"
+  },
+  "titles": {
+    "support": "Solicitar soporte de ingeniería",
+    "supportLead": "Cuéntenos brevemente en qué está trabajando. Un ingeniero le responderá por correo electrónico."
+  },
+  "sending": "Enviando…",
+  "privacy": "Solo utilizamos estos datos para responder a su consulta. Más información en nuestra {link}.",
+  "privacyLink": "Política de privacidad",
+  "success": {
+    "title": "Gracias, {name}.",
+    "text": "Su mensaje ha llegado a nuestro equipo. Le responderemos a {email} lo antes posible.",
+    "again": "Enviar otro mensaje"
+  },
+  "failure": "Lo sentimos, no se ha podido enviar su mensaje. No se ha perdido nada de lo que ha escrito. Vuelva a intentarlo, llame al +359 (898) 612-354 o escriba a info@erglon.com.",
+  "errorSummary": "Revise los campos marcados.",
+  "errors": {
+    "required": "Este campo es obligatorio.",
+    "invalid_email": "Introduzca una dirección de correo electrónico válida, como name@company.com.",
+    "too_short": "Es un poco breve. Añada algunos detalles más.",
+    "too_long": "Es demasiado largo.",
+    "invalid_option": "Elija una de las opciones.",
+    "invalid_phone": "Introduzca un número de teléfono válido.",
+    "too_fast": "¡Qué rapidez! Espere un momento y vuelva a enviarlo.",
+    "rate_limited": "Demasiados mensajes desde esta conexión. Inténtelo de nuevo más tarde o escriba a info@erglon.com.",
+    "not_found": "Este producto ya no está disponible.",
+    "consent": "Marque la casilla para que podamos responderle."
+  },
+  "questionTypes": {
+    "engineering": "Ingeniería",
+    "automotive": "Automoción",
+    "odm-oem": "Productos ODM y OEM",
+    "technology": "Avance tecnológico",
+    "products": "Productos",
+    "other": "Otros"
+  }
+}

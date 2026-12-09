@@ -1,0 +1,42 @@
+{
+  "slug": "ar-s33",
+  "category": "edge-ai-processors",
+  "sort": 50,
+  "status": "published",
+  "name": "AR S33",
+  "sku": "AR S33",
+  "summary": "SoC for thermal imaging and low-light markets: quad-core A53, 3.2 TOPs, thermal image processing unit, 4K low-light ISP. Supports dual-light and single-light thermal and low-light designs.",
+  "description_md": "## Product Features\n\n- **CPU:** Quad-core A53\n- **Thermal Imaging ISP:** support for 256 resolution\n- **Low Light Vision ISP:** 4K@30 (Gen2)\n- **DSP:** CEVA XM6\n- **Neural Processing Unit:** 3.2 Tops NPU (Gen2)\n- **Interfaces:** 4× MIPI Input + 1× MIPI Output",
+  "highlights": [
+    "Quad-core A53 CPU",
+    "3.2 TOPs NPU",
+    "CEVA XM6 DSP",
+    "4K@30 low-light vision ISP",
+    "Dual-light and single-light thermal imaging",
+    "4× MIPI in + 1× MIPI out"
+  ],
+  "specs": [],
+  "tables": [],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/ar-s33/7d3e840b6aa8613e06d4843dedf1f822.png",
+      "alt": "Artosyn ARS33 system-on-chip package"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Artosyn Thermal Night Vision Introduction",
+      "kind": "other",
+      "access": "public",
+      "file": "/files/artosyn-thermal-night-vision-introduction.pdf"
+    }
+  ],
+  "related": [
+    "ar-9321",
+    "ar-d33",
+    "ar-9331",
+    "ar-9341"
+  ]
+}

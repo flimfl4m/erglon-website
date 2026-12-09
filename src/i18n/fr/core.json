@@ -1,0 +1,75 @@
+{
+  "eyebrow": "À l’intérieur du cœur",
+  "title": "Capter. Traiter. Comprendre.",
+  "lead": "Faites défiler pour démonter un cœur thermique TruVision 640 PRO, couche par couche, de l’objectif aux interfaces.",
+  "caption": "Vue éclatée d’illustration",
+  "listLabel": "Éléments du cœur, de l’avant vers l’arrière",
+  "stillAlt": "Vue éclatée d’illustration d’un cœur thermique TruVision 640 PRO, ses éléments séparés le long de l’axe optique",
+  "assembledAlt": "Cœur thermique TruVision 640 PRO assemblé",
+  "stages": [
+    {
+      "key": "sense",
+      "index": "01",
+      "title": "Capter",
+      "caption": "Imagerie LWIR / SWIR / NIR / CMOS",
+      "text": "Détecteurs LWIR haute sensibilité au pas de pixel de 12 µm et à NETD inférieure à 20 mK, complétés par l’imagerie SWIR, NIR et CMOS."
+    },
+    {
+      "key": "process",
+      "index": "02",
+      "title": "Traiter",
+      "caption": "ERG1045 : IA embarquée / processeur d’imagerie",
+      "text": "Le traitement ISP avancé et l’IA embarquée transforment les données brutes du capteur en vidéo améliorée en temps réel à 60 Hz, dans une architecture compacte à SWaP réduit."
+    },
+    {
+      "key": "understand",
+      "index": "03",
+      "title": "Comprendre",
+      "caption": "Pixel Lock / NPU Lock / poursuite / reconnaissance / fusion",
+      "text": "Pixel Lock maintient un verrouillage précis et continu sur la cible. NPU Lock y ajoute la reconnaissance et la classification par IA embarquée."
+    }
+  ],
+  "parts": [
+    {
+      "key": "optics",
+      "title": "Optique LWIR",
+      "text": "Kits avec objectifs de 4.9 mm, 9 mm, 19 mm et 50 mm"
+    },
+    {
+      "key": "shutter",
+      "title": "Obturateur intégré avec FFC",
+      "text": "Correction de non-uniformité embarquée"
+    },
+    {
+      "key": "detector",
+      "title": "Détecteur LWIR",
+      "text": "640 × 480, pas de pixel de 12 µm, NETD < 20 mK, 8 µm – 14 µm"
+    },
+    {
+      "key": "isp",
+      "title": "ISP thermique et accélérateur IA",
+      "text": "Amélioration d’image en temps réel, fusion de capteurs, détection d’objets et reconnaissance de cible, en embarqué"
+    },
+    {
+      "key": "storage",
+      "title": "Stockage embarqué de 64 GB",
+      "text": "Extensible via SDIO : jusqu’à 4–6 heures d’enregistrement continu"
+    },
+    {
+      "key": "interfaces",
+      "title": "Interfaces",
+      "text": "Vidéo USB et analogique, alimentation à large plage d’entrée, SDK ouvert"
+    },
+    {
+      "key": "body",
+      "title": "Conception durcie de type MIL",
+      "text": "Compact, basse consommation, étanche et résistant aux chocs, 12.5 g"
+    }
+  ],
+  "feed": {
+    "label": "Flux capteur",
+    "status": "Verrouillé",
+    "caption": "Pixel Lock / NPU Lock / poursuite / reconnaissance / fusion"
+  },
+  "cta": "Voir le TruVision 640 PRO"
+}

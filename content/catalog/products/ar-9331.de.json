@@ -1,0 +1,18 @@
+{
+  "name": "AR 9331",
+  "summary": "SoC für professionelle Sicherheitstechnik im mittleren bis oberen Segment, erweiterte Sicherheitsanwendungen, Kfz-Anwendungen und Unterhaltungselektronik: Quad-Core A53, 3.2 TOPs INT8 NPU, ISP für Sicherheitsanwendungen mit 8MP @30fps, H.264/265-Kodierung.",
+  "description_md": "## Produktmerkmale\n\n- **CPU:** Dual-Core A53\n- **Wärmebild-ISP:** unterstützt die Auflösungen 640×512, 384×288 und 256×192\n- **Restlicht-ISP:** 5MP bei 30fps, Gen2\n- **Dual-Spektrum-Fusions-Engine:** unterstützt\n- **Neural Processing Unit:** 2.0 Tops NPI (Gen3)\n- **Schnittstellen:** 2× MIPI-Eingang + 1× MIPI-Ausgang, 1× DVP-Eingang",
+  "highlights": [
+    "Wärmebild-ISP: 640×512, 384×288, 256×192",
+    "Dual-Spektrum-Fusions-Engine",
+    "H.264/265-Kodierung",
+    "2× MIPI-Eingang + 1× MIPI-Ausgang",
+    "1× DVP-Eingang"
+  ],
+  "image_alts": [
+    "Chipgehäuse des System-on-Chip Artosyn AR9331"
+  ],
+  "document_titles": [
+    "Artosyn Wärmebild-Nachtsicht – Einführung"
+  ]
+}

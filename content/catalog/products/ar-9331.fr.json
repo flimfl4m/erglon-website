@@ -1,0 +1,18 @@
+{
+  "name": "AR 9331",
+  "summary": "SoC pour la sécurité professionnelle milieu et haut de gamme, la sécurité élargie, l’automobile et l’électronique grand public : quadricœur A53, NPU INT8 3.2 TOPs, ISP 8MP @30fps de niveau vidéosurveillance, encodage H.264/265.",
+  "description_md": "## Caractéristiques du produit\n\n- **CPU :** double cœur A53\n- **ISP d’imagerie thermique :** prend en charge les résolutions 640×512, 384×288 et 256×192\n- **ISP bas niveau de lumière :** 5MP à 30fps, Gen2\n- **Moteur de fusion bispectrale :** pris en charge\n- **Unité de traitement neuronal :** 2.0 Tops NPI (Gen3)\n- **Interfaces :** 2× entrée MIPI + 1× sortie MIPI, 1× entrée DVP",
+  "highlights": [
+    "ISP thermique : 640×512, 384×288, 256×192",
+    "Moteur de fusion bispectrale",
+    "Encodage H.264/265",
+    "2× entrée MIPI + 1× sortie MIPI",
+    "1× entrée DVP"
+  ],
+  "image_alts": [
+    "Boîtier du système sur puce Artosyn AR9331"
+  ],
+  "document_titles": [
+    "Présentation Artosyn de la vision nocturne thermique"
+  ]
+}

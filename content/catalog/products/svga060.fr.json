@@ -1,0 +1,145 @@
+{
+  "name": "SVGA060",
+  "summary": "Série SVGA060 : 800×600, 0.6″, pixels de 15 µm ; couleur standard, couleur haute luminosité ou vert monochrome haute luminosité. Modèle phare d’entrée de gamme pour l’observation haut de gamme, la visée et plus encore.",
+  "description_md": "## Fonctionnalités\n\n- Prise en charge des formats 24bit-RGB, 8/16/24bit-YCbCr et BT.656\n- Mode ultra-basse consommation pour les conceptions à très faible consommation\n- Gradation PWM pour une balance des blancs constante\n- Contraste élevé, gamma intégré, courbe réglable\n- Réglage numérique de la luminosité et du contraste de l’image\n- Capteur de température intégré, lecture de la température de l’écran en temps réel\n- Réglage de la position d’affichage et déplacement programmé de l’image\n- Miroir horizontal/vertical de l’image",
+  "highlights": [
+    "800×600 · 0.6″",
+    "Pixels de 15 µm",
+    "RGB en bandes",
+    "Contraste 10000:1",
+    "25Hz~75Hz",
+    "-45°C~+65°C"
+  ],
+  "tables": [
+    {
+      "title": "Caractéristiques du produit",
+      "columns": [
+        "Série",
+        "OLP060SVC01",
+        "OLP060SVC02",
+        "OLP060SVG01",
+        "OLP060SVC03"
+      ],
+      "rows": [
+        [
+          "Version",
+          "Couleur basse consommation",
+          "Couleur haute luminosité",
+          "Vert monochrome très haute luminosité",
+          "Couleur très haute luminosité"
+        ],
+        [
+          "Résolution",
+          "800×600",
+          "800×600",
+          "800×600",
+          "800×600"
+        ],
+        [
+          "Taille de pixel",
+          "15µm×15µm",
+          "15µm×15µm",
+          "15µm×15µm",
+          "15µm×15µm"
+        ],
+        [
+          "Taille de l’écran",
+          "0.6″ (12.0mm×9.0mm)",
+          "0.6″ (12.0mm×9.0mm)",
+          "0.6″ (12.0mm×9.0mm)",
+          "0.6″ (12.0mm×9.0mm)"
+        ],
+        [
+          "Disposition des pixels",
+          "RGB en bandes",
+          "RGB en bandes",
+          "RGB en bandes",
+          "RGB en bandes"
+        ],
+        [
+          "Uniformité de luminance",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Contraste",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Niveaux de gris",
+          "256 niveaux",
+          "256 niveaux",
+          "256 niveaux",
+          "256 niveaux"
+        ],
+        [
+          "Fréquence de rafraîchissement",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz"
+        ],
+        [
+          "Interface vidéo",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R"
+        ],
+        [
+          "Luminance maximale",
+          "300nit",
+          "800nit",
+          "10000nit",
+          "4000nit"
+        ],
+        [
+          "Luminance typique",
+          "100nit",
+          "800nit",
+          "5000nit",
+          "4000nit"
+        ],
+        [
+          "Consommation typique",
+          "40mW@25Hz",
+          "300mW",
+          "150mW",
+          "360mW"
+        ],
+        [
+          "Tension d’alimentation (analogique)",
+          "+5V",
+          "+5V",
+          "+5V",
+          "+5V"
+        ],
+        [
+          "Tension d’alimentation (numérique)",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V"
+        ],
+        [
+          "Température de fonctionnement",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Micro-écran OLED SVGA060, vue de face",
+    "Micro-écran OLED SVGA060 affichant une image, vue en biais",
+    "Micro-écran OLED SVGA060 affichant une image, vue de face",
+    "Micro-écran OLED SVGA060, vue arrière en biais de la carte de pilotage et de son connecteur"
+  ]
+}

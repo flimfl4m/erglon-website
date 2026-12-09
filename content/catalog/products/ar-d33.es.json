@@ -1,0 +1,18 @@
+{
+  "name": "AR D33",
+  "summary": "SoC para drones, robots de limpieza, robots de juguete, cámaras de profundidad y otras aplicaciones robóticas: A53 de cuatro núcleos, 3.2 TOPs, DSP XM6, extracción de profundidad binocular, ISP de 8MP@30fps, codificación y decodificación H.264/265.",
+  "highlights": [
+    "CPU A53 de cuatro núcleos",
+    "3.2 TOPs",
+    "DSP XM6",
+    "Extracción de profundidad binocular",
+    "ISP de 8MP@30fps",
+    "Codificación y decodificación H.264/265"
+  ],
+  "image_alts": [
+    "Encapsulado del sistema en chip Artosyn ARD33"
+  ],
+  "document_titles": [
+    "Introducción a la visión nocturna térmica de Artosyn"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "name": "CMOS 3840×2160 HD",
+  "summary": "Telecamera NIR per droni — Sony Starvis 3840 × 2160, CMOS da 1.45 µm, NIR 0.4–0.98 µm, 32 GB eMMC, 60 Hz, impermeabile e antiurto. Obiettivo da 3.2 mm (FoV 99.7°) o 6.5 mm (FoV 49.1°). Ottimizzata per piattaforme UAV.",
+  "description_md": "La telecamera CMOS per droni offre numerose funzioni in un design in stile MIL per impieghi gravosi e, grazie all’IA integrata, semplifica il rilevamento. È dotata di un rivelatore CMOS ad alta sensibilità da 1.45 micron con HDR integrato. La memoria interna da 32Gb consente 4-6 ore di registrazione continua sul campo. Il design per impieghi gravosi ne permette l’uso su droni e sistemi di sorveglianza con un intervento umano minimo. L’insieme di queste caratteristiche fisiche, unito a registrazione integrata, opzioni di alimentazione esterna, sovrimpressione estesa, interfacce video tramite porta USB Type-C o analogica, diverse tavolozze di imaging e 32GB di memoria interna, fa della telecamera CMOS per droni uno dei componenti più versatili e leggeri della famiglia di prodotti per droni irARM.",
+  "highlights": [
+    "Sony Starvis 3840 × 2160 · 1.45 µm",
+    "NIR 0.4 µm – 0.98 µm",
+    "32 GB eMMC",
+    "60 Hz",
+    "Obiettivo da 3.2 mm o 6.5 mm",
+    "Impermeabile e antiurto"
+  ],
+  "specs": [
+    {
+      "title": "Informazioni",
+      "rows": [
+        {
+          "label": "Rivelatore",
+          "value": "Sony Starvis CMOS, 1.45 µm"
+        },
+        {
+          "label": "Formato matrice",
+          "value": "3840 × 2160"
+        },
+        {
+          "label": "HDR",
+          "value": "Integrato"
+        },
+        {
+          "label": "Memoria interna",
+          "value": "32 GB EMMC"
+        },
+        {
+          "label": "Tempo di registrazione",
+          "value": "4–6 ore"
+        },
+        {
+          "label": "Frequenza fotogrammi",
+          "value": "60 Hz"
+        },
+        {
+          "label": "Zoom digitale",
+          "value": "1×, 2×, 4×, 8×, 10×"
+        },
+        {
+          "label": "Tavolozze di colori",
+          "value": "Regolabili"
+        },
+        {
+          "label": "Sovrimpressione",
+          "value": "Sovrimpressione completa a bordo"
+        },
+        {
+          "label": "Bilanciamento del bianco",
+          "value": "Supportato"
+        },
+        {
+          "label": "Gamma spettrale",
+          "value": "NIR 0.4 µm – 0.98 µm"
+        },
+        {
+          "label": "Immagine nell’immagine (PiP)",
+          "value": "Supportata"
+        },
+        {
+          "label": "Modalità standby",
+          "value": "Supportata"
+        },
+        {
+          "label": "Uscita video",
+          "value": "Analogica o USB Type-C"
+        },
+        {
+          "label": "Registrazione video a bordo",
+          "value": "Supportata"
+        },
+        {
+          "label": "Acquisizione immagini a bordo",
+          "value": "Supportata"
+        },
+        {
+          "label": "Alimentazione esterna",
+          "value": "Compatibile"
+        },
+        {
+          "label": "Impermeabile",
+          "value": "Sì"
+        },
+        {
+          "label": "Antiurto",
+          "value": "Sì"
+        },
+        {
+          "label": "Garanzia",
+          "value": "3 anni"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Specifiche tecniche",
+      "columns": [
+        "Caratteristica",
+        "HD 3840 6.5mm",
+        "HD 3840 3.2mm"
+      ],
+      "rows": [
+        [
+          "Obiettivo",
+          "6.5 mm",
+          "3.2 mm"
+        ],
+        [
+          "Campo visivo (H × V)",
+          "49.08° × 27.61°",
+          "99.70° × 56.08°"
+        ],
+        [
+          "Rivelatore",
+          "Sony Starvis 3840 × 2160, 1.45 µm",
+          "Sony Starvis 3840 × 2160, 1.45 µm"
+        ],
+        [
+          "Memoria",
+          "32 GB: fino a 4 ore di video",
+          "32 GB: fino a 4 ore di video"
+        ],
+        [
+          "Contenitore",
+          "Contenitore unico con uscita USB 3.2 / analogica",
+          "Contenitore unico con uscita USB 3.2 / analogica"
+        ],
+        [
+          "Dimensioni",
+          "21 × 21 × 30 mm (0.9 × 0.9 × 1.18 in)",
+          "21 × 21 × 30 mm (0.9 × 0.9 × 1.18 in)"
+        ],
+        [
+          "Peso",
+          "30 g",
+          "30 g"
+        ]
+      ]
+    },
+    {
+      "title": "Varianti di obiettivo",
+      "columns": [
+        "Modello",
+        "Obiettivo",
+        "Campo visivo (H × V)",
+        "Rilevamento veicolo",
+        "Rilevamento persona",
+        "Rilevamento volto"
+      ],
+      "rows": [
+        [
+          "HD3840-3",
+          "3.2 mm",
+          "99.70 × 56.08",
+          "1900 m / 4600 ft",
+          "470 m / 1150 ft",
+          "240 m / 570 ft"
+        ],
+        [
+          "HD3840-6.5",
+          "6.5 mm",
+          "49.08 × 27.61",
+          "3800 m / 9200 ft",
+          "950 m / 2300 ft",
+          "470 m / 1150 ft"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Modulo telecamera CMOS 3840×2160 HD con obiettivo"
+  ]
+}

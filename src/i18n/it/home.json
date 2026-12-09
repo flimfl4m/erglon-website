@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "eyebrow": "ERGLON",
+    "title": "Imaging intelligente all’edge",
+    "line": "Visione termica • Imaging multispettrale • Edge AI • Tracciamento del bersaglio",
+    "sub": "Componenti di imaging di produzione UE/NATO per UAV, C-UAS, difesa e sistemi autonomi",
+    "badges1": ["Produzione UE/NATO", "Conforme NDAA", "SDK aperto"],
+    "badges2": ["Core LWIR", "NIR/SWIR", "Processori edge AI", "Moduli OEM"],
+    "ctaImaging": "Scopri l’imaging",
+    "ctaErg": "Scopri l’ERG1045",
+    "scrollHint": "Scorrete per vedere l’interno del core"
+  },
+  "strip": {
+    "label": "Specifiche principali",
+    "items": ["12 µm", "<20 mK NETD", "60 Hz", "IA a bordo", "SDK aperto", "Conforme NDAA", "Produzione UE", "Produzione rapida"]
+  },
+  "builtFor": {
+    "eyebrow": "Progettati per",
+    "title": "Sistemi di imaging per missioni critiche",
+    "feed": "Canale",
+    "items": {
+      "uav": "UAV",
+      "cuas": "C-UAS",
+      "defense": "Difesa",
+      "robotics": "Robotica",
+      "oem": "Imaging OEM"
+    }
+  },
+  "featured": {
+    "eyebrow": "Tecnologia in evidenza",
+    "title": "Imaging, elaborazione ed edge AI",
+    "cards": {
+      "p640": {
+        "name": "TruVision 640 PRO",
+        "lead": "Core termico LWIR ad alte prestazioni",
+        "points": ["640 × 480", "Passo pixel 12 µm", "<20 mK NETD", "Uscita in tempo reale a 60 Hz", "IA integrata", "Conforme NDAA"],
+        "alt": "Core termico TruVision 640 PRO"
+      },
+      "p1280": {
+        "name": "TruVision 1280 PRO MAX",
+        "lead": "Core termico LWIR ad alta risoluzione con IA integrata per applicazioni di imaging esigenti.",
+        "points": ["Risoluzione 1280 × 1024", "Passo pixel 12 µm", "<20 mK NETD", "Frequenza fotogrammi 60 Hz", "IA integrata", "Conforme NDAA"],
+        "alt": "Core termico TruVision 1280 PRO MAX"
+      },
+      "erg": {
+        "name": "ERG1045",
+        "lead": "Processore di imaging edge AI per visione artificiale ad alte prestazioni, analisi e sistemi intelligenti.",
+        "points": ["Elaborazione edge AI", "NPU da 4 TOPS", "IA a bordo", "Elaborazione immagini in tempo reale", "SDK aperto", "Architettura a SWaP ridotto"],
+        "alt": "Chip del processore di imaging edge AI ERG1045"
+      },
+      "pixel": {
+        "name": "Pixel Lock",
+        "lead": "Tracciamento del bersaglio in tempo reale per un aggancio preciso e continuo.",
+        "points": ["Tracciamento del bersaglio in tempo reale", "Aggancio del bersaglio", "Tracciamento a livello di pixel", "Tracciamento continuo", "Elaborazione a bassa latenza", "Tracciamento di precisione"],
+        "alt": "Immagine termica di un velivolo all’interno del riquadro di aggancio del bersaglio"
+      },
+      "npu": {
+        "name": "NPU Lock",
+        "lead": "Riconoscimento IA a bordo e comprensione intelligente del bersaglio, basati sull’elaborazione NPU.",
+        "points": ["Riconoscimento IA a bordo", "Riconoscimento del bersaglio", "Classificazione IA", "Tracciamento semantico", "Elaborazione NPU", "IA in tempo reale"],
+        "alt": "Immagine termica aerea di un veicolo riconosciuto ed etichettato dall’IA a bordo"
+      }
+    }
+  },
+  "software": {
+    "eyebrow": "Integrazione software",
+    "title": "Software costruito intorno al vostro sistema di imaging",
+    "body": "Sviluppiamo soluzioni software su misura per termocamere e moduli di imaging, tra cui rilevamento basato sull’IA, elaborazione video e interfacce personalizzate per applicazioni esigenti.",
+    "cta": "Parliamo del vostro progetto software",
+    "items": [
+      { "title": "Controllo telecamera", "text": "Configurazione e controllo" },
+      { "title": "Elaborazione immagini", "text": "Miglioramento in tempo reale" },
+      { "title": "Integrazione IA", "text": "Rilevamento e tracciamento" },
+      { "title": "Streaming video", "text": "Video in tempo reale" },
+      { "title": "Interfacce personalizzate", "text": "UI specifiche per l’applicazione" }
+    ]
+  },
+  "why": {
+    "eyebrow": "Perché ERGLON",
+    "title": "Filiera europea. Scalabilità rapida.",
+    "body": "Componenti europei per l’imaging intelligente, progettati per un’integrazione rapida, una produzione scalabile e applicazioni OEM.",
+    "items": ["Fornitura UE/NATO", "Conforme NDAA", "SDK aperto", "SWaP-C ridotto", "Produzione rapida", "Tempi di consegna brevi", "Personalizzazione OEM"]
+  },
+  "build": {
+    "eyebrow": "Sviluppate con ERGLON",
+    "title": "Costruiamo insieme la vostra soluzione di imaging",
+    "body": "Descriveteci i vostri requisiti di imaging, le esigenze di integrazione OEM o il progetto software su misura. Il nostro team vi aiuterà a individuare la soluzione più adatta."
+  }
+}

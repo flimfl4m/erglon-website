@@ -1,0 +1,78 @@
+{
+  "name": "FHD120",
+  "summary": "Hohe Helligkeit, großer Farbraum und hohe Auflösung: eine von GZOT entwickelte Lösung der nächsten Generation für den AR/VR-Markt, ideal für am Kopf getragene Geräte und andere augennahe Displays.",
+  "description_md": "## Produktmerkmale\n\n- Hohe Helligkeit, hoher Kontrast, großer Farbraum\n- Dual-LVDS-Schnittstelle, kompatibel mit dem Standard-Videoformat VESA/JEIDA\n- Unterstützt das universelle serielle I2C-Protokoll; im Betrieb konfigurierbar: Bildverschiebung, Spiegelung, Helligkeit/Kontrast\n- Integrierter Temperatursensor für die automatische Temperatur-Helligkeits-Gamma-Kalibrierung, damit die Darstellung über den gesamten Temperaturbereich gleich bleibt\n- Integrierte PWM-Dimmfunktion für konstante Farbtemperatur und Gammawerte über den gesamten Helligkeitsbereich",
+  "highlights": [
+    "Grün: 3840×2160",
+    "Farbe: 1920×1080",
+    "1.2″ Diagonale",
+    "Dual-LVDS",
+    "60Hz",
+    "1.8V, 3.3V, 5V"
+  ],
+  "tables": [
+    {
+      "title": "Kenndaten",
+      "columns": [
+        "Typ",
+        "Grün",
+        "Farbe"
+      ],
+      "rows": [
+        [
+          "Auflösung",
+          "3840×2160",
+          "1920×1080"
+        ],
+        [
+          "Reservepixel",
+          "3880×2200",
+          "1940×1100"
+        ],
+        [
+          "Subpixelgröße",
+          "6.9µm×6.9µm",
+          "13.8µm×13.8µm"
+        ],
+        [
+          "Pixelanordnung",
+          "RGB-Quadrat",
+          "RGBW"
+        ],
+        [
+          "Anzeigefläche",
+          "26.77mm×15.18mm (Diagonale 1.2″)",
+          "26.77mm×15.18mm (Diagonale 1.2″)"
+        ],
+        [
+          "Baugröße",
+          "31.6mm×25.8mm×4.3mm",
+          "31.6mm×25.8mm×4.3mm"
+        ],
+        [
+          "Typische Bildwiederholrate",
+          "60Hz",
+          "60Hz"
+        ],
+        [
+          "Maximale Helligkeit",
+          "16000 cd/m²",
+          "5000 cd/m²"
+        ],
+        [
+          "Spannung",
+          "1.8V, 3.3V, 5V",
+          "1.8V, 3.3V, 5V"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "OLED-Mikrodisplay FHD120 mit farbigem Bild, Schrägansicht",
+    "OLED-Mikrodisplay FHD120, Rückansicht der Platine mit zwei Steckverbindern",
+    "OLED-Mikrodisplay FHD120 mit farbigem Bild, Vorderansicht",
+    "OLED-Mikrodisplay FHD120 mit grünem Bild, Schrägansicht",
+    "OLED-Mikrodisplay FHD120 mit grünem Bild, Vorderansicht",
+    "OLED-Mikrodisplay FHD120, schräge Rückansicht der Platine"
+  ]
+}

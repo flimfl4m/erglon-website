@@ -1,0 +1,40 @@
+{
+  "slug": "ar-9321",
+  "category": "edge-ai-processors",
+  "sort": 40,
+  "status": "published",
+  "name": "AR 9321",
+  "sku": "AR9321",
+  "summary": "SoC for low-end professional security, general security and consumer electronics: quad-core A53, 2.5 TOPs INT8 NPU, security-grade 5MP @30fps ISP, H.264/265 encoding.",
+  "description_md": null,
+  "highlights": [
+    "Quad-core A53 CPU",
+    "2.5 TOPs INT8 NPU",
+    "5MP @30fps ISP",
+    "H.264/265 encoding"
+  ],
+  "specs": [],
+  "tables": [],
+  "video_url": null,
+  "fov": null,
+  "images": [
+    {
+      "src": "recovered/products/images/ar-9321/88bf2818449fe07e012e62577ad22712.png",
+      "alt": "Artosyn AR9321 system-on-chip package"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Artosyn Thermal Night Vision Introduction",
+      "kind": "other",
+      "access": "public",
+      "file": "/files/artosyn-thermal-night-vision-introduction.pdf"
+    }
+  ],
+  "related": [
+    "ar-9331",
+    "ar-s33",
+    "ar-9341",
+    "ar-d33"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "name": "SXGA060",
+  "summary": "Serie SXGA060: 1280×1024, 0.6″, pixel da 9.3 µm; disponibile a colori (standard o ad alta luminosità) o in verde monocromatico ad alta luminosità. Display ad alte prestazioni per l’osservazione di fascia alta, mirini digitali e altro.",
+  "description_md": "## Caratteristiche del prodotto\n\n- Supporto dei formati 24bit-RGB, 8/16/24bit-YCbCr\n- Modalità a consumo ultra-ridotto per progetti a bassissimo consumo\n- Funzione di regolazione digitale della luminosità e del contrasto dell’immagine\n- Sensore di temperatura integrato per la lettura in tempo reale della temperatura dello schermo\n- Regolazione adattiva della luminosità e visualizzazione nitida alle alte e alle basse temperature\n- Compatibilità con immagini a bassa risoluzione, visualizzabili in qualsiasi punto dello schermo",
+  "highlights": [
+    "1280×1024 · 0.6″",
+    "Dimensione pixel 9.3 µm",
+    "RGB a strisce",
+    "Contrasto 10000:1",
+    "25Hz~75Hz",
+    "-45°C~+65°C"
+  ],
+  "tables": [
+    {
+      "title": "Caratteristiche tecniche",
+      "columns": [
+        "Serie prodotto",
+        "OLP060SXCO1",
+        "OLP060SXCO1",
+        "OLP060SXGO1",
+        "OLP060SXGO2"
+      ],
+      "rows": [
+        [
+          "Caratteristiche",
+          "A colori, basso consumo",
+          "A colori, alte prestazioni",
+          "Verde monocromatico, altissima luminosità",
+          "A colori, altissima luminosità"
+        ],
+        [
+          "Risoluzione",
+          "1280×1024",
+          "1280×1024",
+          "1280×1024",
+          "1280×1024"
+        ],
+        [
+          "Dimensione pixel",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm",
+          "9.3µm×9.3µm"
+        ],
+        [
+          "Dimensioni del display",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)",
+          "0.6″ (11.9mm×9.5mm)"
+        ],
+        [
+          "Disposizione dei pixel",
+          "RGB a strisce",
+          "RGB a strisce",
+          "RGB a strisce",
+          "RGB a strisce"
+        ],
+        [
+          "Uniformità di luminosità",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Contrasto",
+          "10000:1",
+          "10000:1",
+          "10000:1",
+          "10000:1"
+        ],
+        [
+          "Scala di grigi",
+          "256 livelli",
+          "256 livelli",
+          "256 livelli",
+          "256 livelli"
+        ],
+        [
+          "Frequenza di aggiornamento",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz",
+          "25Hz~75Hz"
+        ],
+        [
+          "Interfaccia video",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656"
+        ],
+        [
+          "Luminosità massima",
+          "300nit",
+          "300nit",
+          "12000nit",
+          "4000nit"
+        ],
+        [
+          "Luminosità tipica",
+          "100nit",
+          "150nit",
+          "12000nit",
+          "4000nit"
+        ],
+        [
+          "Consumo tipico",
+          "70mW@25Hz",
+          "120mW",
+          "280mW",
+          "390mW"
+        ],
+        [
+          "Tensione di alimentazione (VDN)",
+          "+5V",
+          "+5V",
+          "+5V",
+          "+5V"
+        ],
+        [
+          "Tensione di alimentazione (VDD)",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V",
+          "+1.8V"
+        ],
+        [
+          "Temperatura di esercizio",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C",
+          "-45°C~+65°C"
+        ]
+      ]
+    }
+  ],
+  "image_alts": [
+    "Microdisplay OLED SXGA060, vista frontale",
+    "Microdisplay OLED SXGA060 con un’immagine visualizzata, vista in prospettiva",
+    "Microdisplay OLED SXGA060, vista in prospettiva",
+    "Microdisplay OLED SXGA060, vista posteriore in prospettiva della scheda di pilotaggio con il connettore"
+  ]
+}

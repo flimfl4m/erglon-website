@@ -1,0 +1,27 @@
+{
+  "name": "Quad-VGA FLCD Module FL1401",
+  "summary": "Module FLCOS (cristaux liquides ferroélectriques sur silicium) doté d’un afficheur Quad-VGA haute résolution (1280 × 960), d’une profondeur de couleur et d’une netteté exceptionnelles. Conçu pour la précision et l’efficacité.",
+  "description_md": "Idéal pour les afficheurs automobiles avancés, les caméras de haute précision et les dispositifs portables de nouvelle génération, le module FL1401 offre :\n\n- **Haute résolution :** Quad-VGA (1280 × 960), pour une image d’une grande netteté.\n- **Qualité des couleurs supérieure :** 16.78 millions de couleurs avec entrée RGB888.\n- **Conception compacte :** léger et compact (17.6 × 14.9 × 9.7 mm), parfait pour les applications où l’espace est limité.\n- **Efficacité énergétique :** faible consommation, environ 360mW.\n- **Performances robustes :** fonctionnement efficace sur une large plage de température (-10°C à 70°C).",
+  "highlights": [
+    "Quad-VGA 1280 × 960",
+    "16.78 millions de couleurs · entrée RGB888",
+    "17.6 × 14.9 × 9.7 mm",
+    "Environ 360mW",
+    "-10°C à 70°C"
+  ],
+  "image_alts": [
+    "Modules micro-écrans LCD ferroélectriques avec câbles flexibles et optique de viseur",
+    "Plan du module FL1401 montrant l’électrode, la broche 1, la broche 45 et le sens d’insertion du FPC",
+    "Plan FL1401 du connecteur FPC et de son levier de verrouillage",
+    "Plan FL1401 de l’emplacement de l’étiquette",
+    "Plan d’encombrement FL1401, vue isométrique",
+    "Plan coté FL1401, vue de dessus",
+    "Plan coté FL1401, vue de face",
+    "Plan coté FL1401, vue de côté avec la position de l’image",
+    "Plan coté FL1401, vue de côté avec l’angle de vision de ±10°",
+    "Plan coté FL1401, coupe avec l’angle de vision et le détail du verre"
+  ],
+  "document_titles": [
+    "Spécifications FL1401 Quad-VGA"
+  ]
+}

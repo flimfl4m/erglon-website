@@ -1,0 +1,165 @@
+{
+  "hero": {
+    "eyebrow": "ERGLON",
+    "title": "Imagerie intelligente embarquée",
+    "line": "Vision thermique • Imagerie multispectrale • IA embarquée • Poursuite de cible",
+    "sub": "Composants d’imagerie de fabrication UE/NATO pour UAV, C-UAS, défense et systèmes autonomes",
+    "badges1": [
+      "Fabriqué UE/NATO",
+      "Conforme NDAA",
+      "SDK ouvert"
+    ],
+    "badges2": [
+      "Cœurs LWIR",
+      "NIR/SWIR",
+      "Processeurs IA embarqués",
+      "Modules OEM"
+    ],
+    "ctaImaging": "Découvrir l’imagerie",
+    "ctaErg": "Découvrir l’ERG1045",
+    "scrollHint": "Faites défiler pour explorer le cœur"
+  },
+  "strip": {
+    "label": "Caractéristiques clés",
+    "items": [
+      "12 µm",
+      "<20 mK NETD",
+      "60 Hz",
+      "IA embarquée",
+      "SDK ouvert",
+      "Conforme NDAA",
+      "Fabrication UE",
+      "Production rapide"
+    ]
+  },
+  "builtFor": {
+    "eyebrow": "Conçu pour",
+    "title": "Systèmes d’imagerie critiques",
+    "feed": "Flux",
+    "items": {
+      "uav": "UAV",
+      "cuas": "C-UAS",
+      "defense": "Défense",
+      "robotics": "Robotique",
+      "oem": "Imagerie OEM"
+    }
+  },
+  "featured": {
+    "eyebrow": "Technologie phare",
+    "title": "Imagerie, traitement et IA embarquée",
+    "cards": {
+      "p640": {
+        "name": "TruVision 640 PRO",
+        "lead": "Cœur de caméra thermique LWIR haute performance",
+        "points": [
+          "640 × 480",
+          "Pas de pixel de 12 µm",
+          "<20 mK NETD",
+          "Sortie temps réel 60 Hz",
+          "IA intégrée",
+          "Conforme NDAA"
+        ],
+        "alt": "Cœur thermique TruVision 640 PRO"
+      },
+      "p1280": {
+        "name": "TruVision 1280 PRO MAX",
+        "lead": "Cœur thermique LWIR haute résolution à IA intégrée, pour les applications d’imagerie exigeantes.",
+        "points": [
+          "Résolution 1280 × 1024",
+          "Pas de pixel de 12 µm",
+          "<20 mK NETD",
+          "Fréquence d’images 60 Hz",
+          "IA intégrée",
+          "Conforme NDAA"
+        ],
+        "alt": "Cœur thermique TruVision 1280 PRO MAX"
+      },
+      "erg": {
+        "name": "ERG1045",
+        "lead": "Processeur d’imagerie à IA embarquée pour la vision haute performance, l’analyse d’images et les systèmes intelligents.",
+        "points": [
+          "Traitement IA embarqué",
+          "NPU 4 TOPS",
+          "IA intégrée",
+          "Traitement d’image en temps réel",
+          "SDK ouvert",
+          "Architecture à SWaP réduit"
+        ],
+        "alt": "Puce ERG1045, processeur d’imagerie à IA embarquée"
+      },
+      "pixel": {
+        "name": "Pixel Lock",
+        "lead": "Poursuite de cible en temps réel, pour un verrouillage précis et continu.",
+        "points": [
+          "Poursuite de cible en temps réel",
+          "Verrouillage de cible",
+          "Poursuite au pixel près",
+          "Poursuite continue",
+          "Traitement à faible latence",
+          "Poursuite de précision"
+        ],
+        "alt": "Image thermique d’un aéronef maintenu dans un cadre de verrouillage de cible"
+      },
+      "npu": {
+        "name": "NPU Lock",
+        "lead": "Reconnaissance par IA embarquée et compréhension intelligente de la cible, grâce au traitement NPU.",
+        "points": [
+          "Reconnaissance par IA embarquée",
+          "Reconnaissance de cible",
+          "Classification par IA",
+          "Poursuite sémantique",
+          "Traitement NPU",
+          "IA en temps réel"
+        ],
+        "alt": "Image thermique aérienne d’un véhicule reconnu et étiqueté par l’IA embarquée"
+      }
+    }
+  },
+  "software": {
+    "eyebrow": "Intégration logicielle",
+    "title": "Des logiciels conçus autour de votre système d’imagerie",
+    "body": "Nous développons des solutions logicielles sur mesure pour caméras thermiques et modules d’imagerie : détection par IA, traitement vidéo et interfaces personnalisées pour les applications exigeantes.",
+    "cta": "Parlons de votre projet logiciel",
+    "items": [
+      {
+        "title": "Pilotage caméra",
+        "text": "Configuration et commande"
+      },
+      {
+        "title": "Traitement d’image",
+        "text": "Amélioration en temps réel"
+      },
+      {
+        "title": "Intégration IA",
+        "text": "Détection et poursuite"
+      },
+      {
+        "title": "Diffusion vidéo",
+        "text": "Vidéo en temps réel"
+      },
+      {
+        "title": "Interfaces sur mesure",
+        "text": "IHM propre à l’application"
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Pourquoi ERGLON",
+    "title": "Filière européenne. Montée en cadence rapide.",
+    "body": "Des composants d’imagerie intelligents européens, conçus pour une intégration rapide, une production évolutive et les applications OEM.",
+    "items": [
+      "Fournisseur UE/NATO",
+      "Conforme NDAA",
+      "SDK ouvert",
+      "SWaP-C réduit",
+      "Production rapide",
+      "Délais courts",
+      "Personnalisation OEM"
+    ]
+  },
+  "build": {
+    "eyebrow": "Concevoir avec ERGLON",
+    "title": "Concevons votre solution d’imagerie",
+    "body": "Parlez-nous de vos besoins en imagerie, de votre projet d’intégration OEM ou de développement logiciel sur mesure. Notre équipe vous aidera à identifier la solution adaptée."
+  }
+}
